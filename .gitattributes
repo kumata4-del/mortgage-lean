@@ -2,3 +2,6 @@
 # scripts/verify_bank_data.ps1, so git must store them byte-for-byte (no CRLF conversion).
 raw/** -text
 pdfs/** binary
+
+# Fetch logs copied from raw/<bank_id>/manifest.jsonl for the public branch; keep byte-for-byte.
+data/manifests/** -text
