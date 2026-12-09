@@ -1,0 +1,24 @@
+chart1 violations: a=0 b=0 c=0 d=0 e=0
+chart1 label centers (x=rank_rate, y=rank_cost_5y):
+daishihokuetsu 5.6 3.0
+chuorokin 12.4 3.0
+ashikaga 19.0 4.7
+kansaimirai 3.2 13.7
+mizuho 8.6 19.7
+mufg 11.8 25.6
+fukuoka 19.3 25.6
+paypay 26.5 36.8
+aujibun 36.6 26.7
+rakuten 38.3 21.7
+chart2 headings:
+fukuoka heading_right_px=3395.0 right_panel_right_px=3751.7
+kansaimirai heading_right_px=3566.0 right_panel_right_px=3751.7
+chart2 band labels:
+fukuoka none guarantee_rate_addon 上乗せ型 1~9年目 fs=21/16 drawn=True
+fukuoka none fee_pct 手数料型 10年目以降 fs=21/16 drawn=True
+fukuoka prorata guarantee_upfront 一括型 1~15年目 fs=21/16 drawn=True
+fukuoka prorata fee_pct 手数料型 16年目以降 fs=21/16 drawn=True
+kansaimirai none guarantee_rate_addon 上乗せ型 1~10年目 fs=21/16 drawn=True
+kansaimirai none fee_pct 手数料型 11年目以降 fs=21/16 drawn=True
+kansaimirai prorata guarantee_upfront 一括型 1~21年目 fs=21/16 drawn=True
+kansaimirai prorata fee_pct 手数料型 22年目以降 fs=21/16 drawn=True

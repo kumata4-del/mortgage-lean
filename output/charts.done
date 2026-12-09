@@ -1,0 +1,18 @@
+chart1 banks: 41
+chart1 labels:
+daishihokuetsu: 1 -> 1
+kansaimirai: 2 -> 6
+mizuho: 7 -> 12
+mufg: 13 -> 18
+fukuoka: 16 -> 23
+ashikaga: 16 -> 3
+chuorokin: 16 -> 2
+rakuten: 35 -> 19
+paypay: 29 -> 36
+aujibun: 33 -> 37
+chart2 banks: fukuoka, kansaimirai
+chart2 switch years (rate_rise_pct=0):
+fukuoka none: guarantee_rate_addon:1-9; fee_pct:10-35
+fukuoka prorata: guarantee_upfront:1-15; fee_pct:16-35
+kansaimirai none: guarantee_rate_addon:1-10; fee_pct:11-35
+kansaimirai prorata: guarantee_upfront:1-21; fee_pct:22-35

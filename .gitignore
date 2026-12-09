@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 /logs/
+
+# large regenerable simulation dumps (re-create with: python scripts/simulate.py)
+/output/sim_plan_costs.csv.gz
+/output/breakeven_pairs.csv
+/output/reversal_cases.csv
