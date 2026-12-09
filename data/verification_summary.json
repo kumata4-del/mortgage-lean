@@ -1,0 +1,278 @@
+[
+    {
+        "bank":  "aeon",
+        "pass":  13,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "aruhi",
+        "pass":  6,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "ashikaga",
+        "pass":  16,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "aujibun",
+        "pass":  13,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "chiba",
+        "pass":  30,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "chugoku",
+        "pass":  30,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "chuorokin",
+        "pass":  30,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "daishihokuetsu",
+        "pass":  22,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "flat35",
+        "pass":  6,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "fukuoka",
+        "pass":  30,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "gunma",
+        "pass":  27,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hachijuni",
+        "pass":  27,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "higo",
+        "pass":  26,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hiroshima",
+        "pass":  19,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hokkaido",
+        "pass":  22,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hokuriku",
+        "pass":  46,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hokuyo",
+        "pass":  33,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "hyakugo",
+        "pass":  27,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "iyo",
+        "pass":  23,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "joyo",
+        "pass":  18,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "juroku",
+        "pass":  41,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "kansaimirai",
+        "pass":  24,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "kiraboshi",
+        "pass":  33,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "kyoto",
+        "pass":  24,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "mizuho",
+        "pass":  16,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "mufg",
+        "pass":  13,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "musashino",
+        "pass":  23,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "nanto",
+        "pass":  14,
+        "fail":  0,
+        "status":  "no_verified_rate"
+    },
+    {
+        "bank":  "ncb",
+        "pass":  25,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "netbk",
+        "pass":  14,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "ogaki",
+        "pass":  18,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "paypay",
+        "pass":  18,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "rakuten",
+        "pass":  10,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "resona",
+        "pass":  25,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "saitamaresona",
+        "pass":  18,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "sbishinsei",
+        "pass":  13,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "shichijushichi",
+        "pass":  22,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "shiga",
+        "pass":  29,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "shizuoka",
+        "pass":  21,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "smbc",
+        "pass":  11,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "smtb",
+        "pass":  21,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "sony",
+        "pass":  18,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "suruga",
+        "pass":  9,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "tokyostar",
+        "pass":  21,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "yamaguchi",
+        "pass":  40,
+        "fail":  0,
+        "status":  "ok"
+    },
+    {
+        "bank":  "yokohama",
+        "pass":  27,
+        "fail":  0,
+        "status":  "ok"
+    }
+]

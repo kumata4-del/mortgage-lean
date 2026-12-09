@@ -1,0 +1,276 @@
+{
+    "bank_id":  "kiraboshi",
+    "bank_name":  "きらぼし銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（保証料一括型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.775,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  10296,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「選択上手」新規借入・最大金利引下げプラン（給与振込指定等の利用条件あり）。保証料は借入時一括払い（借入100万円あたり・35年10,296円）で、別途保証会社事務取扱手数料33,000円（税込）が必要。rate_pctは保証料・団信上乗せを含まない適用金利。商品概要説明書PDF（2025年9月25日現在）では保証料35年20,614円と記載されHTML概要と不一致のため要確認（todo参照）。"
+                  },
+                  {
+                      "plan_label":  "変動金利（保証料分割型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.775,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "保証料を金利に含む方法。2026年12月適用金利表では保証料分割型は変動年1.875％（一括型1.775％＋0.1％）だが、rate_pctには保証料上乗せを含めず一括型金利1.775％を収録し上乗せ0.1％はguarantee_rate_addon_pctに収録。事務取扱手数料33,000円（税込）が別途必要。最大金利引下げプランの利用条件あり。"
+                  },
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.62,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "融資手数料は借入額の2.2％（税込）で保証料は当行負担。別途保証会社事務取扱手数料33,000円（税込）が必要なためupfront_fee_yenにも収録。rate_pctは団信上乗せを含まない適用金利（2026年12月・最大金利引下げプラン、利用条件あり）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（保証料一括型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.8,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  10296,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利特約10年。保証料は借入時一括払い（借入100万円あたり・35年10,296円）で別途事務取扱手数料33,000円（税込）が必要。rate_pctは保証料・団信上乗せを含まない適用金利（2026年12月・最大金利引下げプラン）。PDFとの保証料不一致はtodo参照。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（保証料分割型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.8,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "固定金利特約10年・保証料を金利に含む方法。2026年12月適用金利表では分割型固定10年は年3.900％（一括型3.800％＋0.1％）だがrate_pctには上乗せを含めず3.800％を収録し上乗せはguarantee_rate_addon_pctに収録。事務取扱手数料33,000円（税込）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.645,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利特約10年。融資手数料は借入額の2.2％（税込）で保証料は当行負担、別途事務取扱手数料33,000円（税込）が必要。rate_pctは団信上乗せを含まない適用金利（2026年12月・最大金利引下げプラン、利用条件あり）。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "ガン保障特約付き団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "3大疾病\u00265団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ダブル入院サポート団信",
+                        "addon_pct":  0.05
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "ローン金利一覧 2026年12月1日現在 保証料一括型金利プラン"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "全額繰上返済する場合の手数料 固定金利期間中 | 窓口 | インターネット | 繰上返済額 1,000万円以下 | 33,000円 | - | 繰上返済額 1,000万円超 | 55,000円 | - | 変動金利期間中 | 窓口 | インターネット | 融資実行後 10年以内 | 11,000円 | - |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.775,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "保証料一括型金利プラン 12月に「保証料一括型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.600％ 年1.775％ 固定10年 店頭表示金利年5.400％より 年▲1.600％ 年3.800％"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "30 | 9,560 | 35 | 10,296 | 別途、事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_upfront_yen_per_million_35y",
+                         "value":  10296,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "ご契約金額100万円あたりの保証料の例示 期間（年） | 保証料（円） | 5 | 2,288 | 10 | 4,269 | 15 | 5,989 | 20 | 7,412 | 25 | 8,621 | 30 | 9,560 | 35 | 10,296 |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.775,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "保証料一括型金利プラン 12月に「保証料一括型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.600％ 年1.775％ 固定10年 店頭表示金利年5.400％より 年▲1.600％ 年3.800％"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "ご融資利率に年0.1％を上乗せした金利が適用となります。 この場合、一括してお支払いいただく方法に比べ、毎月のご返済金額は多くなります。 お借入時に事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "2保証料分割型 保証料を金利に含み、毎月のご返済分と合わせてお支払いいただく方法。 ご融資利率に年0.1％を上乗せした金利が適用となります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  1.62,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "融資手数料型金利プラン 12月に「融資手数料型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.755％ 年1.620％ 固定10年 店頭表示金利年5.400％より 年▲1.755％ 年3.645％"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "3融資手数料型 お借入時に融資手数料として、お借入金額の2.2％を、「当行」へお支払いいただく方法。"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "※保証料は当行が負担いたします。 ※繰上返済時などの返戻はございません。 別途、事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.8,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "保証料一括型金利プラン 12月に「保証料一括型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.600％ 年1.775％ 固定10年 店頭表示金利年5.400％より 年▲1.600％ 年3.800％"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "30 | 9,560 | 35 | 10,296 | 別途、事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_upfront_yen_per_million_35y",
+                         "value":  10296,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "ご契約金額100万円あたりの保証料の例示 期間（年） | 保証料（円） | 5 | 2,288 | 10 | 4,269 | 15 | 5,989 | 20 | 7,412 | 25 | 8,621 | 30 | 9,560 | 35 | 10,296 |"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.8,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "保証料一括型金利プラン 12月に「保証料一括型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.600％ 年1.775％ 固定10年 店頭表示金利年5.400％より 年▲1.600％ 年3.800％"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "ご融資利率に年0.1％を上乗せした金利が適用となります。 この場合、一括してお支払いいただく方法に比べ、毎月のご返済金額は多くなります。 お借入時に事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "2保証料分割型 保証料を金利に含み、毎月のご返済分と合わせてお支払いいただく方法。 ご融資利率に年0.1％を上乗せした金利が適用となります。"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  3.645,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/plan.html",
+                         "file":  "raw/kiraboshi/kinri.txt",
+                         "quote":  "融資手数料型金利プラン 12月に「融資手数料型金利プラン」をご利用いただいた場合 変動金利 店頭表示金利年3.375％より 年▲1.755％ 年1.620％ 固定10年 店頭表示金利年5.400％より 年▲1.755％ 年3.645％"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "3融資手数料型 お借入時に融資手数料として、お借入金額の2.2％を、「当行」へお支払いいただく方法。"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "※保証料は当行が負担いたします。 ※繰上返済時などの返戻はございません。 別途、事務取扱手数料33,000円を「保証会社」へお支払いいただきます。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/sentakujouzu/outline.html",
+                         "file":  "raw/kiraboshi/gaiyo.txt",
+                         "quote":  "団体信用生命保険 | 当行所定の団体信用生命保険にご加入いただきます（保険料は当行が負担いたします）。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/ganhoshou/hoshou.html",
+                         "file":  "raw/kiraboshi/danshingan.txt",
+                         "quote":  "ご融資利率 | 上記対象商品の店頭表示金利＋年0.1％ ※各種金利プランもあわせてご利用いただけますが、その場合も同金利を上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/3dai-shippei/hoshou.html",
+                         "file":  "raw/kiraboshi/danshin3dai.txt",
+                         "quote":  "ご融資利率 | 上記対象商品の店頭表示金利+年0.3％ ※各種金利プランもあわせてご利用いただけますが、その場合も同金利を上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.kiraboshibank.co.jp/kariru/juutaku/double-support/hoshou.html",
+                         "file":  "raw/kiraboshi/danshindouble.txt",
+                         "quote":  "ご融資利率 | 上記対象商品の店頭表示金利+年0.05％ ※各種金利プランもあわせてご利用いただけますが、その場合も同金利を上乗せさせていただきます。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料一括型の額と保証料分割型の上乗せ幅について、商品概要HTML（gaiyo）では35年10,296円・年0.1％上乗せだが、商品概要説明書PDF（gaiyopdf、2025年9月25日現在）では35年20,614円・年0.2％上乗せと記載され不一致。2026年12月適用金利表では分割型と一括型の差が全金利種で0.1％（例 変動1.875％と1.775％）であることからHTML値を採用したが、最新PDFとHTMLのどちらが正か要一次資料確認",
+                 "-- TODO: 要一次資料確認: 全期間固定35年のプランは住宅ローン「選択上手」には無く固定金利特約は最長20年のためfixed_fullプランは収録していない。フラット35（買取型）は別商品であり2026年12月金利は未取得",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利期間中・融資実行後10年以内・窓口11,000円（税込）を収録。10年超は無料、インターネットでの全額繰上返済の取扱は「-」と記載され金額の明記なし",
+                 "-- TODO: 要一次資料確認: ワイド団信・全疾病団信等その他の団信特約の金利上乗せ幅は公式ページで確認できず未収録",
+                 "-- TODO: 要一次資料確認: 住宅ローンガイドブックPDF（file.jsp?id=7980）はヘルパー取得がタイムアウトしmanifest未登録のため引用根拠として未使用"
+             ]
+}

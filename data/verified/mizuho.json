@@ -1,0 +1,209 @@
+{
+    "bank_id":  "mizuho",
+    "bank_name":  "みずほ銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（ローン取扱手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.275,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月適用・新規借入の最優遇適用金利（下限）。保証料はお借入金利に含まれ、一括払いは不要（lineupbranch保証料①）。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（ローン取扱手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.4,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利選択方式10年の最優遇適用金利（下限）。保証料は金利に含まれ団信上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定金利35年（固定31～35年金利・ローン取扱手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.98,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "全期間固定金利方式は借入期間11～35年で金利が分かれ、35年借入相当（31～35年区分）の最優遇金利を採用。全期間固定では借入時負担ゼロ型は選択不可。"
+                  },
+                  {
+                      "plan_label":  "変動金利（借入時負担ゼロ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.475,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  0,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "初期費用0円プラン。適用金利は取扱手数料型より年0.20％高い実効金利をrate_pctに採用（保証料の金利上乗せ幅の明示資料がなくaddonはnull、todo参照）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（借入時負担ゼロ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.6,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  0,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "初期費用0円プランの固定金利選択10年。rate_pctは取扱手数料型より年0.20％高い実効金利で、上乗せ幅の明示がないためguarantee_rate_addon_pctはnull（todo参照）。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "ペアローン団信",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  44000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "2026年12月にお借り入れいただく場合の当初の金利を表示しています"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "【繰上返済手数料】 インターネットバンキング（みずほダイレクト）：無料 店舗：44,000円 ※全額繰上完済につきましては店舗でのみ取り扱っております（インターネットバンキングではお手続きできません）。"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.275,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "| ローン取扱手数料型 | 借入時負担ゼロ型 | 金利 | 1.275％～ | 1.475％～ |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "みずほ銀行へ借入日までにかかる事務費用相当としてローン取扱手数料(お借入金額の2.2%)をお借入時に一括してお支払いいただきます"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.4,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "固定10年金利 | 3.40％～ | 3.60％～"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "みずほ銀行へ借入日までにかかる事務費用相当としてローン取扱手数料(お借入金額の2.2%)をお借入時に一括してお支払いいただきます"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.98,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "固定31～35年金利 | 3.98％～ |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "みずほ銀行へ借入日までにかかる事務費用相当としてローン取扱手数料(お借入金額の2.2%)をお借入時に一括してお支払いいただきます"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  1.475,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "金利 | 1.275％～ | 1.475％～ |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/tankikariire/index.html",
+                         "file":  "raw/mizuho/zerotype.txt",
+                         "quote":  "初期費用 | 0円"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.6,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/housingloancost/index.html",
+                         "file":  "raw/mizuho/kinriichiran.txt",
+                         "quote":  "固定10年金利 | 3.40％～ | 3.60％～"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/tankikariire/index.html",
+                         "file":  "raw/mizuho/zerotype.txt",
+                         "quote":  "初期費用 | 0円"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "(1)団体信用生命保険（特約なし団信（一般団信）） 保証料のお支払方式に応じた金利に上乗せする金利はありません。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "(2)がん保障特約付リビング・ニーズ特約付団体信用生命保険（がん団信） 保証料のお支払方式に応じた金利に年率0.1％上乗せした金利が適用されます。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "①一般団信によるペア…年率0.2％の上乗せ（ペアとなるお二人とも）"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.mizuhobank.co.jp/loan_housing/lineup/housingloan_lineup/index.html",
+                         "file":  "raw/mizuho/lineupbranch.txt",
+                         "quote":  "ワイド団信をご用意しています。この場合、保証料のお支払方式に応じた金利に年率0.3％上乗せした金利が適用されます。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 借入時負担ゼロ型はローン取扱手数料型より変動・固定10年とも年0.20％高い適用金利であり保証料を金利経由で支払う方式とみられるが、取得した一次資料（金利一覧・保証料の支払方法・借入時負担ゼロ型ページ・商品概要）に保証料の金利上乗せ幅（年0.2％）の明示がなかったため、guarantee_rate_addon_pctはnullとしrate_pctには実効適用金利を採用した",
+                 "-- TODO: 要一次資料確認: 全期間固定金利は借入期間区分で金利が異なる（11～15年3.53％～、16～20年3.71％～、21～25年3.84％～、26～30年3.92％～、31～35年3.98％～）。fixed_fullには35年借入相当の3.98％を採用した",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDFは取得できなかった（商品概要はHTML版『みずほ住宅ローン商品概要』で確認した）。みずほネット住宅ローン（ネットチャネル）専用プランの金利・手数料は未収録",
+                 "-- TODO: 要一次資料確認: がん団信の保障割合（50％／100％等の区分）の明示を一次資料で確認できず『がん団信』として収録した。ローン返済支援保険（がん・7大疾病補償）は別途保険料負担のため団信上乗せには含めていない",
+                 "-- TODO: 要一次資料確認: 全額繰上返済は店舗でのみ取り扱い44,000円であり、インターネットバンキング無料は一部繰上返済向けであるため、全額分は44,000円を採用した。固定金利選択の2年・3年・5年・15年・20年コースは対象範囲外として未収録"
+             ]
+}

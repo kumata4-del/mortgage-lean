@@ -1,0 +1,111 @@
+{
+  "bank_id": "yokohama",
+  "bank_name": "横浜銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/yokohama/kinri_shinchiku.txt", "quote": "2026年12月のお借入金利"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.295, "file": "raw/yokohama/kinri_shinchiku.txt", "quote": "横浜銀行の給与振込をご利用のお客さまは“さらにおトクな金利プラン”を併用でさらに▲0.03%おトク 変動金利型※1 年1.295%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/yokohama/shinchiku.txt", "quote": "住宅ローン事務取扱手数料 お借入金額×2.20％（税込み）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規借入・融資手数料型。Web申込（カンタン事前審査）・店頭表示金利から最大差引後の年1.325%に、給与振込等を要件とする「さらにおトクな金利プラン」年0.03%追加差引を併用した最も優遇された適用金利年1.295%。保証料は金利に含まれる。別途不動産担保取扱手数料33,000円（税込み）。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.47, "file": "raw/yokohama/kinri_shinchiku.txt", "quote": "横浜銀行の給与振込をご利用のお客さまは“さらにおトクな金利プラン”を併用でさらに▲0.03%おトク 変動金利型※1 年1.295% 店頭表示金利 年3.375%から 最大年▲2.080% 固定金利指定型10年※1 ※2 年3.470%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/yokohama/shinchiku.txt", "quote": "住宅ローン事務取扱手数料 お借入金額×2.20％（税込み）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規借入・融資手数料型・固定金利指定型10年。Web申込・最大差引後の年3.500%に「さらにおトクな金利プラン」年0.03%追加差引を併用した最も優遇された適用金利年3.470%。保証料は金利に含まれる。別途不動産担保取扱手数料33,000円（税込み）。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "変動金利（標準型・保証料一括前払い）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.435, "file": "raw/yokohama/kinri_hendo_kotei.txt", "quote": "変動金利型 | 固定金利指定型3年 | 固定金利指定型5年 | 固定金利指定型10年 | 店頭表示金利 | 3.375％ | 4.700％ | 5.000％ | 5.550％ | 融資手数料型 | 1.325％ | 2.650％ | 2.950％ | 3.500％ | 標準型 | 1.435％ | 2.760％ | 3.060％ | 3.610％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "標準型 不動産担保取扱手数料 33,000円 住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 20681, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "お借入金額100万円あたりの保証料は下表のとおりです お借入金額・お借入期間により、金額が異なります 期間(年) | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 保証料(円) | 4,580 | 8,544 | 11,982 | 14,834 | 17,254 | 19,137 | 20,681"},
+      "guarantee_rate_addon_pct": null,
+      "note": "新規借入・標準型。2026年12月1日～12月30日適用利率（新規お借入分）のWeb申込・最大差引後の適用金利年1.435%。「さらにおトクな金利プラン」年0.03%追加差引後の金利は標準型では直接記載がないため基本金利を収録（下記todo）。事務取扱手数料22,000円（税込み）をupfront_fee_yenとした。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（標準型・保証料一括前払い）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.61, "file": "raw/yokohama/kinri_hendo_kotei.txt", "quote": "変動金利型 | 固定金利指定型3年 | 固定金利指定型5年 | 固定金利指定型10年 | 店頭表示金利 | 3.375％ | 4.700％ | 5.000％ | 5.550％ | 融資手数料型 | 1.325％ | 2.650％ | 2.950％ | 3.500％ | 標準型 | 1.435％ | 2.760％ | 3.060％ | 3.610％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "標準型 不動産担保取扱手数料 33,000円 住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 20681, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "お借入金額100万円あたりの保証料は下表のとおりです お借入金額・お借入期間により、金額が異なります 期間(年) | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 保証料(円) | 4,580 | 8,544 | 11,982 | 14,834 | 17,254 | 19,137 | 20,681"},
+      "guarantee_rate_addon_pct": null,
+      "note": "新規借入・標準型・固定金利指定型10年。2026年12月適用利率（新規お借入分）のWeb申込・最大差引後の適用金利年3.610%。「さらにおトクな金利プラン」年0.03%追加差引後の金利は標準型では直接記載がないため基本金利を収録（下記todo）。事務取扱手数料22,000円（税込み）をupfront_fee_yenとした。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "全期間固定35年（超長期固定金利型・保証料一括前払い）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 4.16, "file": "raw/yokohama/kinri_shinchiku.txt", "quote": "超長期固定金利型※3 お借入時の金利が返済期間中ずっと変わらないプランです。 20年超35年以内 年4.160%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_kotei30.txt", "quote": "住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 20681, "file": "raw/yokohama/gaiyo_kotei30.txt", "quote": "お借入金額100万円あたりの保証料は下表のとおりです お借入金額・お借入期間により、金額が異なります 期間（年） | 25 | 30 | 35 | 保証料(円) | 17,254 | 19,137 | 20,681"},
+      "guarantee_rate_addon_pct": null,
+      "note": "新規借入・超長期固定金利型（20年超35年以内）。店頭表示金利からの金利引き下げおよび「さらにおトクな金利プラン」の適用はない適用金利年4.160%。融資手数料型は選択不可で、事務取扱手数料22,000円（税込み）＋保証料一括前払い。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "変動金利（標準型・保証料なし金利上乗せ）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "標準型 不動産担保取扱手数料 33,000円 住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "一部、お使いみちにより保証料をお支払いにならない方式もご選択になれますが、お借入金利は年0.2％高くなります"},
+      "note": "新規借入・標準型の保証料なし方式（お使いみちにより選択可の場合のみ）。基準となる適用金利は標準型変動金利年1.435%で、本プランのrate_pctには保証料上乗せ年0.2%を含めないためnullとした。事務取扱手数料22,000円（税込み）。"
+    },
+    {
+      "plan_label": "当初10年固定（標準型・保証料なし金利上乗せ）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "標準型 不動産担保取扱手数料 33,000円 住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/yokohama/gaiyo_hendo.txt", "quote": "一部、お使いみちにより保証料をお支払いにならない方式もご選択になれますが、お借入金利は年0.2％高くなります"},
+      "note": "新規借入・標準型の保証料なし方式（お使いみちにより選択可の場合のみ）。基準となる適用金利は標準型固定金利指定型10年年3.610%で、本プランのrate_pctには保証料上乗せ年0.2%を含めないためnullとした。事務取扱手数料22,000円（税込み）。"
+    },
+    {
+      "plan_label": "全期間固定35年（超長期固定金利型・保証料なし金利上乗せ）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/yokohama/gaiyo_kotei30.txt", "quote": "住宅ローン事務取扱手数料 22,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/yokohama/gaiyo_kotei30.txt", "quote": "一部、お使いみちにより保証料をお支払いにならない方式もご選択になれますが、お借入金利は年0.2％高くなります"},
+      "note": "新規借入・超長期固定金利型の保証料なし方式（お使いみちにより選択可の場合のみ）。基準となる適用金利は年4.160%で、本プランのrate_pctには保証料上乗せ年0.2%を含めないためnullとした。事務取扱手数料22,000円（税込み）。"
+    }
+  ],
+  "danshin": [
+    {"name": "地銀協一般団信", "addon_pct": {"value": 0, "file": "raw/yokohama/danshin.txt", "quote": "地銀協一般団信 金利の上乗せ | なし |"}},
+    {"name": "ガン保障特約付き団体信用生命保険", "addon_pct": {"value": 0.2, "file": "raw/yokohama/danshin.txt", "quote": "ガン保障特約付き団体信用生命保険 ガンと診断されたら住宅ローンが0円にダブル入院保障付き 金利の上乗せ | 0.20% |"}},
+    {"name": "3大疾病保障特約付き団体信用生命保険", "addon_pct": {"value": 0.25, "file": "raw/yokohama/danshin.txt", "quote": "3大疾病保障特約付き団体信用生命保険 悪性新生物・脳卒中・急性心筋こうそくに備える 金利の上乗せ | 0.25% |"}},
+    {"name": "8大疾病保障特約付き団体信用生命保険", "addon_pct": {"value": 0.3, "file": "raw/yokohama/danshin.txt", "quote": "8大疾病保障特約付き団体信用生命保険 8つの疾病保障でリスクを幅広くカバー ダブル入院保障＆奥さまガン保障付き 金利の上乗せ | 0.30% |"}},
+    {"name": "全傷病保障特約付き団体信用生命保険", "addon_pct": {"value": 0.35, "file": "raw/yokohama/danshin.txt", "quote": "全傷病保障特約付き団体信用生命保険（ダブルサポート団体信用生命保険） 幅広いケガ・病気のリスクをカバー 金利の上乗せ | 0.35% |"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/yokohama/danshin.txt", "quote": "ワイド団信 既往症があっても加入できる場合があります 金利の上乗せ | 0.30% |"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/yokohama/kuriage.txt", "quote": "全額繰り上げ返済 | 窓口 | インターネットバンキング | 44,000円 | 無料 |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 標準型（保証料一括前払い）にも給与振込等を要件とする「さらにおトクな金利プラン」年0.03%追加差引が適用されるが、追加差引後の適用金利（変動年1.405%・固定10年年3.58%への換算値）の直接記載が取得資料になく、標準型のrate_pctは基本の最大差引金利を収録した",
+    "-- TODO: 要一次資料確認: 固定金利指定型3年・5年および固定金利型15年・20年も提供されるが、本タスク指定の変動・当初10年固定・全期間固定35年以外の金利タイプは未収録",
+    "-- TODO: 要一次資料確認: 商品概要説明書は公式サイトでHTML版（gaiyo_hendo / gaiyo_kotei30）として提供されておりPDF版のリンクは確認できなかったため、HTML版概要説明書を取得して保証料・手数料の根拠とした",
+    "-- TODO: 要一次資料確認: 保証料なし方式は「一部、お使いみちにより」選択できる場合のみと記載されており、すべての借入で選択可能かは不明"
+  ]
+}

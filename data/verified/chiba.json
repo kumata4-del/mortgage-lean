@@ -1,0 +1,343 @@
+{
+    "bank_id":  "chiba",
+    "bank_name":  "千葉銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（保証料一括前払い型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.5,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  20688,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入れ時の割引後金利（店頭表示年3.375％より年1.875％割引）。保証料上乗せ・団信特約上乗せは含めない。保証料は35年・借入金額100万円あたり20,688円。事務手数料は銀行44,000円に保証会社11,000円が別途必要（合計55,000円の記載なし。upfront_fee_yenは銀行分44,000円を収録）。"
+                  },
+                  {
+                      "plan_label":  "変動金利（保証料金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.5,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "保証料を支払わない場合の上乗せ幅は年0.2％～0.4％と幅があり下限年0.2％を収録。rate_pctは保証料上乗せ・団信特約上乗せを含めない割引後金利。事務手数料は銀行44,000円に保証会社11,000円が別途必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利（保証料一括前払い型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.41,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  20688,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入れ時の割引後金利（店頭表示年5.660％より年2.250％割引）。保証料上乗せ・団信特約上乗せは含めない。保証料は35年・借入金額100万円あたり20,688円。事務手数料は銀行44,000円に保証会社11,000円が別途必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.41,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "保証料を支払わない場合の上乗せ幅は年0.2％～0.4％と幅があり下限年0.2％を収録。rate_pctは保証料上乗せ・団信特約上乗せを含めない割引後金利。事務手数料は銀行44,000円に保証会社11,000円が別途必要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料一括前払い型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  5.17,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  20688,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "全期間固定金利は借入期間31年～35年以内の店頭表示金利年5.170％（割引なし）。保証料上乗せ・団信特約上乗せは含めない。保証料は35年・借入金額100万円あたり20,688円。事務手数料は銀行44,000円に保証会社11,000円が別途必要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  5.17,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "全期間固定金利は借入期間31年～35年以内の年5.170％。保証料を支払わない場合の上乗せ幅は年0.2％～0.4％と幅があり下限年0.2％を収録。rate_pctは保証料上乗せ・団信特約上乗せを含めない。事務手数料は銀行44,000円に保証会社11,000円が別途必要。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "11疾病団信（生活習慣病団信（がん先進30付））",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病団信（三大疾病重点型全傷病団信（がん先進30付））",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "3大疾病団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "連生がん団信（ペアローン・連帯債務住宅ローン限定）",
+                        "addon_pct":  0.35
+                    },
+                    {
+                        "name":  "11疾病団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "連生がん団信",
+                        "addon_pct":  0.35
+                    }
+                ],
+    "full_prepay_fee_yen":  33000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_kinri_plan/kinri_housing",
+                         "file":  "raw/chiba/kinri.txt",
+                         "quote":  "2026年12月の割引後金利"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "窓口扱い（※2） 一部繰上返済 | 33,000円（税込） | 全額繰上返済 | 33,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.5,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_kinri_plan/kinri_housing",
+                         "file":  "raw/chiba/kinri.txt",
+                         "quote":  "変動金利 年1.500%（店頭表示金利年3.375％より1.875％割引）"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_upfront_yen_per_million_35y",
+                         "value":  20688,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "保証料 ご利用期間 | 保証料金額 | 5年 | 4,580円 | 10年 | 8,544円 | 15年 | 11,982円 | 20年 | 14,834円 | 25年 | 17,254円 | 30年 | 19,137円 | 35年 | 20,688円 |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.5,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_kinri_plan/kinri_housing",
+                         "file":  "raw/chiba/kinri.txt",
+                         "quote":  "変動金利 年1.500%（店頭表示金利年3.375％より1.875％割引）"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "※保証料をお支払いにならない方法もご選択できます。その場合、お借入れにかかる適用利率は店頭表示の利率に対し年0.2％～0.4％上乗せとなります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.41,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_kinri_plan/kinri_housing",
+                         "file":  "raw/chiba/kinri.txt",
+                         "quote":  "10年固定金利 年3.410%（店頭表示金利年5.660％より2.250％割引）"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[2].guarantee_upfront_yen_per_million_35y",
+                         "value":  20688,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "保証料 ご利用期間 | 保証料金額 | 5年 | 4,580円 | 10年 | 8,544円 | 15年 | 11,982円 | 20年 | 14,834円 | 25年 | 17,254円 | 30年 | 19,137円 | 35年 | 20,688円 |"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.41,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_kinri_plan/kinri_housing",
+                         "file":  "raw/chiba/kinri.txt",
+                         "quote":  "10年固定金利 年3.410%（店頭表示金利年5.660％より2.250％割引）"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "※保証料をお支払いにならない方法もご選択できます。その場合、お借入れにかかる適用利率は店頭表示の利率に対し年0.2％～0.4％上乗せとなります。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  5.17,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_new",
+                         "file":  "raw/chiba/top.txt",
+                         "quote":  "全期間固定金利(35年) 5.170%"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_upfront_yen_per_million_35y",
+                         "value":  20688,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "保証料 ご利用期間 | 保証料金額 | 5年 | 4,580円 | 10年 | 8,544円 | 15年 | 11,982円 | 20年 | 14,834円 | 25年 | 17,254円 | 30年 | 19,137円 | 35年 | 20,688円 |"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  5.17,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_new",
+                         "file":  "raw/chiba/top.txt",
+                         "quote":  "全期間固定金利(35年) 5.170%"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "銀行事務取扱手数料 | 44,000円（税込） | 保証会社事務取扱手数料 | 11,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "※保証料をお支払いにならない方法もご選択できます。その場合、お借入れにかかる適用利率は店頭表示の利率に対し年0.2％～0.4％上乗せとなります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/housing_details/new_outline",
+                         "file":  "raw/chiba/gaiyo.txt",
+                         "quote":  "保険金によりローンの残額が返済される団体信用生命保険に加入していただきます（保険料は当行負担）"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_cancer",
+                         "file":  "raw/chiba/danshin_cancer.txt",
+                         "quote":  "・がん団信にご加入いただく場合は、ちばぎん保証（株）保証付住宅ローン、無担保住宅ローンは金利上乗せなし、上記以外の商品については通常のお借入れ利率に年0.1％上乗せされます（店頭表示金利＋年0.1％）。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_11shippei",
+                         "file":  "raw/chiba/danshin_11.txt",
+                         "quote":  "＜ちばぎん保証（株）保証付 住宅ローン＞ 上乗せ金利：＋0.1％"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_injuries",
+                         "file":  "raw/chiba/danshin_injuries.txt",
+                         "quote":  "●全傷病団信（三大疾病重点型全傷病団信（がん先進30付））にご加入いただく場合は、通常のお借入れ利率に年0.3％上乗せされます(店頭表示金利＋年0.3％)。"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_3shippei",
+                         "file":  "raw/chiba/danshin_3dai.txt",
+                         "quote":  "●3大疾病団信にご加入いただく場合は、通常のお借入れ利率に年0.3％上乗せされます（店頭表示金利＋年0.3％）。"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_wide",
+                         "file":  "raw/chiba/danshin_wide.txt",
+                         "quote":  "●ワイド団信にご加入いただく場合は、通常のお借入れ利率に年0.3％上乗せされます（店頭表示金利＋年0.3％）。"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.35,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_joint_life_cancer",
+                         "file":  "raw/chiba/danshin_joint_cancer.txt",
+                         "quote":  "●連生がん団信にご加入いただく場合は、通常のお借入れ利率に年0.35％上乗せされます（店頭表示金利＋年0.35％）。"
+                     },
+                     {
+                         "path":  "danshin[7].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_11shippei",
+                         "file":  "raw/chiba/danshin_11.txt",
+                         "quote":  "＜ちばぎん保証（株）保証付 住宅ローン＞ 上乗せ金利：＋0.1％"
+                     },
+                     {
+                         "path":  "danshin[8].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_injuries",
+                         "file":  "raw/chiba/danshin_injuries.txt",
+                         "quote":  "全傷病団信（三大疾病重点型全傷病団信（がん先進30付））にご加入いただく場合は、通常のお借入れ利率に年0.3％上乗せされます"
+                     },
+                     {
+                         "path":  "danshin[9].addon_pct",
+                         "value":  0.35,
+                         "url":  "https://www.chibabank.co.jp/kojin/services/loan/housing/group_insurance/gi_joint_life_cancer",
+                         "file":  "raw/chiba/danshin_joint_cancer.txt",
+                         "quote":  "連生がん団信にご加入いただく場合は、通常のお借入れ利率に年0.35％上乗せされます"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 事務手数料は銀行事務取扱手数料44,000円と保証会社事務取扱手数料11,000円が別々に記載されており合計額（55,000円）の記載がないため、upfront_fee_yenには銀行分44,000円のみを収録。保証会社分11,000円を加えた合計額を採用するか要確認",
+                 "-- TODO: 要一次資料確認: 保証料を支払わない場合の金利上乗せは年0.2％～0.4％と幅があり、期間・条件別の正確な上乗せ幅が取得資料に明示されていないため下限年0.2％を収録",
+                 "-- TODO: 要一次資料確認: 固定金利2年・3年・5年・7年・15年・20年も提供されるが、本タスク指定の変動・当初10年固定・全期間固定35年以外の金利タイプは未収録",
+                 "-- TODO: 要一次資料確認: 全額繰上返済は窓口扱い33,000円を収録。インターネットでの一部繰上返済は無料と記載されるが、インターネットでの全額繰上返済手数料の明記なし",
+                 "-- TODO: 要一次資料確認: がん団信の上乗せなしはちばぎん保証（株）保証付住宅ローン・無担保住宅ローンの場合であり、上記以外の商品では年0.1％上乗せ。本住宅ローン（保証付）として0％を収録",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（pamphlet）は取得したが抽出テキストが文字化けしており引用根拠に使用できず、手数料・保証料はHTML版商品詳細（gaiyo）から取得"
+             ]
+}

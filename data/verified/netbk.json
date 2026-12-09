@@ -1,0 +1,181 @@
+{
+    "bank_id":  "netbk",
+    "bank_name":  "ドコモSMTBネット銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型・対面相談コース通期引下げプラン）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.6,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "対面相談コース新規お借入れ・通期引下げプラン変動金利の表示金利（物件価格の80％以下で借入れの場合）。物件価格の80％超は年1.70％。保証料は商品概要説明書に「保証料は当社が負担します」とあり別途なし。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型・対面相談コース当初引下げプラン）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.969,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "対面相談コース新規お借入れ・当初引下げプランの固定10年借入金利（最下限表示）。通期引下げプランの固定10年は年3.329％で、当初特約期間中の金利としてはこちらが最も優遇されるため採用。保証料は当社負担で別途なし。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（融資手数料型・対面相談コース当初引下げプラン）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.899,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "対面相談コース新規お借入れ・当初引下げプランの固定35年借入金利（最下限表示）。通期引下げプランの固定35年は年5.769％。当初引下げは当初特約期間（固定35年の場合は35年）を重視した引下げ幅。保証料は当社負担で別途なし。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（スゴ団信・3大疾病50プラン／基本プラン）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "3大疾病100プラン（50歳以下・40歳未満）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "3大疾病100プラン（50歳以下・40歳以上）",
+                        "addon_pct":  0.4
+                    },
+                    {
+                        "name":  "3大疾病50プラン（50歳超）",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "3大疾病100プラン（50歳超）",
+                        "addon_pct":  0.4
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/real/kinri/",
+                         "file":  "raw/netbk/kinriR.txt",
+                         "quote":  "※2026年12月1日現在の適用金利"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.netbk.co.jp/contents/charge-homeloan/",
+                         "file":  "raw/netbk/charge.txt",
+                         "quote":  "全額繰上返済手数料 | 変動金利期間中 | 無料 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.6,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/real/kinri/",
+                         "file":  "raw/netbk/kinriR.txt",
+                         "quote":  "当社人気No.1 「通期引下げプラン」変動金利 物件価格の80％以下でお借入れの場合 年1.60%"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.netbk.co.jp/contents/resources/pdf/gaiyo_hl_260410p.pdf",
+                         "file":  "raw/netbk/gaiyo.txt",
+                         "quote":  "事務取扱手数料 融資金額の 2.2％に相当する金額（消費税込）がかかります。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  2.969,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/real/kinri/",
+                         "file":  "raw/netbk/kinriR.txt",
+                         "quote":  "固定10年 | 年2.969% | 年4.87% | 年-1.901% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.netbk.co.jp/contents/resources/pdf/gaiyo_hl_260410p.pdf",
+                         "file":  "raw/netbk/gaiyo.txt",
+                         "quote":  "事務取扱手数料 融資金額の 2.2％に相当する金額（消費税込）がかかります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.899,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/real/kinri/",
+                         "file":  "raw/netbk/kinriR.txt",
+                         "quote":  "固定35年 | 年3.899% | 年7.31% | 年-3.411% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.netbk.co.jp/contents/resources/pdf/gaiyo_hl_260410p.pdf",
+                         "file":  "raw/netbk/gaiyo.txt",
+                         "quote":  "事務取扱手数料 融資金額の 2.2％に相当する金額（消費税込）がかかります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "3大疾病50プラン 上乗せ金利が発生しない、基本となるプランです。 | さらに安心 ３大疾病100プラン ガン、脳卒中、急性心筋梗塞の3大疾病のリスクをさらにカバーするためのプランです。 | | 40歳未満のかた | 40歳以上のかた | 上乗せ金利 | なし | +0.2% | +0.4% |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "3大疾病50プラン 上乗せ金利が発生しない、基本となるプランです。 | さらに安心 ３大疾病100プラン ガン、脳卒中、急性心筋梗塞の3大疾病のリスクをさらにカバーするためのプランです。 | | 40歳未満のかた | 40歳以上のかた | 上乗せ金利 | なし | +0.2% | +0.4% |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.4,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "3大疾病50プラン 上乗せ金利が発生しない、基本となるプランです。 | さらに安心 ３大疾病100プラン ガン、脳卒中、急性心筋梗塞の3大疾病のリスクをさらにカバーするためのプランです。 | | 40歳未満のかた | 40歳以上のかた | 上乗せ金利 | なし | +0.2% | +0.4% |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "基本プラン 上乗せ金利が発生しない、基本となるプランです。 | さらに安心 3大疾病プラン ガン、脳卒中、急性心筋梗塞の3大疾病のリスクをさらにカバーするためのプランです。 | | 3大疾病 50 | 3大疾病 100 | 上乗せ金利 | なし | +0.25% | +0.4% |"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.4,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "基本プラン 上乗せ金利が発生しない、基本となるプランです。 | さらに安心 3大疾病プラン ガン、脳卒中、急性心筋梗塞の3大疾病のリスクをさらにカバーするためのプランです。 | | 3大疾病 50 | 3大疾病 100 | 上乗せ金利 | なし | +0.25% | +0.4% |"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.netbk.co.jp/contents/lineup/home-loan/danshin/",
+                         "file":  "raw/netbk/danshin.txt",
+                         "quote":  "ワイド団信 上乗せ金利+0.3%/年 高血圧、糖尿病、肝炎などの健康上の理由から、団体信用生命保険への加入が認められないお客さまでも、「ワイド団信」なら年0.3%の金利を上乗せすることで、ご加入いただける場合があります。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: WEB申込コースは2026年10月30日に新規受付を終了しており、対面相談コースの金利とは異なる旨の記載があるため、WEB申込コースの適用金利は未収録（2026年12月の新規申込みは対面相談コースで判定）",
+                 "-- TODO: 要一次資料確認: 当社または保証会社の審査結果によっては表示金利に年0.1%～0.55%上乗せとなる場合があり、採用した最下限金利には含めていない",
+                 "-- TODO: 要一次資料確認: 物件価格の80%超で借り入れる場合の変動金利（年1.70%）および借入期間35年超の金利上乗せ（35年超～40年は年0.07%、40年超～50年は年0.15%）は標準金利に含めていない",
+                 "-- TODO: 要一次資料確認: フラット35（買取型）は機構団信を利用する別商品で金利・手数料体系が異なるため、対面相談コースの固定金利特約タイプのみを収録しフラット35は未収録",
+                 "-- TODO: 要一次資料確認: スゴ団信の上乗せ金利は50歳以下／50歳超および40歳未満／40歳以上の年齢区分により分かれており、区分ごとのプランとして収録した（がん50%・がん100%単独の特約名ではなく3大疾病50／100プランとして提供）"
+             ]
+}

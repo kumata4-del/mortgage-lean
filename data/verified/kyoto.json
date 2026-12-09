@@ -1,0 +1,273 @@
+{
+    "bank_id":  "kyoto",
+    "bank_name":  "京都銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（保証料一括前払い型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.675,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20620,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月にお借り入れいただいた場合の京銀住宅ローン金利プラン（通常プラン）の最下限金利。保証料分割後払方式の上乗せ（年0.2％）と団信特約の上乗せは含めない。保証料一括前払額は元利均等返済型・35年・借入金額100万円あたり。"
+                  },
+                  {
+                      "plan_label":  "変動金利（保証料金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.675,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は上記最下限金利（保証料上乗せを除く）に保証料分割後払方式の年0.2％が加わる。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利（保証料一括前払い型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.8,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20620,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月にお借り入れいただいた場合の京銀住宅ローン金利プラン（通常プラン）の特約期間固定金利10年の最下限金利。保証料上乗せと団信特約上乗せは含めない。保証料一括前払額は元利均等返済型・35年・借入金額100万円あたり。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.8,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は上記最下限金利（保証料上乗せを除く）に保証料分割後払方式の年0.2％が加わる。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料一括前払い型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.95,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20620,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月にお借り入れいただいた場合の全期間固定金利プランの最下限金利。保証料上乗せと団信特約上乗せは含めない。保証料一括前払額は元利均等返済型・35年・借入金額100万円あたり。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.95,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は上記最下限金利（保証料上乗せを除く）に保証料分割後払方式の年0.2％が加わる。団信特約の上乗せは含めない。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協団体信用生命保険）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約付団体信用生命保険",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "3大疾病保障特約付団体信用生命保険",
+                        "addon_pct":  0.15
+                    },
+                    {
+                        "name":  "ライフサポート団体信用生命保険",
+                        "addon_pct":  0.25
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "2026年12月にお借り入れいただいた場合の最下限金利"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.kyotobank.co.jp/syouhin/pdf/jyutaku.pdf",
+                         "file":  "raw/kyoto/jyutakuPdf.txt",
+                         "quote":  "○「ダイレクトバンキングによる個人ローン繰上返済・固定金利予約サービス」のご利用 インターネットで一部繰上返済、繰上完済、固定金利特約の予約が手数料無料でご利用いただけます。"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.675,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "変動 金利 | 年3.575% | 年1.675%"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/syouhin/pdf/jyutaku.pdf",
+                         "file":  "raw/kyoto/jyutakuPdf.txt",
+                         "quote":  "お借入時、保証会社に対して手数料・保証料をお支払いいただきます。 手数料：1 件につき 55,000 円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_upfront_yen_per_million_35y",
+                         "value":  20620,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "35年 | 元利均等返済型 | 4,580円 | 8,544円 | 11,982円 | 14,834円 | 17,254円 | 19,137円 | 20,620円 |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.675,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "変動 金利 | 年3.575% | 年1.675%"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/syouhin/pdf/jyutaku.pdf",
+                         "file":  "raw/kyoto/jyutakuPdf.txt",
+                         "quote":  "お借入時、保証会社に対して手数料・保証料をお支払いいただきます。 手数料：1 件につき 55,000 円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "※「保証料分割後払方式」をご選択の場合は、店頭表示金利から上記金利を差し引いた後、「年0.2％」を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.8,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "10年 | 年5.60% | 年3.80% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/syouhin/pdf/jyutaku.pdf",
+                         "file":  "raw/kyoto/jyutakuPdf.txt",
+                         "quote":  "お借入時、保証会社に対して手数料・保証料をお支払いいただきます。 手数料：1 件につき 55,000 円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[2].guarantee_upfront_yen_per_million_35y",
+                         "value":  20620,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "35年 | 元利均等返済型 | 4,580円 | 8,544円 | 11,982円 | 14,834円 | 17,254円 | 19,137円 | 20,620円 |"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.8,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "10年 | 年5.60% | 年3.80% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/syouhin/pdf/jyutaku.pdf",
+                         "file":  "raw/kyoto/jyutakuPdf.txt",
+                         "quote":  "お借入時、保証会社に対して手数料・保証料をお支払いいただきます。 手数料：1 件につき 55,000 円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan",
+                         "file":  "raw/kyoto/campKinri.txt",
+                         "quote":  "※「保証料分割後払方式」をご選択の場合は、店頭表示金利から上記金利を差し引いた後、「年0.2％」を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.95,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "最下限 金利 年3.95%"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "《手数料》1件につき55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_upfront_yen_per_million_35y",
+                         "value":  20620,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "35年 | 元利均等返済型 | 4,580円 | 8,544円 | 11,982円 | 14,834円 | 17,254円 | 19,137円 | 20,620円 |"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  3.95,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "最下限 金利 年3.95%"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "《手数料》1件につき55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kyotobank.co.jp/kojin/campaign/kinriplan_kotei_all",
+                         "file":  "raw/kyoto/campKotei.txt",
+                         "quote":  "※「保証料分割後払方式」をご選択の場合は､適用金利に「年0.2％」を加えた金利となります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.kyotobank.co.jp/kojin/loan/jyutaku/danshin/index.html",
+                         "file":  "raw/kyoto/danshin.txt",
+                         "quote":  "なお、京都銀行が保険料を負担しますので、お客さまのご負担はありません。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.kyotobank.co.jp/kojin/loan/jyutaku/shouhin/gan",
+                         "file":  "raw/kyoto/danshinGan.txt",
+                         "quote":  "お借入時の年齢 | 上乗せ金利 | 満20歳以上満45歳以下 | なし |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.15,
+                         "url":  "https://www.kyotobank.co.jp/kojin/loan/jyutaku/shouhin/3dai",
+                         "file":  "raw/kyoto/danshin3dai.txt",
+                         "quote":  "お借入時の年齢 | 上乗せ金利 | 満20歳以上満40歳未満 | 年0.15% |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.kyotobank.co.jp/kojin/loan/jyutaku/danshin/life/",
+                         "file":  "raw/kyoto/danshinLife.txt",
+                         "quote":  "お借入時の年齢 | 上乗せ金利 | 満20歳以上満40歳未満 | 年0.25% |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 3大疾病金利プラン（2026年12月の変動最下限年1.475%・保証料込み・Web申込サービス等と3大疾病保障特約付団信加入が条件）は保証料上乗せを含むため、通常プランの上乗せを除いたrate_pctへの換算根拠が公式資料で明示されず未採用。通常プラン変動1.675%・10年固定3.80%を採用",
+                 "-- TODO: 要一次資料確認: 保証料一括前払額は元利均等返済型35年の20,620円を採用。元金均等返済型35年は16,373円と返済方式で異なるが、ランクの違いではないため未採用"
+             ]
+}

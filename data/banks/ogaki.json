@@ -1,0 +1,156 @@
+{
+  "bank_id": "ogaki",
+  "bank_name": "大垣共立銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {
+    "value": "2026-12",
+    "file": "raw/ogaki/kinriok.txt",
+    "quote": "上記金利は、2026年12月に借り入れした場合の金利であり、適用金利は毎月見直され、実際の借入日の金利が適用されます。"
+  },
+  "plans": [
+    {
+      "plan_label": "変動金利（金利OKプラン・保証料一括前払型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {
+        "value": 1.525,
+        "file": "raw/ogaki/kinriok.txt",
+        "quote": "金利変動型 |\n年1.525％ |"
+      },
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {
+        "value": 55000,
+        "file": "raw/ogaki/sim.txt",
+        "quote": "事務手数料（消費税込）\n55,000円"
+      },
+      "guarantee_upfront_yen_per_million_35y": {
+        "value": 20664,
+        "file": "raw/ogaki/shohi.txt",
+        "quote": "住宅ローン「フットワーク」におけるご融資金額100万円あたりの期間別保証料（早見表）\n5年 |\n4,579円 |\n10年 |\n8,545円 |\n15年 |\n11,981円 |\n20年 |\n14,835円 |\n25年 |\n17,259円 |\n30年 |\n19,139円 |\n35年 |\n20,664円"
+      },
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅ローン「フットワーク」の金利OKプラン適用金利（2026年12月1日～31日、給与振込指定＋クレジットカード口座振替契約等の要件あり）。rate_pctは保証料・団信特約の上乗せを含まない公表適用金利。保証料一括前払方式は借入100万円あたり・35年20,664円（公式FAQ早見表）。事務手数料55,000円は保証会社あて33,000円＋OKBあて特別金利事務手数料22,000円で、シミュレーションページに55,000円と表示。"
+    },
+    {
+      "plan_label": "変動金利（金利OKプラン・保証料後払方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {
+        "value": 1.525,
+        "file": "raw/ogaki/kinriok.txt",
+        "quote": "金利変動型 |\n年1.525％ |"
+      },
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {
+        "value": 55000,
+        "file": "raw/ogaki/sim.txt",
+        "quote": "事務手数料（消費税込）\n55,000円"
+      },
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅ローン「フットワーク」の金利OKプラン適用金利（2026年12月1日～31日）。保証料後払方式は「保証料は金利に含まれます」とされるが、上乗せ率（年%）の数値公表を公式資料で確認できずguarantee_rate_addon_pctはnull。rate_pctは公表適用金利（保証料・団信特約上乗せを含まない表示）。事務手数料55,000円（保証会社あて33,000円＋OKBあて特別金利事務手数料22,000円）は保証料方式によらず必要。"
+    },
+    {
+      "plan_label": "当初10年固定（金利OKプラン・保証料一括前払型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {
+        "value": 4.35,
+        "file": "raw/ogaki/kinriok.txt",
+        "quote": "固定金利選択型10年 |\n年4.350％ |"
+      },
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {
+        "value": 55000,
+        "file": "raw/ogaki/sim.txt",
+        "quote": "事務手数料（消費税込）\n55,000円"
+      },
+      "guarantee_upfront_yen_per_million_35y": {
+        "value": 20664,
+        "file": "raw/ogaki/shohi.txt",
+        "quote": "住宅ローン「フットワーク」におけるご融資金額100万円あたりの期間別保証料（早見表）\n5年 |\n4,579円 |\n10年 |\n8,545円 |\n15年 |\n11,981円 |\n20年 |\n14,835円 |\n25年 |\n17,259円 |\n30年 |\n19,139円 |\n35年 |\n20,664円"
+      },
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅ローン「フットワーク」の金利OKプラン適用金利（2026年12月1日～31日、給与振込指定＋クレジットカード口座振替契約等の要件あり）。rate_pctは保証料・団信特約の上乗せを含まない公表適用金利。保証料一括前払方式は借入100万円あたり・35年20,664円（公式FAQ早見表）。事務手数料55,000円は保証会社あて33,000円＋OKBあて特別金利事務手数料22,000円で、シミュレーションページに55,000円と表示。"
+    },
+    {
+      "plan_label": "当初10年固定（金利OKプラン・保証料後払方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {
+        "value": 4.35,
+        "file": "raw/ogaki/kinriok.txt",
+        "quote": "固定金利選択型10年 |\n年4.350％ |"
+      },
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {
+        "value": 55000,
+        "file": "raw/ogaki/sim.txt",
+        "quote": "事務手数料（消費税込）\n55,000円"
+      },
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅ローン「フットワーク」の金利OKプラン適用金利（2026年12月1日～31日）。保証料後払方式は「保証料は金利に含まれます」とされるが、上乗せ率（年%）の数値公表を公式資料で確認できずguarantee_rate_addon_pctはnull。rate_pctは公表適用金利（保証料・団信特約上乗せを含まない表示）。事務手数料55,000円（保証会社あて33,000円＋OKBあて特別金利事務手数料22,000円）は保証料方式によらず必要。"
+    }
+  ],
+  "danshin": [
+    {
+      "name": "一般団信（地銀協団体信用生命保険）",
+      "addon_pct": {
+        "value": 0,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "地銀協団体信用生命保険 | 上乗せなし |"
+      }
+    },
+    {
+      "name": "全疾病保障付団体信用生命保険",
+      "addon_pct": {
+        "value": 0.1,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "全疾病保障付団体信用生命保険 | 年0.1％ |"
+      }
+    },
+    {
+      "name": "3大疾病＋5つの重度慢性疾患保障付団体信用生命保険",
+      "addon_pct": {
+        "value": 0.2,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "3大疾病＋5つの重度慢性疾患保障付団体信用生命保険 | 年0.2％ |"
+      }
+    },
+    {
+      "name": "3大疾病＋5つの重度慢性疾患保障付団体信用生命保険プレミアム",
+      "addon_pct": {
+        "value": 0.3,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "3大疾病＋5つの重度慢性疾患保障付団体信用生命保険プレミアム | 年0.3％ |"
+      }
+    },
+    {
+      "name": "加入条件緩和型団体信用生命保険",
+      "addon_pct": {
+        "value": 0.5,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "加入条件緩和型団体信用生命保険 | 年0.5％ |"
+      }
+    },
+    {
+      "name": "夫婦連生団体信用生命保険",
+      "addon_pct": {
+        "value": 0.25,
+        "file": "raw/ogaki/danshin.txt",
+        "quote": "夫婦連生団体信用生命保険 | 年0.25％ |"
+      }
+    }
+  ],
+  "full_prepay_fee_yen": {
+    "value": 55000,
+    "file": "raw/ogaki/kuriage.txt",
+    "quote": "「全額繰り上げ返済」には、借入契約ごとに55,000円（消費税込）の全額繰り上げ返済手数料が必要です"
+  },
+  "todo": [
+    "-- TODO: 要一次資料確認: 保証料後払方式の金利上乗せ率（年%）が公式資料に数値で掲載されておらず確認できない",
+    "-- TODO: 要一次資料確認: フラット35（全期間固定）の2026年12月適用金利が公式ページに数値掲載されていない",
+    "-- TODO: 要一次資料確認: 団信の金利上乗せ幅は公式FAQ（2024年10月1日現在）に基づく。2026年12月時点の金利OKプランページには年0.10％～年0.50％の範囲表示のみあり、種別ごとの幅の最新個別ページでの再確認が望ましい"
+  ]
+}

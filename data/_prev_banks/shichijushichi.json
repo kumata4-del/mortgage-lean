@@ -1,0 +1,93 @@
+{
+  "bank_id": "shichijushichi",
+  "bank_name": "七十七銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/shichijushichi/kinri.txt", "quote": "ローン金利一覧（2026年12月3日現在）"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.15, "file": "raw/shichijushichi/lp.txt", "quote": "＜店頭申込＞年1.200％～（店頭表示金利最大▲2.175％）＜WEB申込＞年1.150％（店頭表示金利最大▲2.225％）"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/shichijushichi/lp.txt", "quote": "住宅ローンの案件組成費用として、ご融資金額の2.2%（消費税込）をお支払いいただきます。繰上返済時の返戻はございません"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利重視プラン（融資手数料型）。変動金利はWEB申込の最下限金利（店頭表示金利最大▲2.225％引下げ後）。LPページは2026年11月2日現在適用中表示で、2026年12月3日現在kinriの店頭表示金利（変動3.375％）は同水準。保証料は融資利率に含まれる旨LPに記載（別途一括払い不要）。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.1, "file": "raw/shichijushichi/lp.txt", "quote": "＜WEB申込＞◯当初2年間：年2.20％ ◯当初3年間：年2.25％ ◯当初5年間：年2.55％ ◯当初10年間：年3.10％"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/shichijushichi/lp.txt", "quote": "住宅ローンの案件組成費用として、ご融資金額の2.2%（消費税込）をお支払いいただきます。繰上返済時の返戻はございません"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利重視プラン（融資手数料型）の当初固定金利、WEB申込の当初10年間金利。当行所定の条件を満たすと年▲0.35％引下げの記載あり。マイホーム口ページには金利重視プランは借入れ当初は変動金利のみとの記載があり、固定金利の選択取扱いはLP概要による。"
+    },
+    {
+      "plan_label": "変動金利（保証料一括前払い型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/shichijushichi/gaiyo.txt", "quote": "通常型：申込１件につき ５５，０００円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 15457, "file": "raw/shichijushichi/gaiyo.txt", "quote": "保証期間 5年 10年 15年 20年 25年 30年 35年 40年 保証料率 3,457 6,455 9,025 11,178 12,941 14,354 15,457 16,313"},
+      "guarantee_rate_addon_pct": null,
+      "note": "セレクトプラン（通常型）・保証料一括支払（対面のみ）。適用金利は画像PDFのみに掲載されテキスト抽出不能のため未収録。保証料は融資金額100万円あたり・35年15,457円（保証料率0.15％行、一括支払方式の最低ランク）。取扱手数料55,000円（消費税込）。保証料は繰上返済時に一部返戻される場合あり（マイホーム口ページ）。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料一括前払い型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/shichijushichi/gaiyo.txt", "quote": "通常型：申込１件につき ５５，０００円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 15457, "file": "raw/shichijushichi/gaiyo.txt", "quote": "保証期間 5年 10年 15年 20年 25年 30年 35年 40年 保証料率 3,457 6,455 9,025 11,178 12,941 14,354 15,457 16,313"},
+      "guarantee_rate_addon_pct": null,
+      "note": "セレクトプラン（通常型）・保証料一括支払（対面のみ）の当初10年固定。適用金利は画像PDFのみに掲載されテキスト抽出不能のため未収録。保証料は融資金額100万円あたり・35年15,457円（保証料率0.15％行）。取扱手数料55,000円（消費税込）。"
+    },
+    {
+      "plan_label": "変動金利（保証料金利上乗せ型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/shichijushichi/gaiyo.txt", "quote": "通常型：申込１件につき ５５，０００円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/shichijushichi/gaiyo.txt", "quote": "所要資金に対する借入割合等により、０．１０％から０．５０％の保証料率が適用されます"},
+      "note": "セレクトプラン（通常型）・保証料分割支払（対面のみ）。適用金利は画像PDFのみに掲載されテキスト抽出不能のため未収録。保証料率は年0.10％～0.50％の幅があり下限0.1％を収録（融資利率に保証料率を上乗せ）。取扱手数料55,000円（消費税込）。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料金利上乗せ型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/shichijushichi/gaiyo.txt", "quote": "通常型：申込１件につき ５５，０００円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/shichijushichi/gaiyo.txt", "quote": "所要資金に対する借入割合等により、０．１０％から０．５０％の保証料率が適用されます"},
+      "note": "セレクトプラン（通常型）・保証料分割支払（対面のみ）の当初10年固定。適用金利は画像PDFのみに掲載されテキスト抽出不能のため未収録。保証料率は年0.10％～0.50％の幅があり下限0.1％を収録。取扱手数料55,000円（消費税込）。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/shichijushichi/insurance.txt", "quote": "一般団信付 住宅ローン 金利上乗せなし"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/shichijushichi/insurance.txt", "quote": "引受条件緩和型団信 （ワイド団信）付 住宅ローン 金利 +年0.30%"}},
+    {"name": "連生団信", "addon_pct": {"value": 0.2, "file": "raw/shichijushichi/insurance.txt", "quote": "連生団信付 住宅ローン 金利 +年0.20%"}},
+    {"name": "がん保障特約付", "addon_pct": {"value": 0.2, "file": "raw/shichijushichi/insurance.txt", "quote": "がん保険特約付 住宅ローン 金利 +年0.20%"}},
+    {"name": "連生がん団信", "addon_pct": {"value": 0.4, "file": "raw/shichijushichi/insurance.txt", "quote": "連生がん団信付 住宅ローン 金利 +年0.40%"}},
+    {"name": "3大疾病団信", "addon_pct": {"value": 0.3, "file": "raw/shichijushichi/insurance.txt", "quote": "3大疾病団信付 住宅ローン 金利 +年0.30%"}},
+    {"name": "ライフサポート団信（全傷病保障）", "addon_pct": {"value": 0.35, "file": "raw/shichijushichi/insurance.txt", "quote": "ライフサポート団信 （全傷病保障）付 住宅ローン 金利 +年0.35%"}},
+    {"name": "ダブルサポート団信", "addon_pct": {"value": 0.35, "file": "raw/shichijushichi/insurance.txt", "quote": "ダブルサポート団信付 住宅ローン 金利 +年0.35%"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/shichijushichi/tesuryo.txt", "quote": "繰上完済手数料 | | | 融資経過期間 | 5年以内 | 無料 | 5,500円"},
+  "todo": [
+    "-- TODO: 要一次資料確認: セレクトプラン（通常型）の適用金利（変動金利・当初固定金利）は公式サイトの画像PDF（77jutakuloan.pdf）のみに掲載され、ヘルパーのテキスト抽出では引用可能なテキストが得られなかったため rate_pct は未収録。店頭表示金利（2026年12月3日現在、kinri）は変動金利3.375％・固定10年4.750％",
+    "-- TODO: 要一次資料確認: 金利重視プラン（融資手数料型）の適用金利はLPページの「2026年11月2日現在適用中」表示に基づく。2026年12月3日現在kinriの店頭表示金利は変動3.375％・固定2年3.550％・3年3.600％・5年4.150％・10年4.750％とLP記載の基準と同水準であるが、割引適用金利自体の2026年12月付表示は未確認",
+    "-- TODO: 要一次資料確認: 全期間固定35年の自社商品は未確認（固定金利型の借入期間は上限25年）。〈七十七〉フラット35の店頭金利はkinriで確認（期間20年超・融資率9割以下3.850％ほか）したが諸費用未取得のためプラン未収録",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料（変動金利期間中、上記以外でのご返済の繰上完済）はインターネットバンキングで融資経過5年以内無料・5年超10年以内3,300円・10年超無料、窓口で5年以内5,500円と手数料一覧にあり、最安の無料（0円）を収録。5年超10年以内・10年超の窓口金額はテキスト抽出では列が判読できなかった",
+    "-- TODO: 要一次資料確認: 保証料一括支払方式の保証料表（gaiyo）は保証料率0.15％行が最低ランク（100万円あたり・35年15,457円）として収録。PDFレイアウト抽出で行ラベルがずれていたため、金額が保証料率に比例する関係と「一括支払方式の場合、保証料は0.15％からとなります」の注記で照合した",
+    "-- TODO: 要一次資料確認: がん保障特約の区分（がん50％/100％）は保険一覧ページに明記がなく「がん保険特約付住宅ローン 金利+年0.20％」を収録。債務返済支援保険付（金利+年0.20％）・失業信用費用保険付（金利+年0.20％）は団信ではないためdanshin未収録"
+  ]
+}

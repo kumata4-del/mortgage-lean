@@ -1,0 +1,90 @@
+{
+  "bank_id": "tokyostar",
+  "bank_name": "東京スター銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/tokyostar/kinri2.txt", "quote": "2026年12月1日現在"},
+  "plans": [
+    {
+      "plan_label": "スターワン住宅ローン（預金連動型）変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.9, "file": "raw/tokyostar/kinri2.txt", "quote": "お借り入れ基本金利（年率） | 変動金利型 | 6ヵ月 | 3.500% | 1.900% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/kinri2.txt", "quote": "事務手数料：融資実行日に、ご融資金額に対して2.2％（税込）の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "預金連動型スターワン住宅ローンの基本金利（預金連動対象預金残高と同額のローン残高には金利がかからない仕組み）。対象は税込年収1,000万円以上・借入3,000万円以上。団信特約金利は含めない。"
+    },
+    {
+      "plan_label": "スターワン住宅ローン（預金連動型）当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.6, "file": "raw/tokyostar/kinri2.txt", "quote": "固定金利型 | 3年 | 4.800% | 2.800% | 5年 | 5.050% | 3.050% | 10年 | 5.600% | 3.600% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/kinri2.txt", "quote": "事務手数料：融資実行日に、ご融資金額に対して2.2％（税込）の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "預金連動型スターワン住宅ローンの当初10年固定の基本金利。団信特約金利は含めない。"
+    },
+    {
+      "plan_label": "スターセレクト住宅ローン 変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 2.05, "file": "raw/tokyostar/kinri2.txt", "quote": "変動金利型 | 6ヵ月 | 3.500% | 3.600% ～ 3.900% | 2.050% ～ 2.650% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/select.txt", "quote": "（1件につき）融資実行日に、ご融資金額に対して2.2％の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "スターセレクト住宅ローンの変動金利は通常3.600%～3.900%、資産形成プラン引き下げ後2.050%～2.650%（2026年12月1日現在）。最優遇として引き下げ後の下限2.05%を採用。保証料は借入金利に含まれる。コンパクトマンション・リノベーションマンションの場合は別途保証会社へ55,000円の事務手数料がかかる（戸建て・マンション向け標準プランでは記載なし）。"
+    },
+    {
+      "plan_label": "スターセレクト住宅ローン 当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.15, "file": "raw/tokyostar/kinri2.txt", "quote": "10年 | 5.600% | 5.700% ～ 6.000% | 4.150% ～ 4.750% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/select.txt", "quote": "（1件につき）融資実行日に、ご融資金額に対して2.2％の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "スターセレクト住宅ローンの当初10年固定は通常5.700%～6.000%、資産形成プラン引き下げ後4.150%～4.750%。最優遇として引き下げ後の下限4.15%を採用。保証料は借入金利に含まれる。"
+    },
+    {
+      "plan_label": "スター住宅ローン 変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 2.4, "file": "raw/tokyostar/kinri2.txt", "quote": "変動金利型 | 6ヵ月 | 3.500% | 2.400% ～ 3.500% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/kinri2.txt", "quote": "事務手数料：融資実行日に、ご融資金額に対して2.2％～3.3％（税込）の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "永住権をお持ちでない外国籍のお客さま向けスター住宅ローン。変動金利2.400%～3.500%の下限を採用（給与振込口座指定で全期間1.10%引き下げ）。事務手数料は2.2%～3.3%の範囲の下限。保証料負担なし（保証会社を利用しない旨の記載あり）。"
+    },
+    {
+      "plan_label": "スター住宅ローン 当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.5, "file": "raw/tokyostar/kinri2.txt", "quote": "10年 | 5.600% | 4.500% ～ 5.600% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/tokyostar/kinri2.txt", "quote": "事務手数料：融資実行日に、ご融資金額に対して2.2％～3.3％（税込）の事務手数料をお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "永住権をお持ちでない外国籍のお客さま向けスター住宅ローン。当初10年固定4.500%～5.600%の下限を採用。事務手数料は2.2%～3.3%の範囲の下限。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（スター住宅ローン基本プラン）", "addon_pct": {"value": 0, "file": "raw/tokyostar/star.txt", "quote": "団体信用生命保険（保険料は銀行負担です）"}},
+    {"name": "団信なし（スターワン住宅ローン）", "addon_pct": {"value": 0, "file": "raw/tokyostar/starone.txt", "quote": "加入されない場合、特約金利はかかりません。"}},
+    {"name": "ワイド団信（スターワン住宅ローン／特約金利5）", "addon_pct": {"value": 0.204, "file": "raw/tokyostar/starone.txt", "quote": "ワイド団信（引受条件緩和型団体信用生命保険）* （特約金利５：年率0.204%）"}},
+    {"name": "がん団信（スターワン住宅ローン／特約金利6）", "addon_pct": {"value": 0.504, "file": "raw/tokyostar/starone.txt", "quote": "がん団信 （特約金利６：年率0.504%）"}},
+    {"name": "連生団信（スターワン住宅ローン／特約金利7）", "addon_pct": {"value": 0.408, "file": "raw/tokyostar/starone.txt", "quote": "連生団信 （特約金利７：年率0.408%）"}},
+    {"name": "がん団信（スターセレクト住宅ローン）", "addon_pct": {"value": 0.3, "file": "raw/tokyostar/kinri2.txt", "quote": "2.がん保障特約付リビング・ニーズ特約付団体信用生命保険（がん団信）をご利用の場合は、お借り入れ金利に0.3％上乗せとなります。"}},
+    {"name": "がん団信・ワイド団信（スター住宅ローン）", "addon_pct": {"value": 0.3, "file": "raw/tokyostar/kinri2.txt", "quote": "2.ガン保障特約付き団体信用生命保険・就業不能信用費用保険付きプランまたは3.ワイド団信プラン（引受条件緩和型団体信用生命保険）をご利用の場合は、お借り入れ金利に0.3％上乗せとなります。"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/tokyostar/starone_outline.txt", "quote": "※一部繰上返済、全部繰上返済、固定金利のご選択、返済休暇のご利用に伴う手数料は無料です。"},
+  "todo": [
+    "-- TODO: 要一次資料確認: スターセレクト住宅ローンの一般団信の上乗せ金利0%の明記は取得資料になく（がん団信の0.3%上乗せのみ明記）、一般団信単独のaddonは未収録とした",
+    "-- TODO: 要一次資料確認: 全期間固定35年（fixed_full）の取り扱いはなく、全商品とも変動金利型および固定金利型（3年・5年・10年）のみで当初固定終了後は変動金利型となるためfixed_fullは未収録",
+    "-- TODO: 要一次資料確認: スターセレクト住宅ローンのコンパクトマンション・リノベーションマンション向けは融資手数料2.2%に加え保証会社への事務手数料55,000円が別途かかるが、戸建て・マンション向け標準プランとの併記が商品説明書で混在しており、標準プランのupfront_fee_yenはnullとして注記に留めた",
+    "-- TODO: 要一次資料確認: スターワン住宅ローンは預金連動型であり、上記基本金利は預金残高で相殺される前の金利で、実際の利息負担は預金連動対象預金残高次第となる"
+  ]
+}

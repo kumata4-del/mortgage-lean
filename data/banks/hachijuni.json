@@ -1,0 +1,92 @@
+{
+  "bank_id": "hachijuni",
+  "bank_name": "八十二長野銀行（旧 八十二銀行）",
+  "fetched_at": "2026-12-09",
+  "rate_month": {
+    "value": "2026-12",
+    "file": "raw/hachijuni/kinri.txt",
+    "quote": "表示されている金利は、【2026年12月9日】にお借入れいただいた場合です。"
+  },
+  "plans": [
+    {
+      "plan_label": "変動金利型（保証料外枠方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.5, "file": "raw/hachijuni/jutaku.txt", "quote": "変動金利型\n年\n1.50\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 10293, "file": "raw/hachijuni/gaiyou.txt", "quote": "３５年     10,293 円 ～ 41,216 円   8,171 円 ～ 32,730 円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料外枠方式（元利均等・35年・100万円あたり最低10,293円。元金均等最低は8,171円）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    },
+    {
+      "plan_label": "変動金利型（保証料内枠方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 1.5, "file": "raw/hachijuni/jutaku.txt", "quote": "変動金利型\n年\n1.50\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/hachijuni/gaiyou.txt", "quote": "保証料はお借入利率に年０．１～０．４％上乗せさせていただきます。"},
+      "note": "保証料内枠方式（金利上乗せ年0.1～0.4%、最低0.1%）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    },
+    {
+      "plan_label": "固定金利選択型10年（保証料外枠方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.5, "file": "raw/hachijuni/jutaku.txt", "quote": "固定金利選択型\n固定10年\n年\n3.50\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 10293, "file": "raw/hachijuni/gaiyou.txt", "quote": "３５年     10,293 円 ～ 41,216 円   8,171 円 ～ 32,730 円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料外枠方式（元利均等・35年・100万円あたり最低10,293円。元金均等最低は8,171円）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    },
+    {
+      "plan_label": "固定金利選択型10年（保証料内枠方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 3.5, "file": "raw/hachijuni/jutaku.txt", "quote": "固定金利選択型\n固定10年\n年\n3.50\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/hachijuni/gaiyou.txt", "quote": "保証料はお借入利率に年０．１～０．４％上乗せさせていただきます。"},
+      "note": "保証料内枠方式（金利上乗せ年0.1～0.4%、最低0.1%）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    },
+    {
+      "plan_label": "全期間固定金利型20年超～40年以内（保証料外枠方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 4.05, "file": "raw/hachijuni/jutaku.txt", "quote": "全期間固定金利型\n20年超～40年以内\n年\n4.05\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 10293, "file": "raw/hachijuni/gaiyou.txt", "quote": "３５年     10,293 円 ～ 41,216 円   8,171 円 ～ 32,730 円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間固定金利型は当行にて初めて住宅ローンをご利用のお客さま向け。保証料外枠方式（元利均等・35年・100万円あたり最低10,293円。元金均等最低は8,171円）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    },
+    {
+      "plan_label": "全期間固定金利型20年超～40年以内（保証料内枠方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 4.05, "file": "raw/hachijuni/jutaku.txt", "quote": "全期間固定金利型\n20年超～40年以内\n年\n4.05\n%〜"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 22000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○銀行事務取扱手数料 ：２２，０００円（消費税等込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/hachijuni/gaiyou.txt", "quote": "保証料はお借入利率に年０．１～０．４％上乗せさせていただきます。"},
+      "note": "全期間固定金利型は当行にて初めて住宅ローンをご利用のお客さま向け。保証料内枠方式（金利上乗せ年0.1～0.4%、最低0.1%）。銀行事務手数料22,000円に加え保証会社事務取扱手数料33,000円（消費税等込）が別途必要。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/hachijuni/gaiyou.txt", "quote": "○ご加入いただきます（保険料当行負担）。"}},
+    {"name": "ガン保障プラン", "addon_pct": {"value": 0.1, "file": "raw/hachijuni/shippei.txt", "quote": "ガン保障プラン\n上乗せ金利：+0.1%"}},
+    {"name": "3大疾病＋5つの重度慢性疾患保障プラン", "addon_pct": {"value": 0.2, "file": "raw/hachijuni/shippei.txt", "quote": "3大疾病＋5つの重度慢性疾患保障プラン\n上乗せ金利：+0.2%"}},
+    {"name": "全疾病保障プラン", "addon_pct": {"value": 0.3, "file": "raw/hachijuni/shippei.txt", "quote": "全疾病保障プラン\n上乗せ金利：+0.3%"}},
+    {"name": "全疾病保障ベーシックプラン", "addon_pct": {"value": 0, "file": "raw/hachijuni/shippei.txt", "quote": "全疾病保障ベーシックプラン\n上乗せ金利：なし"}},
+    {"name": "夫婦連生ガン保障プラン", "addon_pct": {"value": 0.4, "file": "raw/hachijuni/shippei.txt", "quote": "夫婦連生ガン保障プラン\n上乗せ金利：+0.4%"}},
+    {"name": "ワイド団信（引受条件緩和型プラン）", "addon_pct": {"value": 0.3, "file": "raw/hachijuni/shippei.txt", "quote": "引受条件緩和型プラン\n（ワイド団信）\n上乗せ金利：+0.3%"}}
+  ],
+  "full_prepay_fee_yen": {"value": 33000, "file": "raw/hachijuni/gaiyou.txt", "quote": "○全額繰上返済を行う際は３３，０００円（消費税等込）の手数料をいただきます。"},
+  "todo": [
+    "-- TODO: 要一次資料確認: upfront_fee_yenは銀行事務取扱手数料22,000円のみ（保証会社事務取扱手数料33,000円は別途。合計55,000円を単一数値として引用できる資料は取得できなかった）",
+    "-- TODO: 要一次資料確認: 保証料外枠の35年・100万円あたりは元利均等最低10,293円を採用（元金均等最低は8,171円）"
+  ]
+}

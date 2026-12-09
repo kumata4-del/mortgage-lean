@@ -1,0 +1,86 @@
+{
+  "bank_id": "joyo",
+  "bank_name": "常陽銀行",
+  "fetched_at": "2026-12-10",
+  "rate_month": {"value": "2026-12", "file": "raw/joyo/kinri.txt", "quote": "2026年12月にお借り入れいただく場合の金利です。金利は原則として毎月見直しを行います。"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.575, "file": "raw/joyo/kinri.txt", "quote": "変動金利型 最大割引後適用金利 1.575%～"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/joyo/kinri.txt", "quote": "住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間重視プランの最大割引後適用金利の下限。店頭金利年3.375％から最大1.8％割引。保証料は当行負担のため保証料前払い・金利上乗せなし。"
+    },
+    {
+      "plan_label": "変動金利（定額手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 1.575, "file": "raw/joyo/kinri.txt", "quote": "変動金利型 最大割引後適用金利 1.575%～"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/joyo/kinri.txt", "quote": "銀行事務取扱手数料として55,000円（消費税込）、または住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間重視プランの最大割引後適用金利の下限。店頭金利年3.375％から最大1.8％割引。保証料は当行負担のため保証料前払い・金利上乗せなし。手数料は定額55,000円または融資金額の2.2％の選択制。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.4, "file": "raw/joyo/kinri.txt", "quote": "固定10年 | 年5.200％ | 年3.400％～3.600％"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/joyo/kinri.txt", "quote": "住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間重視プランの適用金利の下限。保証料は当行負担のため保証料前払い・金利上乗せなし。"
+    },
+    {
+      "plan_label": "当初10年固定（定額手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.4, "file": "raw/joyo/kinri.txt", "quote": "固定10年 | 年5.200％ | 年3.400％～3.600％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/joyo/kinri.txt", "quote": "銀行事務取扱手数料として55,000円（消費税込）、または住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間重視プランの適用金利の下限。保証料は当行負担のため保証料前払い・金利上乗せなし。手数料は定額55,000円または融資金額の2.2％の選択制。"
+    },
+    {
+      "plan_label": "全期間固定（融資手数料型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.2, "file": "raw/joyo/kinri.txt", "quote": "全期間完全固定 | 年6.000％ | 年4.200％～4.400％"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/joyo/kinri.txt", "quote": "住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間完全固定の適用金利の下限。保証料は当行負担のため保証料前払い・金利上乗せなし。"
+    },
+    {
+      "plan_label": "全期間固定（定額手数料型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 4.2, "file": "raw/joyo/kinri.txt", "quote": "全期間完全固定 | 年6.000％ | 年4.200％～4.400％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/joyo/kinri.txt", "quote": "銀行事務取扱手数料として55,000円（消費税込）、または住宅ローン取扱手数料として融資金額の2.2％（消費税込）がかかります。"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間完全固定の適用金利の下限。保証料は当行負担のため保証料前払い・金利上乗せなし。手数料は定額55,000円または融資金額の2.2％の選択制。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/joyo/shohiyou.txt", "quote": "団体信用生命保険料 | 死亡・高度障害時に住宅ローンが全額返済となります。 常陽銀行の住宅ローンなら、保険料は常陽銀行が負担します。"}},
+    {"name": "がん団信（がん保障特約）", "addon_pct": {"value": 0.1, "file": "raw/joyo/danshin.txt", "quote": "がんと診断確定されたら、ローン残高が0円になります！死亡・高度障害に加え、がんと診断確定された場合にも、住宅ローン残高全額が保険金として支払われる特約をご用意！お借入れ金利に年0.1％上乗せすることでご加入いただけます。"}},
+    {"name": "ライフサポート団信", "addon_pct": {"value": 0.2, "file": "raw/joyo/danshin.txt", "quote": "ライフサポート団信なら、3大疾病（がん・脳卒中・急性心筋こうそく）保障に加え、全傷病（精神障害を除く）により所定の就業不能状態が12ヶ月を越えて継続した場合にも、住宅ローン残高全額を保険金としてお支払いします！さらに、全傷病（精神障害を除く）により所定の就業不能状態が3ヶ月を越えて継続した場合には、月々のローン返済額を保障します！お借入れ金利に年0.2％上乗せすることでご加入いただけます。"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/joyo/danshin.txt", "quote": "通常団信よりも加入しやすくなったワイド団信をご用意！これまで健康上の理由により通常団信に加入できなかった方でもご加入いただける場合があります。（すべての方が加入できるわけではありません）お借入れ金利に年0.3％上乗せすることでご利用いただけます。"}}
+  ],
+  "full_prepay_fee_yen": {"value": 22000, "file": "raw/joyo/kuriage.txt", "quote": "変動金利 一部繰上返済 ※金額によらず | 5,500円 | 無料 | | 全部繰上返済 | 22,000円 | 取扱いなし"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 全国保証付住宅ローン商品概要PDF（jutakuloan_zenkokuhosho_gaiyo.pdf）はヘルパーで取得したがテキスト抽出が空（raw/joyo/gaiyo.txt は1文字）で内容を確認できなかった。めぶき信用保証付の手数料・保証料はHTML資料で確認済み。",
+    "-- TODO: 要一次資料確認: 採用した適用金利は全期間重視プランの最大割引時（給与振込等複数条件）の下限であり、割引幅は審査結果や借入内容で決定される。条件を満たさない場合の金利は未収録",
+    "-- TODO: 要一次資料確認: 金利一覧の3年固定特別金利キャンペーン・当初3年／5年／15年固定、常陽銀行フラット35およびエコ住宅ローン等の別プランは本タスク対象タイプ（変動・当初10年・全期間固定）のため未収録"
+  ]
+}

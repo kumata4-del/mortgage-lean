@@ -1,0 +1,308 @@
+{
+    "bank_id":  "gunma",
+    "bank_name":  "群馬銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（全期間重視コース・保証料一括前払方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.645,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  5154,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「金利選択プラン」全期間重視コースの変動金利（2026年12月お借入れ時）。保証料は借入時一括払い（融資100万円あたり・35年5,154円～36,074円の幅があり下限を収録、審査結果により異なる）。rate_pctは保証料上乗せ・団信特約上乗せを含まない。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "変動金利（全期間重視コース・保証料銀行払方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.645,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.05,
+                      "note":  "保証料を一括払いせず金利に上乗せする方式。rate_pctは保証料一括前払方式の金利（上乗せを含まない）。上乗せ幅は年0.05％～年0.35％の幅があり下限0.05％を収録（審査結果により異なる）。なお2026年12月の金利一覧では保証料銀行払方式の変動金利は年1.845％と表示されている（一括前払方式比+0.20％）。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "固定金利10年（当初期間重視コース・保証料一括前払方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  5154,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「金利選択プラン」当初期間重視コースの当初固定金利10年（対象期間2026年11月1日～2026年12月30日の新規借入向け）。保証料は借入時一括払い（融資100万円あたり・35年5,154円～36,074円の幅があり下限を収録）。rate_pctは保証料上乗せ・団信特約上乗せを含まない。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "固定金利10年（当初期間重視コース・保証料銀行払方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.05,
+                      "note":  "保証料を一括払いせず金利に上乗せする方式。rate_pctは保証料一括前払方式の金利（上乗せを含まない）。上乗せ幅は年0.05％～年0.35％の幅があり下限0.05％を収録（審査結果により異なる）。なお2026年12月の金利一覧では保証料銀行払方式の固定金利10年は年3.200％と表示されている（一括前払方式比+0.20％）。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定金利型・通常（保証料一括前払方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  6.15,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  5154,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "全期間固定金利型住宅ローンの通常金利（2026年12月お借入れ時、保証料一括前払方式）。ZEH住宅・ZEH-M・LCCM住宅向けは年6.050％と0.1％優遇されるが住宅の性能条件付きのため通常の年6.150％を収録。保証料は借入時一括払い（融資100万円あたり・35年5,154円～36,074円の幅があり下限を収録）。rate_pctは保証料上乗せ・団信特約上乗せを含まない。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定金利型・通常（保証料銀行払方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  6.15,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.05,
+                      "note":  "全期間固定金利型住宅ローンの通常金利で保証料を一括払いせず金利に上乗せする方式。rate_pctは保証料一括前払方式の金利（上乗せを含まない）。上乗せ幅は年0.05％～年0.35％の幅があり下限0.05％を収録（審査結果により異なる）。なお2026年12月の金利一覧では保証料銀行払方式の通常金利は年6.350％と表示されている（一括前払方式比+0.20％）。ZEH住宅向けの一括前払方式金利は年6.050％。保証取扱手数料55,000円（消費税含む）が別途必要。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "ガン保障特約付住宅ローン",
+                        "addon_pct":  0.05
+                    },
+                    {
+                        "name":  "夫婦連生団信付住宅ローン",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "夫婦連生ガン団信付住宅ローン",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "3大疾病プラス5ワイド保障付住宅ローン",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ライフサポート団信付住宅ローン",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ワイド団信付住宅ローン",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  5500,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "新規お借入利率（2026年12月にお借入れの場合）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  5500,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "| 一部繰上返済手数料 | 全額繰上返済手数料 | 変動金利期間中 | 5,500円 （消費税含む） | 5,500円 （消費税含む） |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.645,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "全期間重視コース お借入時からご完済までの全期間の金利を重視するコース。 期間中、ずーっと店頭金利から 年2.230％差引いた金利が適用されます。 2026年12月にお借入れした場合の当初適用金利 変動金利 | 年1.645%"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_upfront_yen_per_million_35y",
+                         "value":  5154,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "（例）ご融資金額100万円あたりの保証料金額 ご融資期間 | 保証料 | 10年 | 2,136円～14,952円 | 20年 | 3,710円～25,964円 | 25年 | 4,315円～30,204円 | 30年 | 4,786円～33,493円 | 35年 | 5,154円～36,074円 |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.645,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "全期間重視コース お借入時からご完済までの全期間の金利を重視するコース。 期間中、ずーっと店頭金利から 年2.230％差引いた金利が適用されます。 2026年12月にお借入れした場合の当初適用金利 変動金利 | 年1.645%"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "別途、保証料はいただきません。ただし、適用するご融資利率は保証料一括前払方式の金利に年0.05％～年0.35％上乗せした利率となります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "当初期間重視コース お借入時から固定金利期間終了時までの当初金利を重視するコース。 期間別に下記の金利を適用いたします。 当初適用金利 固定金利3年 | 年2.150% | 固定金利5年 | 年2.425% | 固定金利7年 | 年2.900% | 固定金利10年 | 年3.000%"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[2].guarantee_upfront_yen_per_million_35y",
+                         "value":  5154,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "（例）ご融資金額100万円あたりの保証料金額 ご融資期間 | 保証料 | 10年 | 2,136円～14,952円 | 20年 | 3,710円～25,964円 | 25年 | 4,315円～30,204円 | 30年 | 4,786円～33,493円 | 35年 | 5,154円～36,074円 |"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "当初期間重視コース お借入時から固定金利期間終了時までの当初金利を重視するコース。 期間別に下記の金利を適用いたします。 当初適用金利 固定金利3年 | 年2.150% | 固定金利5年 | 年2.425% | 固定金利7年 | 年2.900% | 固定金利10年 | 年3.000%"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "別途、保証料はいただきません。ただし、適用するご融資利率は保証料一括前払方式の金利に年0.05％～年0.35％上乗せした利率となります。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  6.15,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "全期間固定金利型 通常 | 年6.150% | ZEH住宅 ・ZEH-M LCCM住宅 | 年6.050% | お借入れ期間中に変動金利、一定期間固定金利への変更はできません。 ※全期間固定金利型住宅ローンの詳しい商品概要等はこちらをご覧ください。 ※上記金利は、保証料一括前払方式を選択した場合の金利です。"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/koteikinri",
+                         "file":  "raw/gunma/kotei.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_upfront_yen_per_million_35y",
+                         "value":  5154,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/koteikinri",
+                         "file":  "raw/gunma/kotei.txt",
+                         "quote":  "（例）ご融資金額100万円あたりの保証料金額 ご融資期間 | 保証料 | 10年 | 2,136円～14,952円 | 20年 | 3,710円～25,964円 | 25年 | 4,315円～30,204円 | 30年 | 4,786円～33,493円 | 35年 | 5,154円～36,074円 |"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  6.15,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/course-shinki.html",
+                         "file":  "raw/gunma/course.txt",
+                         "quote":  "全期間固定金利型 通常 | 年6.150% | ZEH住宅 ・ZEH-M LCCM住宅 | 年6.050% | お借入れ期間中に変動金利、一定期間固定金利への変更はできません。 ※全期間固定金利型住宅ローンの詳しい商品概要等はこちらをご覧ください。 ※上記金利は、保証料一括前払方式を選択した場合の金利です。"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/koteikinri",
+                         "file":  "raw/gunma/kotei.txt",
+                         "quote":  "保証取扱手数料として、55,000円（消費税含む）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/koteikinri",
+                         "file":  "raw/gunma/kotei.txt",
+                         "quote":  "別途、保証料はいただきません。ただし、適用するご融資利率は保証料一括前払方式の金利に年0.05％～年0.35％上乗せした利率となります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.gunmabank.co.jp/kojin/kariru/jutaku/lineup/plan",
+                         "file":  "raw/gunma/plan.txt",
+                         "quote":  "当行指定の団体信用生命保険にご加入いただきます。団体信用生命保険にご加入いただけない場合は、本ローンは利用できません(保険料は不要です)。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※ガン保障恃約付住宅ローンは、上記金利に年0.05%上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※夫婦連生団信付住宅ローンは、上記金利に年0.20%上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※夫婦連生ガン団信付住宅ローンは、上記金利に年0.25%上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※「3大疾病プラス5」ワイド保障付住宅ローン・ライフサポート団信付住宅ローン・ワイド団信付住宅ローンは、上記金利に年0.30％上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※「3大疾病プラス5」ワイド保障付住宅ローン・ライフサポート団信付住宅ローン・ワイド団信付住宅ローンは、上記金利に年0.30％上乗せさせていただきます。"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.gunmabank.co.jp/kinri/jutaku3.html",
+                         "file":  "raw/gunma/kinri.txt",
+                         "quote":  "※「3大疾病プラス5」ワイド保障付住宅ローン・ライフサポート団信付住宅ローン・ワイド団信付住宅ローンは、上記金利に年0.30％上乗せさせていただきます。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料銀行払方式（保証料金利上乗せ型）の上乗せ幅は年0.05％～年0.35％の幅があり審査結果により異なるため下限0.05％を収録。2026年12月金利一覧の銀行払方式表示金利は一括前払方式比+0.20％（変動1.845％・固定10年3.200％・全期間固定6.350％）であり実際の上乗せ幅は要確認",
+                 "-- TODO: 要一次資料確認: 全期間固定金利型のZEH住宅・ZEH-M・LCCM住宅向け金利 年6.050％（保証料一括前払方式）は住宅の性能条件付き優遇のため通常 年6.150％を収録",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDFは公式商品ページ（金利選択プラン・全期間固定金利型）および金利一覧ページにPDFリンクがなく店頭説明書とされているため取得できず。保証料・手数料・繰上返済手数料の根拠は公式商品詳細HTMLページおよび手数料一覧ページで代替",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利期間中の窓口 5,500円（消費税含む）を収録。手数料一覧ページにインターネットバンキングによる住宅ローン全額繰上返済はできませんと明記がありネット料金はない"
+             ]
+}

@@ -1,0 +1,546 @@
+{
+    "bank_id":  "hokuriku",
+    "bank_name":  "北陸銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利型（ほくぎん住宅ローン・北陸三県・長野・高山・保証料一括前払い型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.875,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "給与振込指定者向け新規借入金利（2026年12月1日現在）。保証料は一括前払い方式を選択可能だが、35年・借入100万円あたりの保証料額は保証料一覧PDFの数値が判読不能のためnull（要一次資料確認）。取扱手数料33,000円は別途必要。金利内包方式（年0.2%上乗せ）も選択可能。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型2年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料一括前払い型）",
+                      "rate_type":  "fixed_2y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.2,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初2年固定の新規借入金利。保証料一括前払い方式の場合の35年・100万円あたり保証料は未確認のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型3年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料一括前払い型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.3,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初3年固定の新規借入金利。保証料一括前払い方式の場合の35年・100万円あたり保証料は未確認のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型5年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料一括前払い型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.85,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初5年固定の新規借入金利。保証料一括前払い方式の場合の35年・100万円あたり保証料は未確認のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型10年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料一括前払い型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  2.35,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初10年固定の新規借入金利。保証料一括前払い方式の場合の35年・100万円あたり保証料は未確認のためnull。"
+                  },
+                  {
+                      "plan_label":  "変動金利型（ほくぎん住宅ローン・北陸三県・長野・高山・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.875,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "保証料を金利に内包する方式を選択した場合、お借入金利に年0.2%上乗せとなる（北海道地区限定は上乗せなし）。rate_pctは上乗せを含まない表示金利。取扱手数料33,000円は別途必要。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型2年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料金利内包型）",
+                      "rate_type":  "fixed_2y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.2,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "当初2年固定。保証料金利内包方式は年0.2%上乗せ。rate_pctは上乗せを含まない表示金利。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型3年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料金利内包型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.3,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "当初3年固定。保証料金利内包方式は年0.2%上乗せ。rate_pctは上乗せを含まない表示金利。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型5年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料金利内包型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.85,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "当初5年固定。保証料金利内包方式は年0.2%上乗せ。rate_pctは上乗せを含まない表示金利。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型10年（ほくぎん住宅ローン・北陸三県・長野・高山・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  2.35,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "当初10年固定。保証料金利内包方式は年0.2%上乗せ。rate_pctは上乗せを含まない表示金利。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型2年（ほくぎん手数料定率型住宅ローン・北陸三県・長野・高山・融資手数料型）",
+                      "rate_type":  "fixed_2y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  0.85,
+                      "upfront_fee_pct":  1.1,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定率型の当初2年固定。保証料はお借入金利に含まれており、別途の保証料上乗せ率の表示はない。取扱手数料は融資金額×1.10%。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型3年（ほくぎん手数料定率型住宅ローン・北陸三県・長野・高山・融資手数料型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  0.9,
+                      "upfront_fee_pct":  1.1,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定率型の当初3年固定。保証料はお借入金利に含まれる。取扱手数料は融資金額×1.10%。"
+                  },
+                  {
+                      "plan_label":  "固定金利特約型5年（ほくぎん手数料定率型住宅ローン・北陸三県・長野・高山・融資手数料型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.41,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定率型の当初5年固定。保証料はお借入金利に含まれる。取扱手数料は融資金額×2.20%。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（フラット35・機構買取型・定額手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  3.9,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "フラット35（機構買取型）の融資率9割以下・返済期間21年以上の適用金利年3.900%。保証機関の保証は不要。その他手数料は返済用口座と給与受取口座が同一の場合55,000円、異なる場合110,000円。本JSONでは安い方の55,000円を採用。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（カーディフ一般団信、満18歳以上満50歳以下）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8大疾病保障団信（満18歳以上満50歳以下）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "8大疾病保障団信（満51歳以上満71歳未満）",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "全疾病保障団信（満18歳以上満50歳以下）",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "全疾病保障団信（満51歳以上満71歳未満）",
+                        "addon_pct":  0.4
+                    },
+                    {
+                        "name":  "ライフサポート団信制度（地銀協ライフサポート団信）",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8大疾病保障団信（満18歳以上50歳以下）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "全疾病保障団信（満18歳以上50歳以下）",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ライフサポート団信制度",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "夫婦連生保障（8大疾病保障付に加算・下限）",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  5500,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.hokugin.co.jp/kinri/jyutaku_loan.html",
+                         "file":  "raw/hokuriku/kinri_jyutaku.txt",
+                         "quote":  "2026年12月7日現在\n住宅ローン"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  5500,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "全額繰上返済    5,500 円                取り扱いなし"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.875,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "変動金利型\n変動\n年1.875％"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.2,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "固定金利特約型\n2年\n年1.20％"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  1.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "2年\n年1.20％\n3年\n年1.30％"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  1.85,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "3年\n年1.30％\n5年\n年1.85％"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  2.35,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "5年\n年1.85％\n10年\n年2.35％"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  1.875,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "変動金利型\n変動\n年1.875％"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "【金利内包方式】\n• 保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となりま"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  1.2,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "固定金利特約型\n2年\n年1.20％"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[6].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "【金利内包方式】\n• 保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となりま"
+                     },
+                     {
+                         "path":  "plans[7].rate_pct",
+                         "value":  1.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "2年\n年1.20％\n3年\n年1.30％"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[7].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "【金利内包方式】\n• 保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となりま"
+                     },
+                     {
+                         "path":  "plans[8].rate_pct",
+                         "value":  1.85,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "3年\n年1.30％\n5年\n年1.85％"
+                     },
+                     {
+                         "path":  "plans[8].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[8].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "【金利内包方式】\n• 保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となりま"
+                     },
+                     {
+                         "path":  "plans[9].rate_pct",
+                         "value":  2.35,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "5年\n年1.85％\n10年\n年2.35％"
+                     },
+                     {
+                         "path":  "plans[9].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_hokuriku.html",
+                         "file":  "raw/hokuriku/jyutaku_hokuriku.txt",
+                         "quote":  "取扱手数料 33,000円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[9].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/data/product_gaiyo/index_loan_jloan.pdf",
+                         "file":  "raw/hokuriku/gaiyou.txt",
+                         "quote":  "【金利内包方式】\n• 保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となりま"
+                     },
+                     {
+                         "path":  "plans[10].rate_pct",
+                         "value":  0.85,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "固定金利特約型\n2年\n年0.85％"
+                     },
+                     {
+                         "path":  "plans[10].upfront_fee_pct",
+                         "value":  1.1,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "取扱手数料 |\n2年、 3年固定金利特約型 ご融資金額×1.10％（消費税込）\n5年固定金利特約型 ご融資金額×2.20％（消費税込）"
+                     },
+                     {
+                         "path":  "plans[11].rate_pct",
+                         "value":  0.9,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "2年\n年0.85％\n3年\n年0.90％"
+                     },
+                     {
+                         "path":  "plans[11].upfront_fee_pct",
+                         "value":  1.1,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "取扱手数料 |\n2年、 3年固定金利特約型 ご融資金額×1.10％（消費税込）\n5年固定金利特約型 ご融資金額×2.20％（消費税込）"
+                     },
+                     {
+                         "path":  "plans[12].rate_pct",
+                         "value":  1.41,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "3年\n年0.90％\n5年\n年1.41％"
+                     },
+                     {
+                         "path":  "plans[12].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "取扱手数料 |\n2年、 3年固定金利特約型 ご融資金額×1.10％（消費税込）\n5年固定金利特約型 ご融資金額×2.20％（消費税込）"
+                     },
+                     {
+                         "path":  "plans[13].rate_pct",
+                         "value":  3.9,
+                         "url":  "https://www.hokugin.co.jp/kinri/jyutaku_loan.html",
+                         "file":  "raw/hokuriku/kinri_jyutaku.txt",
+                         "quote":  "返済期間（21年以上） |\n3.900% |"
+                     },
+                     {
+                         "path":  "plans[13].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyuko/",
+                         "file":  "raw/hokuriku/flat35.txt",
+                         "quote":  "返済用口座と給与のお受取口座が同一の場合：55,000円（消費税込）"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/danshin/",
+                         "file":  "raw/hokuriku/danshin_top.txt",
+                         "quote":  "お借入金利に上乗せ |\n満18歳以上\n満50歳以下 |\n金利の上乗せはありません |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "8大疾病保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.2％加算 |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "満51歳以上満71歳未満 |\nお借入金利に年0.3％加算 |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "全疾病団信保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.3％加算 |"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.4,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "満51歳以上満71歳未満 |\nお借入金利に年0.4％加算 |"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "ライフサポート団信制度 |\nお借入金利に年0.25％加算 |"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/jyutaku_teiritu_hokuriku.html",
+                         "file":  "raw/hokuriku/teiritu_hokuriku.txt",
+                         "quote":  "カーディフ一般団信 |\nなし"
+                     },
+                     {
+                         "path":  "danshin[7].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "8大疾病保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.2％加算"
+                     },
+                     {
+                         "path":  "danshin[8].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "全疾病団信保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.3％加算"
+                     },
+                     {
+                         "path":  "danshin[9].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "ライフサポート団信制度 |\nお借入金利に年0.25％加算"
+                     },
+                     {
+                         "path":  "danshin[10].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hokugin.co.jp/loan/jyutaku/cost.html",
+                         "file":  "raw/hokuriku/cost.txt",
+                         "quote":  "夫婦連生保障 |\n8大疾病保障付のお借入金利に\n年0.3％～0.35％加算"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料一括前払い方式の保証料額（返済期間35年・借入100万円あたり）。商品概要説明書は「保証料額は保証料率表をご参照ください」とあるのみで、かかる諸費用ページの例示は返済期間20年・1,000万円で167,730円（100万円あたり16,773円）の表示にとどまる。保証料一覧PDF（index_loan_hosyo.pdf）の抽出テキストは文字化けしており35年の数値を確実に引用できないため、guarantee_upfront_yen_per_million_35yはnullとした。",
+                 "-- TODO: 要一次資料確認: 団信の上乗せ金利は商品によって異なる。かかる諸費用ページでは8大疾病保障が満50歳以下年0.2%・満51歳以上年0.3%、全疾病保障が年0.3%・年0.4%、ライフサポート団信制度が年0.25%とあるが、ほくぎん手数料定率型住宅ローンのページでは8大疾病保障団信が満50歳以下上乗せなし・満51歳以上年0.3%、全疾病保障団信が年0.1%・年0.4%、地銀協ライフサポート団信が年0.05%と異なる。本JSONのdanshinはかかる諸費用ページ（一般的なほくぎん住宅ローン向け）の値で年齢帯ごとに記載した。がん保障は8大疾病保障団信に含まれ単独の上乗せ幅の表示はない。",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利期間中・特約期間以外では窓口5,500円。インターネットバンキングでは一部繰上返済のみ取り扱い、全額繰上返済は取り扱いなしのため、窓口5,500円を採用した。固定金利特約期間中の繰上返済手数料は繰上返済額に応じて22,000円〜44,000円。",
+                 "-- TODO: 要一次資料確認: 本JSONの金利は北陸三県・長野・高山で新規にご検討のお客さま向けページの金利（給与振込指定者向け）。北海道地区向け・その他地域向けのほくぎん住宅ローンおよび手数料定率型住宅ローンは別ページがあり、金利が異なる可能性がある。",
+                 "-- TODO: 要一次資料確認: フラット35のその他手数料は返済用口座と給与のお受取口座が同一の場合55,000円、異なる場合110,000円。本JSONでは安い方の55,000円を採用した。フラット35の適用金利は融資率9割以下・返済期間21年以上の年3.900%（融資率9割超は年4.410%）。"
+             ]
+}

@@ -1,0 +1,220 @@
+{
+    "bank_id":  "ncb",
+    "bank_name":  "西日本シティ銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  {
+                       "value":  "2026-12",
+                       "file":  "raw/ncb/kenchiku.txt",
+                       "quote":  "2026年12月7日～2027年1月8日お借り入れ分の割引金利（年率）"
+                   },
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（保証料一括型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  {
+                                       "value":  1.675,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "変動金利型 | 保証料一括型 | 1.675％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月7日～2027年1月8日お借り入れ分の割引金利（NCB建築名人・変動金利型・保証料一括型）。適用には当行の住宅ローンのみで新たにお借り入れいただくこと、給与振込または年金振込の指定、前年度税込年収400万円以上等の条件あり。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  },
+                  {
+                      "plan_label":  "変動金利（保証料分割型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  {
+                                       "value":  1.675,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "変動金利型 | 保証料一括型 | 1.675％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.2,
+                                                       "file":  "raw/ncb/kenchiku.txt",
+                                                       "quote":  "保証料分割型の場合は保証料一括型のご融資金利に0.2%～0.5%上乗せした金利を適用させていただきます。"
+                                                   },
+                      "note":  "金利表の保証料分割型の明示金利は年1.875%（保証料一括型年1.675%に年0.2%上乗せした数値）。商品内容では分割型は一括型ご融資金利に0.2%～0.5%上乗せと幅があるため、rate_pctは上乗せを含まない保証料一括型金利とし、guarantee_rate_addon_pctは下限の0.2%を採用。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（保証料一括型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  {
+                                       "value":  3.85,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "10年固定 | 15年固定 | 20年固定 | 保証料 一括型 | 2.95％ | 3.10％ | 3.30％ | 3.85％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月7日～2027年1月8日お借り入れ分の割引金利（NCB建築名人・金利選択型10年固定・保証料一括型）。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（保証料分割型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  {
+                                       "value":  3.85,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "10年固定 | 15年固定 | 20年固定 | 保証料 一括型 | 2.95％ | 3.10％ | 3.30％ | 3.85％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.2,
+                                                       "file":  "raw/ncb/kenchiku.txt",
+                                                       "quote":  "保証料分割型の場合は保証料一括型のご融資金利に0.2%～0.5%上乗せした金利を適用させていただきます。"
+                                                   },
+                      "note":  "金利表の保証料分割型の明示金利は年4.05%（保証料一括型年3.85%に年0.2%上乗せした数値）。商品内容では分割型は一括型ご融資金利に0.2%～0.5%上乗せと幅があるため、rate_pctは上乗せを含まない保証料一括型金利とし、guarantee_rate_addon_pctは下限の0.2%を採用。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料一括型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  {
+                                       "value":  4.15,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "30年固定 | 35年固定 | 保証料 一括型 | 3.90％ | 3.90％ | 4.00％ | 4.10％ | 4.15％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月7日～2027年1月8日お借り入れ分の割引金利（NCB建築名人・全期間固定型35年固定・保証料一括型）。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（保証料分割型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  {
+                                       "value":  4.15,
+                                       "file":  "raw/ncb/kenchiku.txt",
+                                       "quote":  "30年固定 | 35年固定 | 保証料 一括型 | 3.90％ | 3.90％ | 4.00％ | 4.10％ | 4.15％"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/ncb/kenchiku.txt",
+                                              "quote":  "事務取扱手数料…55,000円（消費税込）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.2,
+                                                       "file":  "raw/ncb/kenchiku.txt",
+                                                       "quote":  "保証料分割型の場合は保証料一括型のご融資金利に0.2%～0.5%上乗せした金利を適用させていただきます。"
+                                                   },
+                      "note":  "金利表の保証料分割型の明示金利は年4.35%（保証料一括型年4.15%に年0.2%上乗せした数値）。商品内容では分割型は一括型ご融資金利に0.2%～0.5%上乗せと幅があるため、rate_pctは上乗せを含まない保証料一括型金利とし、guarantee_rate_addon_pctは下限の0.2%を採用。事務取扱手数料55,000円（消費税込）はupfront_fee_yenに計上。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協一般団信）",
+                        "addon_pct":  {
+                                          "value":  0,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "当行の指定する保険会社の団体信用生命保険にご加入いただきます。保険料は西日本シティ銀行が負担します。"
+                                      }
+                    },
+                    {
+                        "name":  "11疾病団信（生活習慣病団信α〈がん先進30付〉）",
+                        "addon_pct":  {
+                                          "value":  0.1,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "「11疾病団信」（生活習慣病団信α〈がん先進30付〉）または「三大疾病団信プラス」、「がん保障特約付リビング・ニーズ特約付団体信用生命保険」を選択される場合は0.1％上乗せされた金利が適用されます。"
+                                      }
+                    },
+                    {
+                        "name":  "三大疾病団信プラス",
+                        "addon_pct":  {
+                                          "value":  0.1,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "「11疾病団信」（生活習慣病団信α〈がん先進30付〉）または「三大疾病団信プラス」、「がん保障特約付リビング・ニーズ特約付団体信用生命保険」を選択される場合は0.1％上乗せされた金利が適用されます。"
+                                      }
+                    },
+                    {
+                        "name":  "がん保障特約付リビング・ニーズ特約付団体信用生命保険",
+                        "addon_pct":  {
+                                          "value":  0.1,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "「11疾病団信」（生活習慣病団信α〈がん先進30付〉）または「三大疾病団信プラス」、「がん保障特約付リビング・ニーズ特約付団体信用生命保険」を選択される場合は0.1％上乗せされた金利が適用されます。"
+                                      }
+                    },
+                    {
+                        "name":  "3大疾病保障特約付リビング・ニーズ特約付団体信用生命保険",
+                        "addon_pct":  {
+                                          "value":  0.2,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "「3大疾病保障特約付リビング・ニーズ特約付団体信用生命保険」を選択される場合は0.2％"
+                                      }
+                    },
+                    {
+                        "name":  "団体信用就業不能保障保険および3大疾病保障特約付リビング・ニーズ特約付団体信用生命保険",
+                        "addon_pct":  {
+                                          "value":  0.3,
+                                          "file":  "raw/ncb/kenchiku.txt",
+                                          "quote":  "「団体信用就業不能保障保険および3大疾病保障特約付リビング・ニーズ特約付団体信用生命保険」を選択される場合は0.3％"
+                                      }
+                    },
+                    {
+                        "name":  "連生団信",
+                        "addon_pct":  {
+                                          "value":  0.15,
+                                          "file":  "raw/ncb/danshin.txt",
+                                          "quote":  "連生団信の場合、通常のローン適用金利に年0.15%上乗せいたします。"
+                                      }
+                    },
+                    {
+                        "name":  "連生がん団信",
+                        "addon_pct":  {
+                                          "value":  0.3,
+                                          "file":  "raw/ncb/danshin.txt",
+                                          "quote":  "連生がん団信の場合、通常のローン適用金利に年0.30%上乗せいたします。"
+                                      }
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  null
+                    }
+                ],
+    "full_prepay_fee_yen":  {
+                                "value":  0,
+                                "file":  "raw/ncb/housing.txt",
+                                "quote":  "インターネットバンキングでの繰上返済なら、手数料無料！"
+                            },
+    "todo":  [
+                 "-- TODO: 要一次資料確認: NCB住宅ローン アドバンス（融資手数料型・変動金利、実行金額×2.200%）は表示日が2026年10月1日現在で2026年12月適用の金利表を確認できず未収録。ページ見出しの変動金利年1.440%～とアドバンス～プレミアページ中の適用金利年1.525%で数値が異なり、2026年12月時点の適用金利は要確認。アドバンス～プレミア（年収700万円以上・公務員限定、融資手数料型）は変動金利が2026年11月30日までのお借入分との注記があり2026年12月適用の変動金利を確認できないため未収録",
+                 "-- TODO: 要一次資料確認: 保証料一括型の保証料（返済期間35年・借入100万円あたり）は公式ページに例示がなく（1,000万円・20年で148,100円～592,400円の例のみ）、guarantee_upfront_yen_per_million_35yはnullとした",
+                 "-- TODO: 要一次資料確認: 建築名人のエコ優遇（全期間0.10％金利割引）およびミックス型金利の割引（変動50％以上で固定金利部分年0.1％割引）は条件付きの追加割引のため標準の割引金利表には含めていない",
+                 "-- TODO: 要一次資料確認: ワイド団信の金利上乗せ幅は団信ページに明記がなく（その他団信は店舗へ問い合わせとの注記のみ）、addon_pctはnullとした",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料（変動金利期間中）は住宅ローントップの「インターネットバンキングでの繰上返済なら、手数料無料！」を採用し0円とした。窓口手数料は商品概要説明書PDF（2019年10月1日現在）で11,000円と記載され、建築名人ページ自体には繰上返済手数料の明記がないため要確認"
+             ]
+}

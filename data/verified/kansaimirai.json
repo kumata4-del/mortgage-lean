@@ -1,0 +1,305 @@
+{
+    "bank_id":  "kansaimirai",
+    "bank_name":  "関西みらい銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.145,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月1日現在・新規お借入れ・金利プラン条件クリア時の引下げ後金利（最下限）。保証料は金利に含まれる旨が手数料ページにあり別途なし。団信は入院保障付き一般団信の金利と一致。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.42,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利選択型・特約期間10年の引下げ後金利（融資手数料型・最下限）。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年以内（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.86,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "全期間固定金利型35年以内の最下限金利（融資手数料型）。"
+                  },
+                  {
+                      "plan_label":  "変動金利（一括前払い型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.175,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20610,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料一括前払い型。融資手数料は0円と手数料ページに明記。定額の保証会社事務取扱手数料55,000円をupfront_fee_yenとした。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（一括前払い型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.45,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20610,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利選択型・特約期間10年の引下げ後金利（一括前払い型）。保証料例は返済期間35年の金額。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年以内（一括前払い型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.89,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  20610,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "全期間固定金利型35年以内の最下限金利（一括前払い型）。"
+                  },
+                  {
+                      "plan_label":  "変動金利（保証料金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は一括前払い型金利（1.175％）に年0.2％を加えた金利と明記。合計値（算定値1.375％）の明記がないためrate_pctはnull。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は一括前払い型金利（3.450％）に年0.2％を加えた金利と明記。合計値（算定値3.650％）の明記がないためrate_pctはnull。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年以内（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.2,
+                      "note":  "適用金利は一括前払い型金利（3.890％）に年0.2％を加えた金利と明記。合計値（算定値4.090％）の明記がないためrate_pctはnull。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "入院保障付き一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "生活習慣病団信〈入院プラスα〉（あんしん11α）",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "団信メガMAX（三大疾病重点型全疾病保障付き団信）",
+                        "addon_pct":  null
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "2026年12月01日現在 金利（年利：％）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "＜全額繰上返済手数料＞（消費税等込） インターネット お取扱いできません。 店頭受付 金利 タイプ | 変動金利型 | 11,000円"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.145,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "変動金利 | 3.575% | 1.145% | 1.175% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.42,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "特約期間 10年 | 5.850% | 3.420% | 3.450% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.86,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "35年以内 | 3.860% | 3.890% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  1.175,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "変動金利 | 3.575% | 1.145% | 1.175% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_upfront_yen_per_million_35y",
+                         "value":  20610,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "20,610円（お借入期間35年、お借入金額100万円あたりの金額）"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.45,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "特約期間 10年 | 5.850% | 3.420% | 3.450% |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_upfront_yen_per_million_35y",
+                         "value":  20610,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "20,610円（お借入期間35年、お借入金額100万円あたりの金額）"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  3.89,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "35年以内 | 3.860% | 3.890% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_upfront_yen_per_million_35y",
+                         "value":  20610,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "20,610円（お借入期間35年、お借入金額100万円あたりの金額）"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "銀行事務取扱手数料 | 33,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[6].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "※「金利上乗せ型」の場合は、「一括前払い型」の金利に年0.2％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "銀行事務取扱手数料 | 33,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[7].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "※「金利上乗せ型」の場合は、「一括前払い型」の金利に年0.2％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[8].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/kansaimirai/feeRender.txt",
+                         "quote":  "銀行事務取扱手数料 | 33,000円（消費税等込）"
+                     },
+                     {
+                         "path":  "plans[8].guarantee_rate_addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/kansaimirai/kinriRender.txt",
+                         "quote":  "※「金利上乗せ型」の場合は、「一括前払い型」の金利に年0.2％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.kansaimiraibank.co.jp/kojin/jutaku/",
+                         "file":  "raw/kansaimirai/jutakuRender.txt",
+                         "quote":  "団体信用生命保険 | 当社の指定する団体信用生命保険に加入していただきます（保険料は当社が負担）。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（/pdf/syohingaiyo/jutaku.pdf）は403で取得不可。住宅ローン（新規）ページ内の商品概要欄で保証料・手数料・繰上返済手数料を代替確認した",
+                 "-- TODO: 要一次資料確認: 保証料金利上乗せ型の合計適用金利は一括前払い型金利+0.2％と明記されるが合計値の明記がないためrate_pctはnullとした（算定値: 変動1.375％・当初10年固定3.650％・全期間固定4.090％）",
+                 "-- TODO: 要一次資料確認: 生活習慣病団信〈入院プラスα〉（あんしん11α）と団信メガMAXの金利上乗せ幅の明記はないためaddon_pctはnullとした。変動金利（融資手数料型）の団信別金利1.275％・1.345％と入院保障付き一般団信1.145％の差（+0.130％・+0.200％）が算定値として考えられるが一次資料での明記要確認",
+                 "-- TODO: 要一次資料確認: ワイド団信・スーパー団信およびペア型住宅ローン連生団信の金利上乗せ幅は今回取得資料に明記がなく未収録",
+                 "-- TODO: 要一次資料確認: 金利プランの引下げ後金利は2026年10月1日～2027年3月31日の事前審査申込分で、給与振込＋他2項目の条件クリア時の最下限金利。固定金利選択型・全期間固定では別途固定金利設定手数料11,000円がかかる旨が手数料ページに明記"
+             ]
+}

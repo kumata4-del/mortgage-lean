@@ -1,0 +1,54 @@
+{
+  "bank_id": "mufg",
+  "bank_name": "三菱UFJ銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/mufg/kinri.txt", "quote": "ご利用の際には電話番号をお間違えのないようご注意ください。 （2026年12月1日現在）"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.445, "file": "raw/mufg/kinri.txt", "quote": "【ずーっと一律優遇コース】適用金利 | 変動金利 | 年1.445%（店頭表示金利 年3.625%）"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/mufg/kinri.txt", "quote": "■諸費用 借入時に借入金額の2.2％を当行へお支払いいただきます。 保証料は不要です。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・ずーっと一律優遇コース適用金利（2026年12月1日現在）。保証料は不要。団信特約上乗せは含めない。給与振込等の利用条件あり。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.59, "file": "raw/mufg/kinri.txt", "quote": "固定10年 | 年3.59%（店頭表示金利 年6.37%）"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/mufg/kinri.txt", "quote": "■諸費用 借入時に借入金額の2.2％を当行へお支払いいただきます。 保証料は不要です。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・最初に大きな優遇コース適用金利。保証料は不要。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "全期間固定35年相当（融資手数料型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.23, "file": "raw/mufg/kinri.txt", "quote": "全期間固定31～35年 | 年4.23% |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/mufg/kinri.txt", "quote": "■諸費用 借入時に借入金額の2.2％を当行へお支払いいただきます。 保証料は不要です。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・全期間固定コース。借入期間31～35年帯の金利を全期間固定35年相当として収録（21～25年4.04%・26～30年4.15%・36～40年4.27%は別帯）。保証料は不要。団信特約上乗せは含めない。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/mufg/top.txt", "quote": "団信は0円！もしもに備える保険もご用意 団体信用生命保険（団信）の保険料は当行が負担。死亡または所定の高度障害状態時には、住宅ローン残高が0円になります。"}},
+    {"name": "3大疾病50%", "addon_pct": {"value": 0.15, "file": "raw/mufg/sim.txt", "quote": "3大疾病50％ 金利コースの金利＋0.15%"}},
+    {"name": "7大疾病100%", "addon_pct": {"value": 0.3, "file": "raw/mufg/sim.txt", "quote": "7大疾病100％ 金利コースの金利＋0.3%"}},
+    {"name": "全疾病100%", "addon_pct": {"value": 0.5, "file": "raw/mufg/sim.txt", "quote": "全疾病100% 金利コースの金利＋0.5%"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/mufg/wide.txt", "quote": "ワイド団信 健康上の理由で団信にご加入できないお客さま向けに、引受範囲を拡大した「ワイド団信」もご用意しています。 ワイド団信の特長 持病や病歴があっても ご加入いただける場合があります 【疾病の一例】 上記以外の疾病についてもご加入いただける場合があります 住宅ローン金利に 年0.3％上乗せ お借入時年齢 50歳の誕生日 まで対象"}}
+  ],
+  "full_prepay_fee_yen": {"value": 16500, "file": "raw/mufg/tesuryo.txt", "quote": "期限前完済 期限前完済する場合には、次の手数料が必要です。 （消費税込） インターネット | 店頭窓口 | 16,500円 | 33,000円 |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 疾病保障付住宅ローンの「保険料支払型」は金利上乗せではなく毎月の保険料支払型のため、addon_pctとして未収録",
+    "-- TODO: 要一次資料確認: がん単独特約（がん50%・がん100%）は公式商品に見当たらず、がんは3大疾病・7大疾病・全疾病プランに含まれるため単独の団信プランとしては未収録",
+    "-- TODO: 要一次資料確認: 当初固定3年・20年等の期間も提供されるが、本タスク指定の変動・当初10年・全期間固定35年相当以外の金利タイプは未収録"
+  ]
+}

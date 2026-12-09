@@ -1,0 +1,282 @@
+{
+    "bank_id":  "hokkaido",
+    "bank_name":  "北海道銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利型（道銀住宅ローン）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.075,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  27500,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "給与（年金）振込または共通取引項目2項目等の条件適用金利（基準金利から年1.500%引下げ）。保証料は金利の中から銀行が保証会社に支払う方式で別途上乗せ率の表示なし。事務手数料27,500円は住宅新築・リフォーム等の場合（中古住宅購入は無料、借り換えは49,500円）。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型・当初10年固定（道銀住宅ローン）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.75,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  27500,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "特約期間10年の新規受付金利。保証料は金利の中から銀行が保証会社に支払う方式。事務手数料は住宅新築・リフォーム等の場合27,500円（中古住宅購入は無料）。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型・当初10年固定（シンプルプラン）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.65,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  27500,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "団体信用生命保険をシンプルな保障内容（カーディフ団信の死亡・高度障害保障）とした場合の金利。事務手数料は標準型と同一の商品概要説明書による。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型・当初3年固定（手数料定率型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1,
+                      "upfront_fee_pct":  1.1,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定率型は特約3年・5年のみ金利一覧に表示。保証料は金利の中から銀行が保証会社に支払う方式。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型・当初5年固定（手数料定率型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.91,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定率型の特約5年。上記手数料には保証会社あての事務取扱手数料を含む旨の記載あり。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（証券化ローン・フラット35・事務手数料定額型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  4.07,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  49500,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "証券化ローン（フラット35）の2026年12月実行分金利。融資期間21年以上・融資率9割以下の年4.07%（融資率9割超は年4.18%）。新機構団信（一般）付保の金利。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（証券化ローン・フラット35・手数料前取方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.85,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "証券化ローン（フラット35）の2026年12月実行分金利。融資期間21年以上・融資率9割以下の年3.85%（融資率9割超は年3.96%）。事務手数料前取方式（融資金額×2.20%）の場合。新機構団信（一般）付保の金利。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（死亡・高度障害保障）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8疾病保障（満31歳以上51歳未満）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8疾病保障（満51歳以上71歳未満）",
+                        "addon_pct":  0.15
+                    },
+                    {
+                        "name":  "全疾病保障（満18歳以上31歳未満）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "全疾病保障（満31歳以上51歳未満）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全疾病保障（満51歳以上71歳未満）",
+                        "addon_pct":  0.4
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
+                         "file":  "raw/hokkaido/kinri_new.txt",
+                         "quote":  "ローン金利：2026年12月10日現在"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/net-loan/",
+                         "file":  "raw/hokkaido/netloan.txt",
+                         "quote":  "繰上返済手数料も金利種類変更手数料も無料！\nご返済金額、金利の種類にかかわらず、繰上返済手数料が0円"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  2.075,
+                         "url":  "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
+                         "file":  "raw/hokkaido/kinri_new.txt",
+                         "quote":  "道銀住宅ローン変動金利型\n「道銀住宅ローン変動金利型」について詳しく見る\n金利タイプ |\n新規受付\n金利 |\n基準金利\n引下げ利率 |\n変動金利型 |\n2.075% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  27500,
+                         "url":  "https://www.hokkaidobank.co.jp/pdf/20221001_housing.pdf",
+                         "file":  "raw/hokkaido/gaiyo.txt",
+                         "quote":  "住宅新築・ご購入・リフォーム等の場合 ：27,500 円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  2.75,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/koteikinri_sentaku.html",
+                         "file":  "raw/hokkaido/kotei.txt",
+                         "quote":  "固定金利選択型\n特約10年\n年\n2.75\n%"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  27500,
+                         "url":  "https://www.hokkaidobank.co.jp/pdf/20221001_housing.pdf",
+                         "file":  "raw/hokkaido/gaiyo.txt",
+                         "quote":  "住宅新築・ご購入・リフォーム等の場合 ：27,500 円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  2.65,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/simple_plan.html",
+                         "file":  "raw/hokkaido/simple.txt",
+                         "quote":  "固定金利選択型\n特約10年\n年\n2.65\n%"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  27500,
+                         "url":  "https://www.hokkaidobank.co.jp/pdf/20221001_housing.pdf",
+                         "file":  "raw/hokkaido/gaiyo.txt",
+                         "quote":  "住宅新築・ご購入・リフォーム等の場合 ：27,500 円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  1,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/tesuryo_teiritsu.html",
+                         "file":  "raw/hokkaido/tesuryo.txt",
+                         "quote":  "固定金利選択型\n特約3年\n年\n1.00\n%"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_pct",
+                         "value":  1.1,
+                         "url":  "https://www.hokkaidobank.co.jp/pdf/20221001_housing_fixedrate.pdf",
+                         "file":  "raw/hokkaido/gaiyo_fixed.txt",
+                         "quote":  "(1) 固定金利選択型特約期間 3 年の場合：ご融資金額×1.10％（税込）"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  1.91,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/tesuryo_teiritsu.html",
+                         "file":  "raw/hokkaido/tesuryo.txt",
+                         "quote":  "固定金利選択型\n特約5年\n年\n1.91\n%"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.hokkaidobank.co.jp/pdf/20221001_housing_fixedrate.pdf",
+                         "file":  "raw/hokkaido/gaiyo_fixed.txt",
+                         "quote":  "(2) 固定金利選択型特約期間 5 年の場合：ご融資金額×2.20％（税込）"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  4.07,
+                         "url":  "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
+                         "file":  "raw/hokkaido/kinri_new.txt",
+                         "quote":  "（1）\n事務取扱\n手数料\n49,500円\n(消費税込)の場合\n|\n年3.75% |\n年3.86% |\n年4.07% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  49500,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/lineup/flat35.html",
+                         "file":  "raw/hokkaido/flat35.txt",
+                         "quote":  "次の2つよりどちらかをお選びいただきます。\n(1)\n49,500円（消費税込）"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  3.85,
+                         "url":  "https://www.hokkaidobank.co.jp/kinri/new_loan.html",
+                         "file":  "raw/hokkaido/kinri_new.txt",
+                         "quote":  "（2）\n事務取扱\n手数料\n前取方式\n融資金額\n×2.2％\n(消費税込)\nの場合\n|\n年3.53% |\n年3.64% |\n年3.85% |"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/lineup/flat35.html",
+                         "file":  "raw/hokkaido/flat35.txt",
+                         "quote":  "(2)\n融資金額×2.20％（消費税込）"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/hendokinri.html",
+                         "file":  "raw/hokkaido/hendo.txt",
+                         "quote":  "満31歳以上51歳未満 |\n金利の上乗せなし"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/hendokinri.html",
+                         "file":  "raw/hokkaido/hendo.txt",
+                         "quote":  "満31歳以上51歳未満 |\n金利の上乗せなし"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.15,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/hendokinri.html",
+                         "file":  "raw/hokkaido/hendo.txt",
+                         "quote":  "満51歳以上71歳未満 |\n上乗せなし\n|\n年 0.15％ |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/danshin/",
+                         "file":  "raw/hokkaido/danshin.txt",
+                         "quote":  "30歳までの方なら全疾病保障が\n金利上乗せなしでご利用できます"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/hendokinri.html",
+                         "file":  "raw/hokkaido/hendo.txt",
+                         "quote":  "満31歳以上51歳未満 |\n金利の上乗せなし\n|\n年 0.10％ |"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.4,
+                         "url":  "https://www.hokkaidobank.co.jp/loan/jyutaku/kinri-kinds/hendokinri.html",
+                         "file":  "raw/hokkaido/hendo.txt",
+                         "quote":  "満51歳以上71歳未満 |\n上乗せなし\n|\n年 0.15％ |\n年 0.40％ |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料の方式。商品概要説明書（2022年10月1日現在）および手数料定率型の商品概要説明書（2024年7月10日現在）とも「保証料はお客さまからお支払いいただく金利の中から銀行が保証会社に支払います」とあり、保証料の一括前払額（35年・100万円あたり）および金利上乗せ率の表示がないため guarantee_upfront_yen_per_million_35y と guarantee_rate_addon_pct はnullとした。",
+                 "-- TODO: 要一次資料確認: 標準型の事務手数料27,500円は住宅新築・リフォーム等の場合。中古住宅ご購入の場合は無料、借り換えの場合は49,500円と使途により異なる。本JSONでは新規借入（新築・購入）の代表値として27,500円を採用した。",
+                 "-- TODO: 要一次資料確認: 団信の上乗せ金利は借入時の年齢により異なる。8疾病保障は満51歳未満上乗せなし・満51歳以上71歳未満は年0.15%、全疾病保障は満31歳未満上乗せなし・満31歳以上51歳未満は年0.10%・満51歳以上71歳未満は年0.40%として年齢帯ごとに記載した。がん保障特約は8疾病保障プランに含まれるもので単独の上乗せ幅の表示はなく、ワイドカバー団信は「所定の利率を上乗せ」とあるのみで数値が確認できない。",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は住宅ローンネット手続き（インターネット）では0円。店頭窓口で申し込む場合は当行所定の手数料がかかるとあるが、商品概要説明書に金額の記載がなく「別途手数料が必要です」とのみあるため、安い方のネット0円を採用した。",
+                 "-- TODO: 要一次資料確認: 道銀カーボンニュートラル住宅ローン（固定金利選択型特約3年1.33%・5年2.33%・7年2.53%・10年2.73%等、手数料定率型・シンプルプランも併記）は本JSONのプランには含めていない。",
+                 "-- TODO: 要一次資料確認: 標準型の固定金利選択型特約3年1.35%・5年2.35%・7年2.55%およびシンプルプランの特約3年1.24%・5年2.25%・7年2.45%は金利一覧で確認したが、本JSONでは当初10年固定をプラン化した。フラット35は融資期間21年以上・融資率9割以下の金利を全期間固定35年として採用した。"
+             ]
+}

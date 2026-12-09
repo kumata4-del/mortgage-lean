@@ -1,0 +1,91 @@
+{
+    "bank_id":  "aruhi",
+    "bank_name":  "SBIアルヒ（フラット35）",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "フラット35 全期間固定（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.85,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借り入れ・融資比率9割以下・借入期間21年～35年・団体信用生命保険J付き金利の、引き下げ期間終了後の年3.850%を全期間固定の適用金利として採用。金利引き下げ制度（最大4ポイント、当初5年間最大▲1.00%）適用時の期間中金利（年2.850%）は条件付きの一時引下げのため含めていない。融資事務手数料は借入額の2.2%（税込）で、同ページに最低事務手数料330,000円（税込）の記載あり。保留地・賃借権・海外居住等の特定案件は3.3%となるため、標準ケースの2.2%を採用。保証人および保証料は不要。表の金利は団体信用生命保険J付きの表示であり、一般団信以外の特約上乗せは rate_pct に含めていない（団信不加入の場合は▲0.20%）。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（団体信用生命保険J）",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "ペア連生団信（デュエット）",
+                        "addon_pct":  0.18
+                    },
+                    {
+                        "name":  "3大疾病付団信",
+                        "addon_pct":  0.24
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.sbiaruhi.co.jp/rate",
+                         "file":  "raw/aruhi/kinri.txt",
+                         "quote":  "（2026年12月 実行金利）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.sbiaruhi.co.jp/product/flat35",
+                         "file":  "raw/aruhi/flat35.txt",
+                         "quote":  "繰上返済、繰上返済手数料 【一部繰上返済】 手数料：無料 【全額繰上返済】 手数料：無料"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  3.85,
+                         "url":  "https://www.sbiaruhi.co.jp/rate",
+                         "file":  "raw/aruhi/kinri.txt",
+                         "quote":  "新規借り入れ（融資比率 9割以下） 借入期間：15年※1～50年 | 金利引き下げ期間中 （最大） | 引き下げ期間終了後 | 15年～20年 | 年2.530%※2 | 年3.530% | 21年～35年 | 年2.850%※2 | 年3.850% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.sbiaruhi.co.jp/product/flat35",
+                         "file":  "raw/aruhi/flat35.txt",
+                         "quote":  "事務手数料 借入額の2.2％（税込）"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.18,
+                         "url":  "https://www.sbiaruhi.co.jp/product/group_insurance/jhf",
+                         "file":  "raw/aruhi/danshinj.txt",
+                         "quote":  "ペア連生団信 | 団信加入時の借入金利＋0.18% |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.24,
+                         "url":  "https://www.sbiaruhi.co.jp/product/group_insurance/jhf",
+                         "file":  "raw/aruhi/danshinj.txt",
+                         "quote":  "3大疾病付団信 | 団信加入時の借入金利＋0.24% |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: フラット35は全期間固定金利のみで、変動金利および当初10年固定のプランはない。変動金利・当初固定金利は住宅ローン【SBI信用保証】やユアセレクト等の別商品にあるため、本JSON（対象: フラット35）には含めていない",
+                 "-- TODO: 要一次資料確認: スーパーフラット（フラット35保証型・自己資金1割以上向け・団体信用生命保険C付き）はフラット35とは別カテゴリーの商品のため、本JSONには含めていない",
+                 "-- TODO: 要一次資料確認: 金利引き下げ制度の適用条件を満たす場合の期間中金利（最大4ポイント割引時、21年～35年・融資比率9割以下で年2.850%）は、rate_pct（引き下げ期間終了後の年3.850%）には含めていない",
+                 "-- TODO: 要一次資料確認: フラット35単独の商品概要説明書PDFは公式ページで確認できなかったため、融資条件ページ（HTML）と貸付条件表PDF（令和8年12月1日現在、conditions.pdf）で手数料・繰上返済手数料を確認した",
+                 "-- TODO: 要一次資料確認: 一般団信（団体信用生命保険J）の金利上乗せは公式表では「団信加入時の借入金利」とのみ示され、0%・上乗せなし等の明示表記がないため addon_pct は null とした（金利表自体が団信J付き表示であり、一般団信の相対上乗せは0%相当と考えられる）"
+             ]
+}

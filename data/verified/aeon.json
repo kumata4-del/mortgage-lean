@@ -1,0 +1,181 @@
+{
+    "bank_id":  "aeon",
+    "bank_name":  "イオン銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料定率型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.54,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月適用・新規借入の最優遇適用金利（物件価格80%以内・下限）。上記利率はローン取扱手数料定率型の場合の表示。保証料0円。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料定率型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.54,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初固定金利プラン10年固定の最優遇適用金利（下限）。上記利率はローン取扱手数料定率型の場合の表示。保証料0円。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（融資手数料定額型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "定額型は定率型より借入利率が年0.2%高いと明記されているが、絶対値（計算値1.74%）の明記が一次資料になかったためrate_pctはnullとした。保証料0円。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料定額型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "定額型は定率型より借入利率が年0.2%高いと明記されているが、絶対値（計算値3.74%）の明記が一次資料になかったためrate_pctはnullとした。保証料0円。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "全疾病団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障付",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "8疾病保障プラス付",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ワイド団信付",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  55000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.aeonbank.co.jp/interest/housing-loan",
+                         "file":  "raw/aeon/kinri2.txt",
+                         "quote":  "住宅ローン 2026年12月1日現在"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "全額繰上返済手数料 | 55,000円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.54,
+                         "url":  "https://www.aeonbank.co.jp/interest/housing-loan",
+                         "file":  "raw/aeon/kinri2.txt",
+                         "quote":  "新規お借入れ 変動金利※物件価格の80%以内でお借入れの場合 | 1.54%～ |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "手数料（定率型） | お借入れ金額の2.2%（税込）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.54,
+                         "url":  "https://www.aeonbank.co.jp/interest/housing-loan",
+                         "file":  "raw/aeon/kinri2.txt",
+                         "quote":  "当初固定金利 | 3年固定 | 2.77%～ | 5年固定 | 2.99%～ | 10年固定 | 3.54%～ |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "手数料（定率型） | お借入れ金額の2.2%（税込）"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "手数料（定額型） | 110,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "手数料（定額型） | 110,000円（税込） |"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "一般団信 | 死亡・高度障がい状態時に保障 上乗せ金利0% |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "全疾病団信 | 病気・ケガでの就業不能状態を保障 上乗せ金利0% |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "がん保障付 | がんになったらローン残高が0円に 上乗せ金利0.10% |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "8疾病保障プラス付 | がん・7つの特定疾病を保障 上乗せ金利0.30% |"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.aeonbank.co.jp/housing_loan/",
+                         "file":  "raw/aeon/top.txt",
+                         "quote":  "ワイド団信付 | 健康に不安のある方のための住宅ローン保障 上乗せ金利0.30% |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 融資手数料定額型の適用金利は定率型より年0.2%高い旨は明記されているが、絶対値（変動1.74%・当初10年固定3.74%）の明記が取得した一次資料（金利一覧・トップ・新規借入ページ・当初固定ページ）になかったため、定額型プランのrate_pctはnullとした（計算値は変動1.74%・10年固定3.74%）",
+                 "-- TODO: 要一次資料確認: 変動金利は物件価格80%超の場合1.62%～（定率型）とも表示されており、今回は下限である80%以内の1.54%～を採用した。借入期間35年超の年0.1%上乗せは標準の35年以内前提のため適用金利には含めていない",
+                 "-- TODO: 要一次資料確認: イオン銀行住宅ローン自体に全期間固定35年の取り扱いはなく（固定金利特約は最長10年で終了後は変動利率となり）、イオン【フラット35】は別商品のためfixed_fullとしては未収録とした",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（jyuutaku_loan.pdf）はヘルパーの通常取得で403、Render取得ではテキスト0文字となり取得できなかった。手数料・保証料・全額繰上返済手数料は公式トップ・新規借入・当初固定ページで確認した",
+                 "-- TODO: 要一次資料確認: がん保障付団信の保障割合の区分（50%・100%等）の明示を一次資料で確認できず、資料表記どおり『がん保障付』として収録した。当初3年固定2.77%～・5年固定2.99%～は対象範囲外として未収録"
+             ]
+}

@@ -1,0 +1,104 @@
+{
+  "bank_id": "yamaguchi",
+  "bank_name": "山口銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/yamaguchi/loan.txt", "quote": "※2026年12月1日～2026年12月31日までにお借入いただいた場合の適用金利となります。"},
+  "plans": [
+    {
+      "plan_label": "変動金利（保証料一括前払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.625, "file": "raw/yamaguchi/loan.txt", "quote": "変動金利 |\n年1.625%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/yamaguchi/loan.txt", "quote": "事務取扱手数料 |\n55,000円（うち消費税等5,000円）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "YCG住宅ローンの変動金利（2026年12月1日～12月31日お借入れ分の適用金利）。ローン金利一覧は保証料一括前払い方式の基準金利表であり、別途保証料が必要と明記。事務取扱手数料55,000円をupfront_fee_yenとした。保証料一括前払いの100万円あたり35年額は商品概要説明書に年0.2%・1,000万円の例示（35年242,390円）のみで最も低い年0.1%ランクの100万円あたり額がないためnull（要一次資料確認参照）。"
+    },
+    {
+      "plan_label": "当初3年固定（保証料一括前払い方式）",
+      "rate_type": "fixed_3y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 2.85, "file": "raw/yamaguchi/loan.txt", "quote": "3年\n固定金利 |\n年2.850%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/yamaguchi/loan.txt", "quote": "事務取扱手数料 |\n55,000円（うち消費税等5,000円）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "YCG住宅ローンの当初3年固定金利（2026年12月適用）。保証料・事務手数料の扱いは変動金利（保証料一括前払い方式）と共通。"
+    },
+    {
+      "plan_label": "当初5年固定（保証料一括前払い方式）",
+      "rate_type": "fixed_5y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.05, "file": "raw/yamaguchi/loan.txt", "quote": "5年\n固定金利 |\n年3.050%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/yamaguchi/loan.txt", "quote": "事務取扱手数料 |\n55,000円（うち消費税等5,000円）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "YCG住宅ローンの当初5年固定金利（2026年12月適用）。保証料・事務手数料の扱いは変動金利（保証料一括前払い方式）と共通。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料一括前払い方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.55, "file": "raw/yamaguchi/loan.txt", "quote": "10年\n固定金利 |\n年3.550%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/yamaguchi/loan.txt", "quote": "事務取扱手数料 |\n55,000円（うち消費税等5,000円）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "YCG住宅ローンの当初10年固定金利（2026年12月適用）。保証料・事務手数料の扱いは変動金利（保証料一括前払い方式）と共通。"
+    },
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.525, "file": "raw/yamaguchi/tesuryo.txt", "quote": "変動金利\n（保証料込） |\n年1.525% ～ 1.825%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/yamaguchi/tesuryo.txt", "quote": "融資手数料 |\nお借入時にご融資金額に対し2.20%（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "YCG住宅ローン（融資手数料型）の変動金利（保証料込）年1.525%～1.825%の下限1.525%（2026年12月適用）。商品概要説明書では保証料の支払方法は金利上乗せ方式（年0.1%～年0.5%）とあり表示金利は保証料込みのため、保証料上乗せ分は分離できず保証料欄はnullとした。融資手数料は融資金額に対し2.20%（消費税込）。"
+    },
+    {
+      "plan_label": "全期間固定35年（機構買取型フラット35・通常方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 4.07, "file": "raw/yamaguchi/rates.txt", "quote": "融資率\n9割以下※3 |\n融資率\n9割超※3 |\n固定金利(2026年12月融資分)\n|\n通常方式※1 |\n返済期間20年以下 |\n年3.750％\n|\n年3.860％\n|\n返済期間21年以上 |\n年4.070％ |\n年4.180％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/yamaguchi/rates.txt", "quote": "※1融資手数料：55,000円（うち消費税等5,000円）の場合"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "機構買取型住宅ローン【フラット35】の固定金利（2026年12月融資分）。通常方式（融資手数料55,000円の場合）で返済期間21年以上・融資率9割以下（1列目）の全期間固定金利35年相当として年4.070%を収録。融資率9割超は年4.180%。"
+    },
+    {
+      "plan_label": "全期間固定35年（機構買取型フラット35・手数料方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.85, "file": "raw/yamaguchi/rates.txt", "quote": "融資率\n9割以下※3 |\n融資率\n9割超※3 |\n固定金利(2026年12月融資分)\n|\n通常方式※1 |\n返済期間20年以下 |\n年3.750％\n|\n年3.860％\n|\n返済期間21年以上 |\n年4.070％ |\n年4.180％\n|\n手数料方式※2 |\n返済期間20年以下 |\n年3.530％ |\n年3.640％\n|\n返済期間21年以上 |\n年3.850％\n|\n年3.960％"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/yamaguchi/rates.txt", "quote": "※2融資手数料：融資金額の2.2％（消費税込）の場合"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "機構買取型住宅ローン【フラット35】の固定金利（2026年12月融資分）。手数料方式（融資手数料：融資金額の2.2%）で返済期間21年以上・融資率9割以下（1列目）の全期間固定金利35年相当として年3.850%を収録。融資率9割超は年3.960%。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（団体信用生命保険）", "addon_pct": null},
+    {"name": "がん診断保険金特約付団信（がん100%相当）", "addon_pct": {"value": 0, "file": "raw/yamaguchi/loan.txt", "quote": "がん団信は金利上乗せなしで\nご利用可能！\nがん団信は金利の上乗せ不要です。安心の保障をおトクにご利用いただけます。"}},
+    {"name": "3大疾病保障特約付団信", "addon_pct": {"value": 0.2, "file": "raw/yamaguchi/danshin.txt", "quote": "【金利】\n金利は、通常の住宅ローン金利に年０.２％上乗せとなります。"}},
+    {"name": "八大疾病保障特約付団信", "addon_pct": {"value": 0.2, "file": "raw/yamaguchi/house.txt", "quote": "八大疾病保障特約付住宅ローン通常金利＋0.2%"}},
+    {"name": "就業不能保障特約付団信", "addon_pct": {"value": 0, "file": "raw/yamaguchi/house.txt", "quote": "就業不能特約付住宅ローン通常金利上乗せなし！※"}},
+    {"name": "夫婦連生団信付住宅ローン", "addon_pct": {"value": 0.1, "file": "raw/yamaguchi/house.txt", "quote": "夫婦連生特約付住宅ローン通常金利＋0.1%※"}},
+    {"name": "フラット35新機構団信デュエット（夫婦連生団信）", "addon_pct": {"value": 0.18, "file": "raw/yamaguchi/rates.txt", "quote": "新機構団信デュエット（夫婦連生団信）の場合 |\n新機構団信付の【フラット35】の借入金利+0.18％ |"}},
+    {"name": "フラット35新3大疾病付機構団信", "addon_pct": {"value": 0.24, "file": "raw/yamaguchi/rates.txt", "quote": "新3大疾病付機構団信の場合 |\n新機構団信付の【フラット35】の借入金利+0.24％ |"}}
+  ],
+  "full_prepay_fee_yen": {"value": 11000, "file": "raw/yamaguchi/manual.txt", "quote": "(3) 繰上返済手数料\n\n              \uf0d8 期限前完済                     11,000円（うち消費税等1,000円）"},
+  "todo": [
+    "-- TODO: 要一次資料確認: YCG住宅ローンの保証料一括前払い方式について、商品概要説明書には保証料率年0.1%～年0.5%と、ご融資金額1,000万円・保証料率年0.2%の場合の35年保証料242,390円の例示のみがあり、最も低い年0.1%ランクの借入100万円あたり35年保証料の明示がないため guarantee_upfront_yen_per_million_35y はnullとした。金利上乗せ方式（年0.1%～年0.5%）の場合の適用金利も明示がないため guarantee_rate_addon プランは未収録",
+    "-- TODO: 要一次資料確認: YCG住宅ローン（融資手数料型）の表示金利は変動金利（保証料込）年1.525%～1.825%であり、商品概要説明書では保証料は金利上乗せ方式（年0.1%～年0.5%）とあるため、保証料上乗せを含まない金利への分離はできず下限1.525%をそのまま収録した",
+    "-- TODO: 要一次資料確認: 一般団信（団体信用生命保険）単独の金利上乗せの独立した明記は確認できず、団信ページの特約付団信で通常の住宅ローン金利でご利用いただけます（金利の上乗せはございません）とある記述のみのため、一般団信のaddon_pctはnullとした（がん診断保険金特約付・就業不能特約付は上乗せなしと明記があり0%で収録）",
+    "-- TODO: 要一次資料確認: 就業不能保障特約付団信は申込年齢が満51歳以上の方は年0.2%上乗せとなるため下限の0%を収録した。3大疾病保障特約付団信の金利上乗せ年0.2%は団信ページの当該セクション【金利】欄から取得した（見出しと金利欄は離れているため引用は金利欄のみ）",
+    "-- TODO: 要一次資料確認: ワイド団信・全疾病保障等は公式団信ページに掲載が見当たらなかったため未収録。フラット35の商品概要説明書PDFはテキスト抽出が文字化けし証拠として使用せず、金利・融資手数料は2026年12月1日現在のローン金利一覧（rates.txt）から取得した",
+    "-- TODO: 要一次資料確認: フラット35は返済期間20年以下・融資率9割超の金利も併記されているため、本JSONでは全期間固定35年相当として返済期間21年以上・融資率9割以下の金利を収録した（通常方式年4.070%／手数料方式年3.850%）"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "bank_id": "nanto",
+  "bank_name": "南都銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/nanto/kinri_plan.txt", "quote": "下記は、令和8年12月お借入時の適用金利です（店頭表示金利は毎月見直しを行います）。"},
+  "plans": [
+    {
+      "plan_label": "変動金利（手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/nanto/gaiyo.txt", "quote": "＜手数料型＞ お借入金額×2.2％（税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月お借入れ時の最大引下げ後適用金利。年1.125%はがん団信付保時で上乗せ金利0.1%を含む（店頭年3.575%より年▲2.55%）。保証料上乗せ・団信特約上乗せを含まない計算値は年1.025%だが一次資料に絶対値の明記なし。手数料型は保証料負担なし。"
+    },
+    {
+      "plan_label": "当初10年固定（手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/nanto/gaiyo.txt", "quote": "＜手数料型＞ お借入金額×2.2％（税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月お借入れ時の最大引下げ後適用金利。年3.30%はがん団信付保時で上乗せ金利0.1%を含む（店頭5.95%より年▲2.75%）。上乗せを含まない計算値は年3.20%だが一次資料に絶対値の明記なし。手数料型は保証料負担なし。"
+    },
+    {
+      "plan_label": "変動金利（保証料一括前払い型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/nanto/gaiyo.txt", "quote": "＜保証料型＞ 55,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料型は一括前払方式または金利内包方式から選択。最大引下げ後金利は手数料型の場合で示されており保証料型の適用金利は一次資料に明記なし。保証料は融資2000万円・35年で315,035円～840,342円と表示（100万円あたり換算の明記なし）。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料一括前払い型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/nanto/gaiyo.txt", "quote": "＜保証料型＞ 55,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料型は一括前払方式または金利内包方式から選択。最大引下げ後金利は手数料型の場合で示されており保証料型の適用金利は一次資料に明記なし。保証料は融資2000万円・35年で315,035円～840,342円と表示（100万円あたり換算の明記なし）。"
+    },
+    {
+      "plan_label": "変動金利（保証料金利上乗せ型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/nanto/gaiyo.txt", "quote": "＜保証料型＞ 55,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.15, "file": "raw/nanto/gaiyo.txt", "quote": "保証料率はお申込内容や条件により０.１５％、０.２％、０.３％、０.４％のいずれかとさせていただきます。"},
+      "note": "金利内包方式。保証料率は0.15%・0.2%・0.3%・0.4%のいずれかで下限0.15%を収録。最大引下げ後金利は手数料型の場合で示されており保証料型の適用金利（上乗せを含まない値）は一次資料に明記なし。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料金利上乗せ型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/nanto/gaiyo.txt", "quote": "＜保証料型＞ 55,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.15, "file": "raw/nanto/gaiyo.txt", "quote": "保証料率はお申込内容や条件により０.１５％、０.２％、０.３％、０.４％のいずれかとさせていただきます。"},
+      "note": "金利内包方式。保証料率は0.15%・0.2%・0.3%・0.4%のいずれかで下限0.15%を収録。最大引下げ後金利は手数料型の場合で示されており保証料型の適用金利（上乗せを含まない値）は一次資料に明記なし。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": null},
+    {"name": "がん保障特約付団信", "addon_pct": {"value": 0.1, "file": "raw/nanto/kinri_plan.txt", "quote": "がん保障特約付団体信用生命保険の上乗せ金利0.1％を加算したものです"}},
+    {"name": "3大疾病保障特約付団信", "addon_pct": {"value": 0.2, "file": "raw/nanto/danshin_sandai.txt", "quote": "また、住宅ローン金利は通常より年0.2％高くなります。"}},
+    {"name": "ライフサポート団信付", "addon_pct": {"value": 0.3, "file": "raw/nanto/danshin_life.txt", "quote": "住宅ローン店頭表示金利に年「0.3％」を上乗せした金利となります。"}},
+    {"name": "全疾病保障付団信", "addon_pct": {"value": 0.1, "file": "raw/nanto/danshin_zen.txt", "quote": "お借入時の年齢が満20歳以上45歳以下 店頭基準金利＋0.1%"}}
+  ],
+  "full_prepay_fee_yen": {"value": 11000, "file": "raw/nanto/gaiyo.txt", "quote": "繰上返済手数料 | 窓口ご利用 （一部・全額） | 変動金利期間中 11,000円（税込）"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 変動金利・10年固定の最大引下げ後適用金利はがん団信付保時（上乗せ0.1%含む）のみ表示され、上乗せを含まない絶対値（変動年1.025%・10年固定年3.20%の計算値）の明記が一次資料にない",
+    "-- TODO: 要一次資料確認: 保証料型（一括前払い・金利内包）の最大引下げ後適用金利の絶対値が一次資料に明記されていない（金利プランページは手数料型の場合の金利として表示）",
+    "-- TODO: 要一次資料確認: 保証料一括前払いの100万円あたり・35年保証料の明記がなく、融資2000万円・35年315,035円～840,342円の表示のみ（換算値15,751.75円の明記なし）",
+    "-- TODO: 要一次資料確認: 一般団信の金利上乗せ幅（0%）を明記した一次資料が取得できなかった",
+    "-- TODO: 要一次資料確認: がん保障特約付団信は年齢により年0.2%上乗せの場合がある旨が画像alt等にあり、下限0.1%を収録した",
+    "-- TODO: 要一次資料確認: 全疾病保障付団信は46歳以上51歳未満・連生の場合+0.2%で、下限の20歳以上45歳以下+0.1%を収録した",
+    "-- TODO: 要一次資料確認: インターネットバンキング利用は一部繰上返済のみ可のため全額繰上返済手数料は窓口11,000円を収録した（ネット8,800円は一部のみ）",
+    "-- TODO: 要一次資料確認: ホームローン商品概要説明書PDFは公式サイトで確認できず、商品概要HTML（select.html相当ページ）を使用した。全期間固定35年プランはホームローンには確認できなかった（フラット35は別商品）"
+  ]
+}

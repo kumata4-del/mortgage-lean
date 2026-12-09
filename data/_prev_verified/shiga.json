@@ -1,0 +1,298 @@
+{
+    "bank_id":  "shiga",
+    "bank_name":  "滋賀銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（事務手数料定額型・保証料一括前払型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.425,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  10311,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月01日現在のスーパー住宅ローン事務取扱手数料定額タイプの変動型の最大引下げ後金利。保証料は融資金額100万円あたり・元利均等返済35年の一括前払額の最低額（保証料率0.1%～0.4%のうち下限側）。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（事務手数料定額型・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.425,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（事務手数料定率型・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "事務手数料定率型は保証料金利内包型のみの取扱い。適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（事務手数料定額型・保証料一括前払型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.15,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  10311,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月01日現在のスーパー住宅ローン事務取扱手数料定額タイプの固定金利選択型10年の最大引下げ後金利。保証料は融資金額100万円あたり・元利均等返済35年の一括前払額の最低額。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（事務手数料定額型・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.15,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（事務手数料定率型・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.975,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "事務手数料定率型は保証料金利内包型のみの取扱い。適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協団信）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約付団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "地銀協3大疾病保障特約付団信",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "がん団信プラス入院",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "地銀協8大疾病保障プラン（がん診断一時金付）",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "地銀協全傷病保障プラン（がん診断一時金付）",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "2026年12月01日現在新規借入利率(年利率)"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "全額繰上ご返済時 | 3年以内 | 11,000円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.425,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "スーパー住宅ローン 事務取扱手数料定額タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.15% | 1.425% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_upfront_yen_per_million_35y",
+                         "value":  10311,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "＜元利均等返済＞ 期間 | 保証料（円） | 5年 | 2,291円～ | 10年 | 4,274円～ | 15年 | 5,992円～ | 20年 | 7,421円～ | 25年 | 8,632円～ | 30年 | 9,569円～ | 35年 | 10,311円～ |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.425,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "スーパー住宅ローン 事務取扱手数料定額タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.15% | 1.425% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "スーパー住宅ローン 事務取扱手数料定率タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.325% | 1.25% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[2].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.15,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.15% | 3.15% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_upfront_yen_per_million_35y",
+                         "value":  10311,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "＜元利均等返済＞ 期間 | 保証料（円） | 5年 | 2,291円～ | 10年 | 4,274円～ | 15年 | 5,992円～ | 20年 | 7,421円～ | 25年 | 8,632円～ | 30年 | 9,569円～ | 35年 | 10,311円～ |"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.15,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.15% | 3.15% |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  2.975,
+                         "url":  "https://www.shigagin.com/rate/loan/",
+                         "file":  "raw/shiga/kinri.txt",
+                         "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.325% | 2.975% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.shigagin.com/personal/loan/house/expenses.html",
+                         "file":  "raw/shiga/expenses.txt",
+                         "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shigagin.com/personal/loan/house/plan/super.html",
+                         "file":  "raw/shiga/super.txt",
+                         "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "保険料は、滋賀銀行が負担します。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "保険料は、滋賀銀行が負担します。 ※団体信用生命保険は「地銀協団信」、「入院保障付団信」、「がん保障特約付団信」、「地銀協3大疾病特約付団信」、「がん団信プラス入院」、「地銀協8大疾病保障プラン（がん診断一時金付）」、「地銀協全傷病保障プラン（がん診断一時金付）」から選択いただけます。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "「地銀協3大疾病保障特約付団信」：お借入金利に年0.2％上乗せした金利となります。"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "「がん団信プラス入院」：お借入金利に年0.1％上乗せした金利となります。"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "「地銀協8大疾病保障プラン（がん診断一時金付）」：お借入金利に年0.25％上乗せした金利となります。"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.shigagin.com/personal/loan/house/insurance1.html",
+                         "file":  "raw/shiga/danshin.txt",
+                         "quote":  "「地銀協全傷病保障プラン（がん診断一時金付）」：お借入金利に年0.3％上乗せした金利となります。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: WEB申込プラン（未来よしプラン等）の金利は画像表示され、金利PDFは文字化けして引用できないため未収録。今回は金利ページの窓口向け最大引下げ後金利（変動・定率1.25%等）を収録した",
+                 "-- TODO: 要一次資料確認: フラット35（全期間固定）は金利ページに借入期間21年以上35年以下・融資比率9割以下で手数料定額型年4.07%／定率型年3.85%の掲載を確認したが、スーパー住宅ローン自体に全期間固定タイプがないため今回は未収録。収録要否を確認すること",
+                 "-- TODO: 要一次資料確認: 保証料金利内包型の保証料率0.1%～0.4%は審査により決まる範囲であり下限0.1%を収録。金利ページの最大引下げ後金利が保証料を含むか否か明記がないため、商品説明書の「融資利率に保証料を上乗せ」に基づき上乗せを除く基礎金利として収録した",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料（変動金利期間中・窓口）は借入利用後3年以内11,000円、3年超10年以内5,500円、10年超無料の期間区分があり、今回は新規借入直後の11,000円を収録した",
+                 "-- TODO: 要一次資料確認: がん保障特約付団信は「保険料は滋賀銀行が負担」とされ上乗せ金利の記載がないことから0%として収録。入院保障付団信（ダブル入院保障付）の上乗せ幅は取得資料に明記がなく未収録。またスーパー住宅ローンページでは全傷病0.25%・3大疾病+5つの重度慢性疾患0.3%と記載され団信ページと異なるため、団信ページの8大疾病0.25%・全傷病0.3%を採用した"
+             ]
+}

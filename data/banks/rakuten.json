@@ -1,0 +1,43 @@
+{
+  "bank_id": "rakuten",
+  "bank_name": "楽天銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/rakuten/kinri-Render.txt", "quote": "金利は毎月見直します。お申込時ではなく、お借入時の金利が適用されます。2026年12月1日現在"},
+  "plans": [
+    {
+      "plan_label": "変動金利（定額融資事務手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 1.82, "file": "raw/rakuten/kinri-Render.txt", "quote": "変動金利 | 年2.470％ | 年1.820％～年2.470％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 330000, "file": "raw/rakuten/detail.txt", "quote": "融資事務手数料 | 単独申込、連帯債務の場合は330,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅購入（建築）向け新規借入・金利選択型の変動金利の最下限（年1.820％、基準金利からの引下げ幅は審査結果等で決定）。保証料は不要。融資事務手数料は借入額によらず定額330,000円（税込）。他行口座指定時の年0.3％上乗せ、がん100％団信・ペア／夫婦連生団信の年0.2％上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（定額融資事務手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.929, "file": "raw/rakuten/kinri-Render.txt", "quote": "10年 | 年4.579％ | 年3.929％～年4.579％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 330000, "file": "raw/rakuten/detail.txt", "quote": "融資事務手数料 | 単独申込、連帯債務の場合は330,000円（税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅購入（建築）向け新規借入・金利選択型の固定金利10年の最下限（年3.929％）。保証料は不要。融資事務手数料は借入額によらず定額330,000円（税込）。団信特約等の上乗せは含めない。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（特約なし）", "addon_pct": {"value": 0, "file": "raw/rakuten/purchase.txt", "quote": "団体信用生命保険料0円"}},
+    {"name": "がん保障特約付団信（がん50％保障・全疾病特約付）", "addon_pct": {"value": 0, "file": "raw/rakuten/purchase.txt", "quote": "がん保障特約（50％保障）・全疾病特約*付団信保険料0円"}},
+    {"name": "全疾病特約付団信（51歳以上・保険料負担なし）", "addon_pct": {"value": 0, "file": "raw/rakuten/danshin.txt", "quote": "※ 融資実行日の年齢が満51歳以上のかたは、保険料のご負担なしで全疾病特約*付団信にご加入いただけます。"}},
+    {"name": "がん保障特約付団信（がん100％保障・全疾病特約付）", "addon_pct": {"value": 0.2, "file": "raw/rakuten/detail.txt", "quote": "100%保障がん団信（全疾病特約*付）に加入された場合は年0.2％の上乗せになります。（団体信用生命保険の項をご参照ください。）"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/rakuten/detail.txt", "quote": "繰上げ返済手数料 | 無料 （1回あたり1万円（1万円単位）から繰上返済可能です。）"},
+  "todo": [
+    "-- TODO: 要一次資料確認: フラット35／フラット50は金利・手数料体系の異なる別商品のため未収録。金利選択型に全期間固定35年相当のプランはなく、固定金利は2・3・5・7・10年まで",
+    "-- TODO: 要一次資料確認: 返済口座に他行口座を指定した場合の年0.3%上乗せは、採用した最下限金利（楽天銀行口座指定前提）には含めていない",
+    "-- TODO: 要一次資料確認: ペアローン連生型・夫婦連生型団信の年0.2%上乗せは単独申込向けの標準団信一覧には含めていない",
+    "-- TODO: 要一次資料確認: ワイド団信およびがん以外の3大疾病の単独特約は金利選択型の団信比較表に確認できず未収録"
+  ]
+}

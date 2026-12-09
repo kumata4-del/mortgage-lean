@@ -1,0 +1,102 @@
+{
+  "bank_id": "musashino",
+  "bank_name": "武蔵野銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/musashino/housing.txt", "quote": "＜2026年12月の金利＞"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.23, "file": "raw/musashino/housing.txt", "quote": "＜2026年12月の金利＞\n変動金利\n融資手数料型\n保証料型(一括払い方式)\n安心の\nがん団信\n金利上乗せなし！\n融資手数料型\n年1.230％〜"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/musashino/housing.txt", "quote": "融資手数料型 |\nお借入金額×2.2％+55,000円"},
+      "upfront_fee_yen": {"value": 55000, "file": "raw/musashino/housing.txt", "quote": "融資手数料型 |\nお借入金額×2.2％+55,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "むさしの住宅ローン（新規購入）のセクションの2026年12月金利。年1.230％〜は金利一覧スーパー大満足の手数料型年1.230％〜年1.330％の範囲下限と一致。住宅ローンページ冒頭ではサステナブル住宅応援プラン▲年0.02％と給与振込・アプリ登録▲年0.05％適用後の最優遇利率とされ、審査結果により利率が変わる旨の注記あり。がん団信は金利上乗せなしの表示で団信特約上乗せは含めない。実行時手数料はお借入金額×2.2％+55,000円（消費税等込みの表記）。"
+    },
+    {
+      "plan_label": "変動金利（保証料型・一括払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.32, "file": "raw/musashino/housing.txt", "quote": "保証料型(一括払い方式)\n年1.320％〜\n店頭標準金利より\n最大年▲2.305％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/musashino/housing.txt", "quote": "保証料型 |\n55,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "むさしの住宅ローン（新規購入）の保証料型(一括払い方式)。金利一覧スーパー大満足の保証料型年1.320％〜年1.675％の範囲下限と一致し審査結果により決定。実行時手数料55,000円。保証料一括払い額は35年・ご融資金額1,000万円につき年0.20％ランク206,140円／年0.50％ランク515,280円の表のみで借入100万円あたりの直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "変動金利（保証料型・分割払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/musashino/housing.txt", "quote": "保証料型 |\n55,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "融資手数料型と保証料型の違い（document1）で保証料型には一括払い方式と分割払い方式があること、および住宅ページで保証料を金利に上乗せする方式があることが確認できるがん団信なしの基礎プラン。ただし分割払い方式専用の適用金利の区分表示と金利上乗せ幅（年%）の明記が取得資料になくrate_pctとguarantee_rate_addon_pctはnullとした。保証料型の実行時手数料55,000円をupfront_fee_yenとした。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.64, "file": "raw/musashino/kinri.txt", "quote": "スーパー大満足\n|\n変動金利型\n|\n手数料型\n|\n年 1.230 ％ ～ 年 1.330 ％\n|\n保証料型\n|\n年 1.320 ％ ～ 年 1.675 ％\n|\n固定金利型\n|\n2年\n|\n年 2.720 ％\n|\n3年\n|\n年 2.890 ％\n|\n5年\n|\n年 3.150 ％\n|\n10年\n|\n年 3.640 ％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/musashino/housing.txt", "quote": "融資手数料型 |\nお借入金額×2.2％+55,000円"},
+      "upfront_fee_yen": {"value": 55000, "file": "raw/musashino/housing.txt", "quote": "融資手数料型 |\nお借入金額×2.2％+55,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "住宅ページで固定金利はローン金利一覧で確認するよう案内され、金利一覧（2026年12月1日現在）のスーパー大満足固定金利型10年年3.640％を採用。適用金利は当行所定の審査結果により決定する旨の注記あり。店頭標準金利3.625％を基準とするむさしの住宅ローン標準表の固定10年5.540％は基準金利のため不採用。固定金利型は金利一覧で一括表示され融資手数料型／保証料型別の利率表示がないため同率で両方式に収録した。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料型・一括払い方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.64, "file": "raw/musashino/kinri.txt", "quote": "スーパー大満足\n|\n変動金利型\n|\n手数料型\n|\n年 1.230 ％ ～ 年 1.330 ％\n|\n保証料型\n|\n年 1.320 ％ ～ 年 1.675 ％\n|\n固定金利型\n|\n2年\n|\n年 2.720 ％\n|\n3年\n|\n年 2.890 ％\n|\n5年\n|\n年 3.150 ％\n|\n10年\n|\n年 3.640 ％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/musashino/housing.txt", "quote": "保証料型 |\n55,000円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利一覧スーパー大満足固定金利型10年年3.640％。固定金利型は一括表示で融資手数料型／保証料型別の利率表示がないため同率で収録した。実行時手数料55,000円。保証料一括払い額は1,000万円あたりの表のみで100万円あたり直接記載がないためnull。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "全期間固定35年（フラット35証券化住宅ローン・A方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.85, "file": "raw/musashino/flat.txt", "quote": "融資率\n9割以下の場合 |\n融資率\n9割超の場合 |\n20年以下 |\nA方式（金利差引コース） |\n3.530％ |\n3.640％ |\nB方式（標準金利コース） |\n3.720％ |\n3.830％ |\n21年以上 |\nA方式（金利差引コース） |\n3.850％ |\n3.960％ |"},
+      "upfront_fee_pct": {"value": 1.9, "file": "raw/musashino/flat.txt", "quote": "A方式（金利差引タイプ）ご融資額×1.9％（消費税等を含みます）※「ご融資額×1.9％」が、33,000円を下回る場合は、33,000円（消費税等を含みます）となります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "フラット35（証券化住宅ローン機構買取型）最長35年の全期間固定。2026年12月1日現在で返済期間21年以上（35年）・融資率9割以下の場合・A方式（金利差引コース）の最下限3.850％。適用金利は新機構団信（一般）のもので保証料・繰上返済手数料は不要。取扱手数料はご融資額×1.9％で33,000円を下回る場合は33,000円となる最低額規定があるためupfront_fee_yenはnullとし最低額は本注記に留めた。"
+    },
+    {
+      "plan_label": "全期間固定35年（フラット35証券化住宅ローン・B方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 4.04, "file": "raw/musashino/flat.txt", "quote": "融資率\n9割以下の場合 |\n融資率\n9割超の場合 |\n20年以下 |\nA方式（金利差引コース） |\n3.530％ |\n3.640％ |\nB方式（標準金利コース） |\n3.720％ |\n3.830％ |\n21年以上 |\nA方式（金利差引コース） |\n3.850％ |\n3.960％ |\nB方式（標準金利コース） |\n4.040％ |\n4.150％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/musashino/flat.txt", "quote": "B方式（標準金利タイプ）33,000円（消費税等を含みます）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "フラット35（証券化住宅ローン機構買取型）2026年12月1日現在で返済期間21年以上（35年）・融資率9割以下の場合・B方式（標準金利コース）4.040％。取扱手数料33,000円（消費税等込み）。適用金利は新機構団信（一般）のもの。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/musashino/housing.txt", "quote": "団体信用生命保険 |\n当行指定の団体信用生命保険にご加入いただきます。（保険料は当行が負担いたします。）"}},
+    {"name": "がん団信", "addon_pct": {"value": 0, "file": "raw/musashino/kinri.txt", "quote": "がん団信付住宅ローン |\n上乗せなし |"}},
+    {"name": "連生がん団信", "addon_pct": {"value": 0.22, "file": "raw/musashino/kinri.txt", "quote": "連生がん団信付住宅ローン |\n＋0.22% |"}},
+    {"name": "全傷病団信（40歳未満）", "addon_pct": {"value": 0.15, "file": "raw/musashino/kinri.txt", "quote": "融資手数料型・保証料型共通 |\n＜40歳未満＞ |\n＜40歳以上＞ |\nがん団信付住宅ローン |\n上乗せなし |\n連生がん団信付住宅ローン |\n＋0.22% |\n全傷病団信付住宅ローン |\n＋0.15% |"}},
+    {"name": "全傷病団信（40歳以上）", "addon_pct": {"value": 0.3, "file": "raw/musashino/kinri.txt", "quote": "全傷病団信付住宅ローン |\n＋0.15% |\n＋0.3% |"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/musashino/kinri.txt", "quote": "ワイド団信付住宅ローン |\n＋0.3% |"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/musashino/housing.txt", "quote": "金利タイプ |\n繰上返済額 |\n一部繰上返済 |\n全額繰上返済 |\nむさしのダイレクト\n（ｲﾝﾀｰﾈｯﾄﾊﾞﾝｷﾝｸ）\n※所定の手続きが必要となります。 |\n変動金利 |\n|\n無料 |\n|\n無料 |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 保証料一括払い額は住宅ページの商品概要でご融資金額1,000万円につき35年206,140円（保証料率年0.20％）／515,280円（年0.50％）の表のみで、借入100万円あたり35年の直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした",
+    "-- TODO: 要一次資料確認: 保証料型の分割払い方式（金利上乗せ方式）はdocument1と住宅ページ注記で存在が確認できるが、分割払い専用の適用金利表示と上乗せ幅（年0.20％／0.50％の保証料率が分割払い上乗せか一括払い算定用ランクか）の明記が取得資料になく、変動プランのrate_pctとguarantee_rate_addon_pctはnullとした。当初10年固定に分割払い方式が適用できるかも未確認",
+    "-- TODO: 要一次資料確認: 当初10年固定3.640％は金利一覧スーパー大満足で固定金利型として一括表示され融資手数料型／保証料型別の利率表示がないため同率で両方式に収録したが、方式別の適用可否の明記はない。変動の下限1.230％／1.320％も審査結果で決定される範囲下限であり、最下限適用条件（給与振込・アプリ登録・サステナブル住宅等の各優遇の組合せ）は審査基準依存で未確認",
+    "-- TODO: 要一次資料確認: 商品概要説明書の単体PDFは住宅ページにリンクがなく詳細は店頭に説明書を用意する旨のみで取得できなかったため、住宅ページ商品概要表・金利一覧（2026年12月1日現在）・融資手数料型と保証料型の違いPDF・フラット35ページを根拠とした",
+    "-- TODO: 要一次資料確認: 借換スペシャル（変動手数料型1.150％〜等）、むさしのフラット35パッケージ、ロング・エスコート、キャッシュバック／金利ミックス等のオプション、8疾病団信（2026年10月1日より新規申込受付停止）は新規借入の本タスク対象外または受付停止のため未収録。店頭標準金利3.625％基準の固定10年5.540％・10年超5.540％も基準金利のため不採用とした",
+    "-- TODO: 要一次資料確認: フラット35の新機構団信の上乗せ（夫婦連生+0.18％・3大疾病付+0.24％・不加入▲0.20％）は上記danshin（むさしの住宅ローン向け）とは別制度のため収録外。フラット35は融資率9割超の場合の利率が高く（A方式21年以上3.960％、B方式4.150％）、本JSONは9割以下の最下限を採用した"
+  ]
+}

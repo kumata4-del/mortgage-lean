@@ -1,0 +1,83 @@
+{
+  "bank_id": "hokuyo",
+  "bank_name": "北洋銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/hokuyo/rates.txt", "quote": "金利適用日：2026年12月7日～2026年12月13日"},
+  "plans": [
+    {
+      "plan_label": "変動金利（定額手数料型・ほくようスペシャル住宅ローンα）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 27500, "file": "raw/hokuyo/jjloan.txt", "quote": "（1）手数料定額型\nお使いみち |\n金額（消費税込） |\n①新築・リフォーム |\n27,500円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "ほくよう住宅ローン（NP保証口）の事務取扱手数料定額型・新築リフォーム27,500円（中古は無料、お借換え49,500円）。保証料は借入金利に含まれると商品説明書に記載。変動金利の優遇適用金利の数値は取得資料に直接記載がないためrate_pctはnull（店頭基準金利・変動3.825％（2026年11月10日現在）から固定特約期間終了後は年▲1.50％の記載のみ）。"
+    },
+    {
+      "plan_label": "当初10年固定（定額手数料型・ほくようスペシャル住宅ローンα）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 2.75, "file": "raw/hokuyo/house.txt", "quote": "ほくようスペシャル住宅ローンα\n固定金利特約3年\n年1.35%\n固定金利特約期間終了後も完済まで\n店頭基準金利から\n年▲1.50%\n固定金利特約5年\n年2.35%\n固定金利特約期間終了後も完済まで\n店頭基準金利から\n年▲1.50%\n固定金利特約10年\n年2.75%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 27500, "file": "raw/hokuyo/jjloan.txt", "quote": "（1）手数料定額型\nお使いみち |\n金額（消費税込） |\n①新築・リフォーム |\n27,500円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利特約10年の適用金利年2.75％。事務取扱手数料は定額型（新築・リフォーム27,500円）。保証料は借入金利に含まれ団信保険料込の金利表示。団信特約の上乗せは含めない。"
+    },
+    {
+      "plan_label": "全期間固定35年（定額手数料型・ほくよう固定スペシャル住宅ローン）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.9, "file": "raw/hokuyo/house.txt", "quote": "ほくよう固定スペシャル住宅ローン\n全期間固定金利\n年3.90%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 27500, "file": "raw/hokuyo/koteispecial.txt", "quote": "事務取扱手数料 |\n事務取扱手数料のお支払方法\nお使いみち |\n金額（消費税込） |\n①新築・リフォーム\n|\n27,500円"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間固定金利年3.90％（全期間固定金利型は2年以上35年以内）。事務取扱手数料は定額型・新築リフォーム27,500円で保証料と合算して前払いと商品ページに記載。35年・100万円あたりの保証料一括額の直接記載はないためnull。"
+    },
+    {
+      "plan_label": "変動金利（融資手数料型・ほくようスペシャル住宅ローンα定率型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "α定率型は手数料定率型（融資金額×1.10％または2.20％）で借入利率が定額型より低くなる旨の記載があるが、変動金利を選択した場合の適用金利および1.10％／2.20％の区分（固定特約期間・使途別）の数値は取得資料の明瞭なテキストでは確認できないためrate_pct・upfront_fee_pctはnullとした。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型・ほくようスペシャル住宅ローンα定率型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 2.32, "file": "raw/hokuyo/house.txt", "quote": "ほくようスペシャル住宅ローンα定率型\n固定金利特約3年※1\n年1.00%\n固定金利特約期間終了後も完済まで\n店頭基準金利から\n年▲1.50%\n固定金利特約5年※1\n年1.91%\n固定金利特約期間終了後も完済まで\n店頭基準金利から\n年▲1.50%\n固定金利特約10年※2\n年2.32%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/hokuyo/jjloan.txt", "quote": "（2）手数料定率型\n融資金額×1.10％または2.20％（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利特約10年・年2.32％。手数料定率型は融資金額×1.10％または2.20％で、10年固定については2.20％を収録（区分の詳細は取得した定率型案内PDFの文字化け部分に依存するため要確認）。保証料は借入金利に含まれる。団信特約の上乗せは含めない。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（死亡・高度障がい保障付団信）", "addon_pct": {"value": 0, "file": "raw/hokuyo/gaiyo.txt", "quote": "次のいずれかの団体信用生命保険にご加入いただきます （保険料は契約者である\n当行が負担いたします）。"}},
+    {"name": "がん保障特約100%（八大疾病団信標準付帯）", "addon_pct": {"value": 0, "file": "raw/hokuyo/dantai.txt", "quote": "八大疾病保障付団信\n死亡・高度障害に三大疾病特約（がん・急性心筋梗塞・脳卒中）、さらに五つの重度疾病特約\n（糖尿病・高血圧性疾患・慢性腎不全・肝疾患・慢性膵炎）がセットになった団信です。\n金利上乗せなし！"}},
+    {"name": "八大疾病保障付団信", "addon_pct": {"value": 0, "file": "raw/hokuyo/dantai.txt", "quote": "八大疾病保障付団信\n死亡・高度障害に三大疾病特約（がん・急性心筋梗塞・脳卒中）、さらに五つの重度疾病特約\n（糖尿病・高血圧性疾患・慢性腎不全・肝疾患・慢性膵炎）がセットになった団信です。\n金利上乗せなし！"}},
+    {"name": "ほくよう住実団信（傷病補償付）", "addon_pct": {"value": 0.1, "file": "raw/hokuyo/house.txt", "quote": "11疾病団信の金利です。ほくよう住実団信および全傷病団信は年0.10%、お借入時年齢が満51歳以上満61歳未満の場合で11疾病団信の場合は年0.15%（全傷病団信の場合は年0.40%）、"}},
+    {"name": "全傷病団信", "addon_pct": {"value": 0.1, "file": "raw/hokuyo/house.txt", "quote": "ほくよう住実団信および全傷病団信は年0.10%、"}},
+    {"name": "ハートフル団信", "addon_pct": {"value": 0.3, "file": "raw/hokuyo/house.txt", "quote": "ハートフル団信は年0.30%、連生団信は年0.10%、連生がん団信は年0.25%の金利上乗せがございます。"}},
+    {"name": "連生団信", "addon_pct": {"value": 0.1, "file": "raw/hokuyo/house.txt", "quote": "ハートフル団信は年0.30%、連生団信は年0.10%、連生がん団信は年0.25%の金利上乗せがございます。"}},
+    {"name": "連生がん団信", "addon_pct": {"value": 0.25, "file": "raw/hokuyo/house.txt", "quote": "ハートフル団信は年0.30%、連生団信は年0.10%、連生がん団信は年0.25%の金利上乗せがございます。"}}
+  ],
+  "full_prepay_fee_yen": {"value": 16500, "file": "raw/hokuyo/tesuryo.txt", "quote": "住宅ローン |\n全額繰上返済手数料\n|\n変動金利\n|\n16,500円"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 変動金利の優遇適用金利の数値が取得資料に直接記載がない（住宅ローン店頭基準金利・変動3.825％は2026年11月10日現在で、スペシャルαは固定特約期間終了後に店頭基準金利から年▲1.50％の記載のみ）。新規借入時に変動金利を選択した場合の適用金利はnullとした",
+    "-- TODO: 要一次資料確認: 手数料定率型の融資金額×1.10％または2.20％の区分（固定特約期間・使途別）は明瞭なテキストで確認できず、定率型案内PDFは文字化けしている。変動金利（定率型）のupfront_fee_pctはnullとし、10年固定は2.20％を収録した",
+    "-- TODO: 要一次資料確認: 保証料は借入金利に含まれるとの記載のみで、返済期間35年・借入100万円あたりの保証料一括前払い額の直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした",
+    "-- TODO: 要一次資料確認: 11疾病団信の標準上乗せ幅はα定率型の基準金利に含まれる旨の記載と満30歳以下は上乗せなし・満51歳以上61歳未満は年0.15％の記載があるが、標準年齢層の0％を明示する一節が取得資料にないため11疾病団信は未収録とした",
+    "-- TODO: 要一次資料確認: 住宅ローン店頭基準金利は2026年11月10日現在、住宅ローントップの基準日は2026年11月2日である。rate_monthはローン金利ページの2026年12月7日～13日の適用期間表示に基づく",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料は融資関係手数料（2026年11月13日現在）および商品説明書で変動金利16,500円だが、固定スペシャル住宅ローンのページのアイコン解説には変動5,500円の記載がある（同ページは2024年4月1日現在）。新しい資料の16,500円を収録した",
+    "-- TODO: 要一次資料確認: 事務取扱手数料定額型は新築・リフォーム27,500円、中古は無料、お借換え49,500円。本JSONは新規借入の代表として新築・リフォーム額を収録した"
+  ]
+}

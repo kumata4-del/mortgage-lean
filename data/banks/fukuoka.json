@@ -1,0 +1,121 @@
+{
+  "bank_id": "fukuoka",
+  "bank_name": "福岡銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/fukuoka/shinki.txt", "quote": "プレミアム住宅ローン 2026年12月1日（火）～2026年12月30日（水）までのお借り入れ分"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.525, "file": "raw/fukuoka/shinki.txt", "quote": "変動金利型 融資手数料型 | 保証料一括型 | 保証料内包型 | 年1.525%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/fukuoka/shinki.txt", "quote": "融資手数料型 お借入金額×2.20%（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月お借り入れ分・プレミアム住宅ローン変動金利型（融資手数料型）の適用金利。給与振込・年金振込の指定または福岡銀行アプリの初回利用登録が条件。"
+    },
+    {
+      "plan_label": "変動金利（保証料一括型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.575, "file": "raw/fukuoka/shinki.txt", "quote": "変動金利型 融資手数料型 | 保証料一括型 | 保証料内包型 | 年1.525% 金利見直し時点の住宅ローン基準金利から 変動金利選択期間中はずっと年▲2.45% | 年1.575%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 21033, "file": "raw/fukuoka/gaiyou.txt", "quote": "【融資期間：35年】 保証料：21,033円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料は融資時一括払い。保証料100万円・35年の例は商品概要（gaiyou）から取得。別途の保証会社手数料55,000円をupfront_fee_yenとした。"
+    },
+    {
+      "plan_label": "変動金利（保証料内包型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 1.575, "file": "raw/fukuoka/shinki.txt", "quote": "変動金利型 融資手数料型 | 保証料一括型 | 保証料内包型 | 年1.525% 金利見直し時点の住宅ローン基準金利から 変動金利選択期間中はずっと年▲2.45% | 年1.575%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/fukuoka/shinki.txt", "quote": "※保証料内包型をご選択の方のご融資金利は、保証料一括型のご融資金利に年0.2%を上乗せした金利を適用させていただきます。"},
+      "note": "保証料内包型の明示金利は年1.775%。保証料一括型金利1.575%に年0.2%を上乗せした金利と明記されているため、rate_pctは上乗せを含まない1.575%とし、上乗せ幅はguarantee_rate_addon_pctに計上。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.8, "file": "raw/fukuoka/shinki.txt", "quote": "固定金利型10年 （当初10年間） | 年3.800%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/fukuoka/shinki.txt", "quote": "融資手数料型 お借入金額×2.20%（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月お借り入れ分・固定金利型10年（当初10年間・融資手数料型）の適用金利。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料一括型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 3.85, "file": "raw/fukuoka/shinki.txt", "quote": "固定金利型10年 （当初10年間） | 年3.800% | 年3.850%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 21033, "file": "raw/fukuoka/gaiyou.txt", "quote": "【融資期間：35年】 保証料：21,033円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料は融資時一括払い。保証料100万円・35年の例は商品概要（gaiyou）から取得。別途の保証会社手数料55,000円をupfront_fee_yenとした。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料内包型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 3.85, "file": "raw/fukuoka/shinki.txt", "quote": "固定金利型10年 （当初10年間） | 年3.800% | 年3.850%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/fukuoka/shinki.txt", "quote": "※保証料内包型をご選択の方のご融資金利は、保証料一括型のご融資金利に年0.2%を上乗せした金利を適用させていただきます。"},
+      "note": "保証料内包型の明示金利は年4.050%。保証料一括型金利3.850%に年0.2%を上乗せした金利と明記されているため、rate_pctは上乗せを含まない3.850%とし、上乗せ幅はguarantee_rate_addon_pctに計上。"
+    },
+    {
+      "plan_label": "全期間固定35年（融資手数料型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.1, "file": "raw/fukuoka/shinki.txt", "quote": "全期間固定金利型35年 | 年4.100%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/fukuoka/shinki.txt", "quote": "融資手数料型 お借入金額×2.20%（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月お借り入れ分・全期間固定金利型35年（融資手数料型）の適用金利。"
+    },
+    {
+      "plan_label": "全期間固定35年（保証料一括型）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 4.15, "file": "raw/fukuoka/shinki.txt", "quote": "全期間固定金利型35年 | 年4.100% | 年4.150%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 21033, "file": "raw/fukuoka/gaiyou.txt", "quote": "【融資期間：35年】 保証料：21,033円"},
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料は融資時一括払い。保証料100万円・35年の例は商品概要（gaiyou）から取得。別途の保証会社手数料55,000円をupfront_fee_yenとした。"
+    },
+    {
+      "plan_label": "全期間固定35年（保証料内包型）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 4.15, "file": "raw/fukuoka/shinki.txt", "quote": "全期間固定金利型35年 | 年4.100% | 年4.150%"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/fukuoka/shinki.txt", "quote": "保証料一括型・保証料内包型 保証会社手数料としてご融資１件につき55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/fukuoka/shinki.txt", "quote": "※保証料内包型をご選択の方のご融資金利は、保証料一括型のご融資金利に年0.2%を上乗せした金利を適用させていただきます。"},
+      "note": "保証料内包型の明示金利は年4.350%。保証料一括型金利4.150%に年0.2%を上乗せした金利と明記されているため、rate_pctは上乗せを含まない4.150%とし、上乗せ幅はguarantee_rate_addon_pctに計上。"
+    }
+  ],
+  "danshin": [
+    {"name": "地銀協団体信用生命保険（一般団信）", "addon_pct": {"value": 0, "file": "raw/fukuoka/premium_kinri.txt", "quote": "地銀協団体信用生命保険 | 金利上乗せなし（保険料は福岡銀行が負担） |"}},
+    {"name": "がん保障特約付団体信用生命保険", "addon_pct": {"value": 0.1, "file": "raw/fukuoka/premium_kinri.txt", "quote": "がん保障特約付 | 年0.1％金利上乗せ |"}},
+    {"name": "八大疾病保障特約付団体信用生命保険", "addon_pct": {"value": 0.2, "file": "raw/fukuoka/premium_kinri.txt", "quote": "八大疾病保障特約付 | 年0.2％金利上乗せ |"}},
+    {"name": "連生がん保障特約付団体信用生命保険", "addon_pct": {"value": 0.3, "file": "raw/fukuoka/premium_kinri.txt", "quote": "連生がん保障特約付 | 年0.3％金利上乗せ |"}},
+    {"name": "ワイド団信（ワイドプラン）", "addon_pct": null}
+  ],
+  "full_prepay_fee_yen": {"value": 22000, "file": "raw/fukuoka/gaiyou.txt", "quote": "固定金利型で固定金利適用期間中 | 左記以外 | 一部繰上げ返済 | 33,000円 | 5,500円 | 全額繰上げ返済 | 44,000円 | 22,000円 |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: プレミアム住宅ローン特別金利（2026年12月・変動金利型で融資手数料型年1.375%～、税込年収700万円以上等または公務員正規職員が条件）は標準のプレミアム住宅ローン適用金利には含めていない。特別金利ページの金利表は画像表示で、保証料一括型（+年0.05%）・保証料内包型（+年0.25%）の絶対金利の明記はなく注記のみのため要確認",
+    "-- TODO: 要一次資料確認: ローン金利ページの「住宅ローン優遇金利（保証料一括型）」（2026年12月分）は変動年1.775%・当初10年固定年4.050%・全期間固定35年年4.350%と記載され、新規借入ページの保証料内包型金利と一致する。保証料一括型については新規借入ページ（変動年1.575%等、保証料内包型は一括型+年0.2%との注記あり）を採用したため、ローン金利ページ側の表記の要確認",
+    "-- TODO: 要一次資料確認: ワイドプラン（ワイド団信）の金利上乗せ幅は商品概要に明記がなくaddon_pctはnullとした。ワイドプランの保証料例はご融資期間20年・1,000万円で148,100円～296,200円と幅があり、標準プランとは別扱い",
+    "-- TODO: 要一次資料確認: 保証料一括型の35年・100万円あたり21,033円は商品概要ページ（gaiyou）および商品概要説明書PDF（2026年5月1日現在）から取得した。2026年12月適用の新規借入ページには20年・1,000万円で148,100円の例のみで、100万円あたり14,810円として商品概要の20年例と一致するが、35年例の12月時点の明記はなし"
+  ]
+}

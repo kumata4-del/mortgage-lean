@@ -1,0 +1,282 @@
+{
+    "bank_id":  "daishihokuetsu",
+    "bank_name":  "第四北越銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（住宅ローン手数料定率タイプ）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  0.95,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借入・手数料定率タイプの変動金利。保証料は金利に含まれます。最優遇金利は金利引き下げ項目（最大年▲0.20%）適用後の下限0.95%。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型3年（手数料定額タイプ・保証料前払型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  2.85,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料前払型（第四北越信用保証の場合）の当初固定金利。保証料35年・100万円あたり額は未取得のためnull。事務取扱手数料は有担保型55,000円（無担保型は11,000円）。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型5年（手数料定額タイプ・保証料前払型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.1,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料前払型の当初固定金利。保証料35年・100万円あたり額は未取得のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型10年（手数料定額タイプ・保証料前払型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.35,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料前払型の当初10年固定。保証料35年・100万円あたり額は未取得のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型15年（手数料定額タイプ・保証料前払型）",
+                      "rate_type":  "fixed_15y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.7,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初15年固定は400億円限定ファンド。保証料35年・100万円あたり額は未取得のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型20年（手数料定額タイプ・保証料前払型）",
+                      "rate_type":  "fixed_20y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  4,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "当初20年固定は400億円限定ファンド。保証料35年・100万円あたり額は未取得のためnull。"
+                  },
+                  {
+                      "plan_label":  "固定金利選択型10年（手数料定額タイプ・保証料金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.35,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "保証料後払型は金利に含まれます。全国保証は一律年0.2%。rate_pctは保証料前払型の表示金利で上乗せを含まない。最低ランク0.1%を採用。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団体信用生命保険（カーディフ）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "ガン保障付団体信用生命保険（カーディフ）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "8疾病保障付団体信用生命保険（カーディフ）",
+                        "addon_pct":  0.15
+                    },
+                    {
+                        "name":  "全疾病保障付団体信用生命保険（カーディフ）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "がん保障特約付リビング・ニーズ特約付団体信用生命保険（地銀協）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "ライフサポート団体信用生命保険（地銀協）",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  null,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "2026年12月1日現在\n2026年12月金利のご案内"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  0.95,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "変動金利 年1.15%～年2.05%（金利引き下げ後 最優遇金利 年0.95%～年1.85%）"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku.html",
+                         "file":  "raw/daishihokuetsu/jutaku.txt",
+                         "quote":  "・住宅ローン契約手数料 お借り入れ金額×2.2％（消費税込み）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  2.85,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.1,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.35,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.7,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  4,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  3.35,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "固定金利選択型 |\n当初固定\n金利期間\n3年\n|\n当初固定\n金利期間\n5年\n|\n当初固定\n金利期間\n10年\n|\n当初固定\n金利期間\n15年\n|\n当初固定\n金利期間\n20年\n|\n年2.850% |\n年3.100% |\n年3.350% |\n年3.700% |\n年4.000% |"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku_teigaku.html",
+                         "file":  "raw/daishihokuetsu/teigaku.txt",
+                         "quote":  "・保証会社事務取扱手数料（第四北越信用保証（株）の場合・お借り入れ時） 55,000円"
+                     },
+                     {
+                         "path":  "plans[6].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "第四北越信用保証（株）の保証料率は年0.1%、年0.15%、年0.2%、年0.25%、年0.3%、年0.4%の6段階あり、審査により決定いたします。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "一般団体信用生命保険(カーディフ生命保険（株） |\n不要 |\n年0.1％ |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "ガン保障付団体信用生命保険（カーディフ生命保険（株）） |\n年0.1％ |\n年0.3％ |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.15,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "8疾病保障付団体信用生命保険（カーディフ生命保険（株）・カーディフ損害保険（株）） |\n年0.15％ |\n年0.5％ |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "全疾病保障付団体信用生命保険（カーディフ生命保険（株）・カーディフ損害保険（株）） |\n年0.2％ |\n年0.6％ |"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "がん保障特約付リビング・ニーズ特約付団体信用生命保険（地銀協） |\n年0.1％ |"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.dhbk.co.jp/individual/loan/house/jutaku/kinri.html",
+                         "file":  "raw/daishihokuetsu/kinri.txt",
+                         "quote":  "ライフサポート団体信用生命保険（地銀協） |\n年0.3％ |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料（変動金利期間中）。公式の金利一覧・商品概要（手数料定率/定額タイプ）・金利手数料ページには繰上返済手数料額の記載がなく、nullとした。",
+                 "-- TODO: 要一次資料確認: 保証料前払型の返済期間35年・借入100万円あたり保証料額。公式ページの例示は期間20年・2,000万円で296,680円（保証料率0.20%の場合）のみ確認できたためnullとした。",
+                 "-- TODO: 要一次資料確認: ライフサポート団信の上乗せ幅。2026年12月金利一覧および団信ラインアップでは年0.3%だが商品概要ページでは全疾病と合わせて0.2%上乗せと記載があり相違する。本JSONでは金利一覧の0.3%を採用した。",
+                 "-- TODO: 要一次資料確認: 全期間固定35年の自社商品の有無。公式サイトでは変動金利型と固定金利選択型（3/5/10/15/20年）のみ確認できた。",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（jutaku_teiritsu.pdf）はヘルパーで取得したがスキャン画像でテキスト抽出に失敗し引用できなかったため、HTML上の商品概要で代替した。",
+                 "-- TODO: 要一次資料確認: 保証会社事務取扱手数料は有担保型55,000円・無担保型11,000円と異なる。本JSONでは有担保型の55,000円を採用した。"
+             ]
+}

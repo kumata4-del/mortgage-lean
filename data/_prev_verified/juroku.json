@@ -1,0 +1,328 @@
+{
+    "bank_id":  "juroku",
+    "bank_name":  "十六銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（金利引下げプラン・WEB契約金利・保証料一括前払方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.725,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入時のWEB契約金利（全期間優遇型、最も優遇された適用金利）。保証料一括前払方式の事務取扱手数料は十六信用保証付住宅ローンの商品案内・商品概要説明書の33,000円（税込）を収録。電子契約手数料11,000円（税込）は電子契約時の別途費用のため含めない。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（金利引下げプラン・WEB契約金利・Bコース・保証料一括前払方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.4,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入時のWEB契約金利（二段階優遇型）。Aコース年3.50%とBコース年3.40%のうち最も低いBコースを収録。事務取扱手数料は変動金利プランと共通。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（金利引下げプラン・店頭契約金利・保証料一括前払方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.775,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入時の店頭契約金利（全期間優遇型）。WEB契約金利が適用されない場合（全国保証付住宅ローンを含む）の金利。事務取扱手数料はWEBプランと共通として収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（金利引下げプラン・店頭契約金利・Bコース・保証料一括前払方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.45,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入時の店頭契約金利（二段階優遇型）。Aコース年3.55%とBコース年3.45%のうち最も低いBコースを収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（超長期固定金利住宅ローン・保証料一括前払方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  4.115,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月お借入時の全期間固定金利（借入期間11年～35年、WEB契約・店頭契約とも同率）。十六信用保証付超長期固定金利住宅ローンの商品概要説明書の事務取扱手数料55,000円（税込）を収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（金利引下げプラン・WEB契約金利・保証料金利上乗せ方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.725,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料後払方式（金利上乗せ方式）は商品概要説明書に方式の記載があるが、上乗せ幅（年%）の数値がテキスト抽出可能な資料にないためguarantee_rate_addon_pctはnullとした。rate_pctは上乗せを含まない適用金利。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（金利引下げプラン・WEB契約金利・Bコース・保証料金利上乗せ方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.4,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  33000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "保証料後払方式（金利上乗せ方式）。上乗せ幅（年%）の数値がテキスト抽出可能な資料にないためguarantee_rate_addon_pctはnullとした。rate_pctは上乗せを含まないBコース適用金利。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（超長期固定金利住宅ローン・保証料金利上乗せ方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  4.115,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "十六信用保証付超長期固定金利住宅ローンの保証料後払方式。上乗せ幅（年%）の数値が資料にないためguarantee_rate_addon_pctはnullとした。rate_pctは上乗せを含まない適用金利。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協住宅ローン団信一般）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "クレディ一般団信プラス",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約付団信（50％保障がん団信）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "がん保障特約付団信（がん団信）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病ライト（長期入院時保障特約付団信）",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病団信（がん保障特約および長期入院時保障特約付）",
+                        "addon_pct":  0.15
+                    },
+                    {
+                        "name":  "ワイド団信（引受条件緩和型団信）",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "トリガーセブン（7大疾病のみ補償特約付ローン返済支援保険）",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  6600,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "2026年12月の金利\n※店頭表示金利は毎月見直します\nWEB契約金利の適用には、事前審査とローン契約をWEB経由で行う必要があります。"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  6600,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "期前完済手数料\n＜店頭窓口での申込み＞\n（税込）\n繰上返済元金 | 手数料 |\n100万円未満 |\n6,600円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.725,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "WEB契約金利の適用には、事前審査とローン契約をWEB経由で行う必要があります。\n変動金利（全期間優遇型）\n店頭表示金利 年3.625%より\n最大年▲1.900%\n年1.725%"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.4,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "固定金利（10年）（二段階優遇型）\n店頭表示金利 年5.75%より\n最大年▲2.25%（Aコース）\n年3.50%\n店頭表示金利 年5.75%より\n最大年▲2.35%（Bコース）\n年3.40%"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  1.775,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "変動金利（全期間優遇型）\n店頭表示金利 年3.625%より\n最大年▲1.850%\n年1.775%"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.45,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "固定金利（10年）（二段階優遇型）\n店頭表示金利 年5.75%より\n最大年▲2.20%（Aコース）\n年3.55%\n店頭表示金利 年5.75%より\n最大年▲2.30%（Bコース）\n年3.45%"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  4.115,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "全期間固定金利\n借入期間11年～35年\n年4.115%"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.juroku.co.jp/files/01_003_004.pdf",
+                         "file":  "raw/juroku/gaiyo_long.txt",
+                         "quote":  "12．事務取扱手数料 事務取扱手数料５５，０００円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  1.725,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "WEB契約金利の適用には、事前審査とローン契約をWEB経由で行う必要があります。\n変動金利（全期間優遇型）\n店頭表示金利 年3.625%より\n最大年▲1.900%\n年1.725%"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  3.4,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "固定金利（10年）（二段階優遇型）\n店頭表示金利 年5.75%より\n最大年▲2.25%（Aコース）\n年3.50%\n店頭表示金利 年5.75%より\n最大年▲2.35%（Bコース）\n年3.40%"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/lineup",
+                         "file":  "raw/juroku/lineup.txt",
+                         "quote":  "事務取扱手数料33,000円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "plans[7].rate_pct",
+                         "value":  4.115,
+                         "url":  "https://www.juroku.co.jp/loan/myhome",
+                         "file":  "raw/juroku/myhome.txt",
+                         "quote":  "全期間固定金利\n借入期間11年～35年\n年4.115%"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.juroku.co.jp/files/01_003_004.pdf",
+                         "file":  "raw/juroku/gaiyo_long.txt",
+                         "quote":  "12．事務取扱手数料 事務取扱手数料５５，０００円（税込）が必要です。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "住宅ローン団体信用生命保険（地銀協住宅ローン団信一般)※「借換え住宅ローン（Ｗｅｂ申込専用）」にはご利用できません。\n商品特性 |\n最低限の保障でオールインコストを低く抑えたローン金利に上乗せのない団信 |\n加入年齢 |\n借入時満18歳以上、満70歳以下最終完済時満80歳以下 |\nローン金利上乗率 |\nローン金利上乗せはありません |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "住宅ローン団体信用生命保険（クレディ一般団信プラス）\n商品特性 |\n死亡、高度障害保障の基本保障に加え、がん罹患時にがん給付金も受け取れる団信 |\n加入年齢 |\n借入時満18歳以上、満59歳以下最終完済時満80歳以下 |\nローン金利上乗率 |\nローン金利上乗せはありません |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "がん保障特約付団体信用生命保険（50％保障がん団信）\n商品特性 |\n死亡・高度障害保障のみならずわずかなコストで「がん」の罹患に備える団信 |\n加入年齢 |\n借入時満18歳以上、満50歳以下最終完済時満80歳以下 |\n融資期間 |\n40年以内 |\nローン金利上乗率 |\nローン金利+0.1％ |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "がん保障特約付団体信用生命保険（がん団信）\n商品特性 |\n死亡・高度障害保障のみならずわずかなコストで「がん」の罹患に備える団信 |\n加入年齢 |\n借入時満18歳以上、満45歳以下最終完済時満80歳以下 |\n融資期間 |\n40年以内 |\nローン金利上乗率 |\nローン金利+ 0.1％ |"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "長期入院時保障特約付団体信用生命保険（全傷病ライト）\n商品特性 |\n死亡、高度障害の基本保障に加え、様々な病気・けがによる入院保障もある団信 |\n加入年齢 |\n借入時満18歳以上、満50歳以下最終完済時満80歳以下 |\n融資期間 |\n40年以内 |\nローン金利上乗率 |\nローン金利+ 0.1％ |"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.15,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "がん保障特約および長期入院時保障特約付団体信用生命保険（全傷病団信）\n商品特性 |\nがん団信の保障に加え、様々な病気・けがによる入院保障もある保障の充実した団信 |\n加入年齢 |\n借入時満18歳以上、満45歳以下最終完済時満80歳以下 |\n融資期間 |\n40年以内 |\nローン金利上乗率 |\nローン金利+ 0.15％ |"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "引受条件緩和型団体信用生命保険（ワイド団信）\n商品特性 |\n持病のある方でも加入できる可能性のある引受け条件の緩和された団信（引受条件緩和型団信） |\n加入年齢 |\n借入時満18歳以上、満50歳以下最終完済時満80歳以下 |\n融資期間 |\n40年以内 |\nローン金利上乗率 |\nローン金利+ 0.3％ |"
+                     },
+                     {
+                         "path":  "danshin[7].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.juroku.co.jp/personal/loan/myhome/hoken.html",
+                         "file":  "raw/juroku/danshin.txt",
+                         "quote":  "7大疾病のみ補償特約付ローン返済支援保険～トリガーセブン～※「借換え住宅ローン（Web申込専用）」にはご利用できません。\n商品特性 |\n住宅ローン団信の保障に加えて3大疾病「がん・脳卒中・急性心筋梗塞」で所定の状態になったとき、住宅ローン残高が0円に |\n加入年齢 |\n借入時満18歳以上、満39歳以下 |\nローン金利上乗率 |\nローン金利+ 0.3％ |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料一括前払方式は商品概要説明書に融資額1,000万円・35年返済の例（206,600円）のみで、借入100万円あたりの直接記載がテキスト抽出可能な資料にないためguarantee_upfront_yen_per_million_35yはnullとした",
+                 "-- TODO: 要一次資料確認: 保証料後払方式（金利上乗せ方式）の上乗せ幅（年%）が取得資料に数値で記載されていないためguarantee_rate_addon_pctはnullとし、全国保証付住宅ローンの諸費用は2026年12月金利引下げプラン商品概要PDFが画像型でテキスト引用できず未収録とした",
+                 "-- TODO: 要一次資料確認: 金利引下げプランの事務取扱手数料は、2026年12月商品概要PDFが画像型でテキスト抽出できなかったため、十六信用保証付住宅ローンの商品案内・商品概要説明書の33,000円を収録した。引下げプラン専用の事務手数料が異なる場合は要修正",
+                 "-- TODO: 要一次資料確認: 全額繰上返済（期前完済）手数料は繰上返済元金による階層制（100万円未満6,600円、100万円以上500万円未満33,000円、500万円以上1,000万円未満44,000円、1,000万円以上55,000円）のため、最低階層6,600円を収録した。実際の残高に応じた階層は要確認",
+                 "-- TODO: 要一次資料確認: 固定金利10年のAコース金利（WEB年3.50%、店頭年3.55%）はBコースより高いため、各区分の最も低いBコースを収録した"
+             ]
+}

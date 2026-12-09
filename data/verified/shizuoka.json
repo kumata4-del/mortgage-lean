@@ -1,0 +1,268 @@
+{
+    "bank_id":  "shizuoka",
+    "bank_name":  "静岡銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.4,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月1日現在・新規お借り入れ/お借り換え金利一覧の適用金利（下限）。事務手数料(a)定率型は当行へ融資金額×2.20%に加え静銀信用保証㈱へ55,000円。保証料は別途一括前払いの例（融資額1,000万円あたり15年119,820円／30年191,370円）が商品概要にあるが、35年・100万円あたりの直接記載がないためnull。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.925,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利（固定・変動ミックス型）の固定10年の適用金利（2026年12月1日現在）。事務手数料(a)定率型および保証料の扱いは変動金利プランと共通。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "固定35年（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  4.5,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利（固定・変動ミックス型）の固定35年の適用金利（2026年12月1日現在）を全期間固定35年相当として収録。事務手数料(a)定率型および保証料の扱いは変動金利プランと共通。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（定額手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "事務手数料(b)定額型・来店契約110,000円（消費税等込み）。郵送契約は139,700円。金利は(a)定率型より高い旨のみで(b)の適用金利の数値が取得資料にないためrate_pctはnull。保証料一括前払いの扱いは(a)と共通。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（定額手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "事務手数料(b)定額型・来店契約110,000円（消費税等込み）。郵送契約は139,700円。(b)の適用金利の数値が取得資料にないためrate_pctはnull。"
+                  },
+                  {
+                      "plan_label":  "固定35年（定額手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "事務手数料(b)定額型・来店契約110,000円（消費税等込み）。郵送契約は139,700円。(b)の適用金利の数値が取得資料にないためrate_pctはnull。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協住宅ローン団信）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "全疾病保障",
+                        "addon_pct":  0.4
+                    },
+                    {
+                        "name":  "アドバンスト8疾病保障",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ベーシック8疾病保障",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "ハーフがん全疾病保障",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "夫婦連生団信「しずぎん愛のカタチ」",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/rates/index.html",
+                         "file":  "raw/shizuoka/ratesr.txt",
+                         "quote":  "適用金利\n年1.400％～\n※\n2026年12月1日現在"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.shizuokabank.co.jp/pdf.php?id=5850",
+                         "file":  "raw/shizuoka/gaiyo2.txt",
+                         "quote":  "①全額繰上返済 Ａ.固定金利期間中：33,000 円\nＢ.変動金利期間中：11,000 円"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.4,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/rates/index.html",
+                         "file":  "raw/shizuoka/ratesr.txt",
+                         "quote":  "変動金利\n（固定・変動ミックス型）\nまずは金利を抑えて返済を始め、将来の金利上昇に備えて固定金利へ切り替えができる安心の住宅ローンです。\n適用金利\n年1.400％～"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.925,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/rates/index.html",
+                         "file":  "raw/shizuoka/ratesr.txt",
+                         "quote":  "固定10年 |\n年3.925%"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  4.5,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/rates/index.html",
+                         "file":  "raw/shizuoka/ratesr.txt",
+                         "quote":  "固定35年 |\n年4.500%"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.shizuokabank.co.jp/fee/loan.html",
+                         "file":  "raw/shizuoka/tesuryo.txt",
+                         "quote":  "(a)融資金額×2.20％、静銀信用保証(株)：55,000円"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.shizuokabank.co.jp/pdf.php?id=5850",
+                         "file":  "raw/shizuoka/gaiyo2.txt",
+                         "quote":  "来店契約：110,000 円〔内訳 当行：55,000 円 静銀信用保証㈱：55,000 円〕"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.shizuokabank.co.jp/pdf.php?id=5850",
+                         "file":  "raw/shizuoka/gaiyo2.txt",
+                         "quote":  "来店契約：110,000 円〔内訳 当行：55,000 円 静銀信用保証㈱：55,000 円〕"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.shizuokabank.co.jp/pdf.php?id=5850",
+                         "file":  "raw/shizuoka/gaiyo2.txt",
+                         "quote":  "来店契約：110,000 円〔内訳 当行：55,000 円 静銀信用保証㈱：55,000 円〕"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "地銀協住宅ローン団信\nなし"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.4,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "全疾病保障\n年＋0.4%"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "アドバンスト8疾病保障\n年＋0.3%"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "ベーシック8疾病保障\n年＋0.2%"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "ハーフがん全疾病保障\n年＋0.1%"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "夫婦連生団信「しずぎん愛のカタチ」\n年＋0.1%"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.shizuokabank.co.jp/personal/loan/jyutaku/insurance/index.html",
+                         "file":  "raw/shizuoka/insurance.txt",
+                         "quote":  "ワイド団信\n持病や病歴があっても、『ワイド団信』ならご加入いただける可能性があります。\n上乗せ金利\n年＋0.3〜0.5%"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 保証料一括前払い額は融資額1,000万円あたり15年119,820円／30年191,370円の例のみで、返済期間35年・借入100万円あたりの直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした",
+                 "-- TODO: 要一次資料確認: 事務手数料(b)定額型の適用金利は(a)定率型より高い旨のみで数値が取得資料にないため、定額手数料型プランのrate_pctはnullとした",
+                 "-- TODO: 要一次資料確認: 保証料を融資利率に含める方法は店頭表示金利より年0.2％～0.4％高くなる旨のみで、適用金利ベースの確定値がないためguarantee_rate_addonプランとしては未収録",
+                 "-- TODO: 要一次資料確認: ローン金利ページの住宅新時代には固定10年3.700％の記載があり金利・諸費用一覧の固定10年3.925％より低いが別商品系列のため、本JSONでは金利・諸費用一覧の適用金利を収録した",
+                 "-- TODO: 要一次資料確認: 3大疾病保障特約付団信は商品概要説明書に名称があるが、団信ラインナップ／比較ページに独立した上乗せ幅の記載がないため未収録",
+                 "-- TODO: 要一次資料確認: ワイド団信の上乗せ金利は年＋0.3〜0.5％の範囲表示のため下限0.3％を収録した"
+             ]
+}

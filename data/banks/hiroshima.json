@@ -1,0 +1,90 @@
+{
+  "bank_id": "hiroshima",
+  "bank_name": "広島銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/hiroshima/otoku.txt", "quote": "2026年12月31日までにお借入れの場合の適用金利です。"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/hiroshima/super.txt", "quote": "※別途借入金額の2.20％(税込)の事務手数料が発生します。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "スーパー住宅ローン（変動金利型）の融資手数料型。商品概要説明書では手数料定率方式の場合、保証料は金利に含みます（金利上乗せはございません）とある。変動金利の基準金利は年3.625%（2026年12月1日現在、ローン金利一覧）だが、最も優遇された適用金利の数値テキストが取得資料にないためrate_pctはnull。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/hiroshima/super.txt", "quote": "※別途借入金額の2.20％(税込)の事務手数料が発生します。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "スーパー住宅ローン（固定・変動選択型）の融資手数料型。お得な金利プランの手数料定率プラン（プラン2）の適用金利は2026年12月時点で表示が「--」であり数値がないためrate_pctはnull。保証料の扱いは変動金利（融資手数料型）と共通。"
+    },
+    {
+      "plan_label": "変動金利（手数料定額型）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/hiroshima/gaiyo.txt", "quote": "手数料定額方式：55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 9240, "file": "raw/hiroshima/gaiyo.txt", "quote": "借入期間 5年 10年 15年 20年 25年 30年 35年 40年 45年 50年\n保証料年0.08% 1,932 3,627 5,119 6,413 7,521 8,458 9,240 9,884 10,410 10,835"},
+      "guarantee_rate_addon_pct": null,
+      "note": "スーパー住宅ローン（変動金利型）の手数料定額型。保証料は一括払方式の場合の借入期間35年・融資金額100万円あたりで最も低い年0.08%ランクの9,240円を収録（お借り換え以外。分割払方式も選択可）。変動金利の最も優遇された適用金利の数値テキストがないためrate_pctはnull（基準金利は年3.625%）。"
+    },
+    {
+      "plan_label": "当初3年固定（手数料定額型）",
+      "rate_type": "fixed_3y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.2, "file": "raw/hiroshima/otoku.txt", "quote": "適用\n金利 |\n3年 |\n年4.70%\n|\n年▲\n（マイナス）\n1.50％\n|\n年3.20％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/hiroshima/gaiyo.txt", "quote": "手数料定額方式：55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 9240, "file": "raw/hiroshima/gaiyo.txt", "quote": "借入期間 5年 10年 15年 20年 25年 30年 35年 40年 45年 50年\n保証料年0.08% 1,932 3,627 5,119 6,413 7,521 8,458 9,240 9,884 10,410 10,835"},
+      "guarantee_rate_addon_pct": null,
+      "note": "お得な金利プラン（手数料定額プラン）の当初3年固定の適用金利（2026年12月31日までにお借入れの場合）。上記金利は団体信用生命保険（がん保障特約）付きとあるが、がん保障の金利上乗せはないためそのまま収録。保証料一括払いの扱いは変動金利（手数料定額型）と共通。"
+    },
+    {
+      "plan_label": "当初5年固定（手数料定額型）",
+      "rate_type": "fixed_5y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.45, "file": "raw/hiroshima/otoku.txt", "quote": "5年 |\n年5.00%\n|\n年▲\n（マイナス）\n1.55％\n|\n年3.45％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/hiroshima/gaiyo.txt", "quote": "手数料定額方式：55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 9240, "file": "raw/hiroshima/gaiyo.txt", "quote": "借入期間 5年 10年 15年 20年 25年 30年 35年 40年 45年 50年\n保証料年0.08% 1,932 3,627 5,119 6,413 7,521 8,458 9,240 9,884 10,410 10,835"},
+      "guarantee_rate_addon_pct": null,
+      "note": "お得な金利プラン（手数料定額プラン）の当初5年固定の適用金利（2026年12月31日までにお借入れの場合）。がん保障特約付き金利だが上乗せはない。保証料一括払いの扱いは変動金利（手数料定額型）と共通。"
+    },
+    {
+      "plan_label": "当初10年固定（手数料定額型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 4.05, "file": "raw/hiroshima/otoku.txt", "quote": "10年 |\n年5.60%\n|\n年▲\n（マイナス）\n1.55％\n|\n年4.05％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/hiroshima/gaiyo.txt", "quote": "手数料定額方式：55,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": {"value": 9240, "file": "raw/hiroshima/gaiyo.txt", "quote": "借入期間 5年 10年 15年 20年 25年 30年 35年 40年 45年 50年\n保証料年0.08% 1,932 3,627 5,119 6,413 7,521 8,458 9,240 9,884 10,410 10,835"},
+      "guarantee_rate_addon_pct": null,
+      "note": "お得な金利プラン（手数料定額プラン）の当初10年固定の適用金利（2026年12月31日までにお借入れの場合）。がん保障特約付き金利だが上乗せはない。保証料一括払いの扱いは変動金利（手数料定額型）と共通。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（死亡・高度障害保障）", "addon_pct": {"value": 0, "file": "raw/hiroshima/gaiyo.txt", "quote": "当行指定の団体信用生命保険にご加入いただきます\n※保険料は当行が負担します"}},
+    {"name": "がん保障特約100%", "addon_pct": {"value": 0, "file": "raw/hiroshima/danshin.html", "quote": "上乗せ金利”0％”がん保障、入院保障、女性配偶者のがん保障の保険料は、ひろぎんが負担します！"}},
+    {"name": "入院保障", "addon_pct": {"value": 0, "file": "raw/hiroshima/danshin.html", "quote": "上乗せ金利”0％”がん保障、入院保障、女性配偶者のがん保障の保険料は、ひろぎんが負担します！"}},
+    {"name": "配偶者女性特約保障（奥さまの保障）", "addon_pct": {"value": 0, "file": "raw/hiroshima/danshin.html", "quote": "上乗せ金利”0％”がん保障、入院保障、女性配偶者のがん保障の保険料は、ひろぎんが負担します！"}},
+    {"name": "三大疾病保障（満44歳以下）", "addon_pct": {"value": 0.2, "file": "raw/hiroshima/danshin.txt", "quote": "●お借入時の年齢が満18歳以上満44歳以下の方は、住宅ローン金利に＋年0.2％、\nお借入時の年齢が満45歳以上満50歳以下の方は、住宅ローン金利に＋年0.3％\n上乗せさせていただきます。"}}
+  ],
+  "full_prepay_fee_yen": null,
+  "todo": [
+    "-- TODO: 要一次資料確認: 変動金利の最も優遇された適用金利は取得資料に数値テキストがなく、基準金利年3.625%（2026年12月1日現在）のみ確認できたため、変動金利プランのrate_pctはnullとした（お得な金利プランには固定期間終了後の変動金利への基準金利から年▲1.0%の記載のみ）",
+    "-- TODO: 要一次資料確認: 手数料定率プランの当初固定金利（3年・5年・10年）の適用金利は、お得な金利プランで2026年12月時点の表示が「--」であり数値がないため、当初10年固定（融資手数料型）のrate_pctはnullとした",
+    "-- TODO: 要一次資料確認: 保証料分割払い方式は手数料定額方式で保証料率年0.08%～を融資利率に上乗せする旨があるが申込後に確定するため、guarantee_rate_addonプランとしては未収録し一括払いの9,240円/100万円（35年・年0.08%）を収録した",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料は現在のスーパー住宅ローン頁に一部繰上返済手数料無料（インターネットバンキング利用時）の記載があるのみで全額繰上の現行額がなく、各種手数料頁にも住宅ローンの繰上返済手数料の記載がないためnullとした（2024年3月1日現在の金利のご案内PDFには変動金利期間中11,000円の記載があるが現行か不明）",
+    "-- TODO: 要一次資料確認: 三大疾病保障の金利上乗せは満18歳以上満44歳以下で年+0.2%、満45歳以上満50歳以下で年+0.3%のため、下限の年+0.2%を収録した",
+    "-- TODO: 要一次資料確認: 〈ひろぎん〉住宅ローン「フラット35」はローン金利一覧で基準金利（融資率9割以内・借入期間21年以上で手数料定率タイプ年3.85%／手数料定額タイプ年4.10%等）が確認できるが、本JSONではスーパー住宅ローンを対象としフラット35の全期間固定プランは未収録"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+    "bank_id":  "ashikaga",
+    "bank_name":  "足利銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（暮らし上手NEXT・定額手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  1.525,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月時点借入分のWEB受付金利（カーディフ一般団信選択時）。保証料は銀行負担（内包）で明示の金利上乗せ幅がないためguarantee_rate_addon_pctはnullとし、定額事務取扱手数料55,000円をupfront_fee_yenとした。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（暮らし上手NEXT・定額手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  3.75,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月時点借入分のWEB受付金利（カーディフ一般団信選択時）。保証料は銀行負担（内包）で明示の金利上乗せ幅がないためguarantee_rate_addon_pctはnullとし、定額事務取扱手数料55,000円をupfront_fee_yenとした。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（暮らし上手NEXT全期間固定・定額手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  4.95,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "暮らし上手NEXT（全期間固定金利型）の適用金利（借入期間21年以上35年以内・カーディフ一般団信選択時）。保証料は銀行負担（内包）で明示の金利上乗せ幅がないためguarantee_rate_addon_pctはnullとし、定額事務取扱手数料55,000円をupfront_fee_yenとした。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（暮らし上手プレミアムNEXT・融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "暮らし上手プレミアムNEXT（金利選択型）の融資手数料は借入額×2.2％。保証料は銀行負担。変動の2026年12月適用金利は商品ページに明記がなく金利一覧の店頭表示金利（範囲）のみのためrate_pctはnull。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（暮らし上手プレミアムNEXT・融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "暮らし上手プレミアムNEXT（金利選択型）の融資手数料は借入額×2.2％。保証料は銀行負担。当初10年固定の2026年12月適用金利は商品ページに明記がなく金利一覧の店頭表示金利（範囲）のみのためrate_pctはnull。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（暮らし上手・保証料一括前払方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "ローン金利一覧の住宅ローン「暮らし上手」（保証料一括前払方式）は店頭表示金利の範囲のみで2026年12月の適用金利の明記が取得資料にないためrate_pctはnull。事務手数料はローン関係手数料一覧の住宅ローン55,000円をupfront_fee_yenとした。保証料一括前払額の料金表は取得できずnull。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（暮らし上手・保証料一括前払方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「暮らし上手」（保証料一括前払方式）の当初10年固定。2026年12月の適用金利の明記が取得資料にないためrate_pctはnull。事務手数料はローン関係手数料一覧の住宅ローン55,000円をupfront_fee_yenとした。保証料一括前払額はnull。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（暮らし上手全期間固定・保証料一括前払方式）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「暮らし上手」（全期間固定金利型）は金利一覧で方式のsuffixなし。暮らし上手家族として保証料一括前払方式に分類して収録したが、保証料方式・2026年12月適用金利の明記は取得資料になくrate_pctと保証料額はnull。事務手数料は住宅ローン55,000円。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "変動金利（暮らし上手Ⅱ・保証料金利内包方式）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「暮らし上手Ⅱ」（保証料金利内包方式）。2026年12月の適用金利と保証料の金利上乗せ幅（年%）の明記が取得資料にないためrate_pctとguarantee_rate_addon_pctはnull。事務手数料はローン関係手数料一覧の住宅ローン55,000円をupfront_fee_yenとした。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（暮らし上手Ⅱ・保証料金利内包方式）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "住宅ローン「暮らし上手Ⅱ」（保証料金利内包方式）の当初10年固定。2026年12月の適用金利と保証料の金利上乗せ幅（年%）の明記が取得資料にないためrate_pctとguarantee_rate_addon_pctはnull。事務手数料は住宅ローン55,000円。団信特約の上乗せは含めない。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "カーディフ一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8つの疾病保障ベーシック",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "8つの疾病保障 保障プラス50",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "8つの疾病保障 保障プラス100",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "連生がん保障付団信（夫婦共働き専用）",
+                        "addon_pct":  null
+                    }
+                ],
+    "full_prepay_fee_yen":  22000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.ashikagabank.co.jp/loan/rate.html",
+                         "file":  "raw/ashikaga/kinri.txt",
+                         "quote":  "ローン金利一覧〈店頭表示金利〉\n2026年12月1日現在"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  22000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "全額繰上返済\n住宅ローン（保留地やセカンドハウスも含む）・リフォームローン\n要件 |\n手数料 |\n手数料支払時期 |\n金利選択型ローンの\n固定金利適用期間中の場合 |\n44,000円 |\n繰上返済時 |\n変動金利など上記以外の場合 |\n22,000円"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.525,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu",
+                         "file":  "raw/ashikaga/nextland.txt",
+                         "quote":  "変動金利\n詳細を見る詳細を閉じる\nWEB受付金利\n年\n1.525\n％"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu/detail.html",
+                         "file":  "raw/ashikaga/nextdetail.txt",
+                         "quote":  "事務取扱手数料 ： 55,000円（消費税込）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.75,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu",
+                         "file":  "raw/ashikaga/nextland.txt",
+                         "quote":  "この他にも当初5年、10年、20年が選べます。\n当初5年：年3.050％\n当初10年：年3.750％\n当初20年：年4.950％"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu/detail.html",
+                         "file":  "raw/ashikaga/nextdetail.txt",
+                         "quote":  "事務取扱手数料 ： 55,000円（消費税込）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  4.95,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu",
+                         "file":  "raw/ashikaga/nextland.txt",
+                         "quote":  "適用金利\nお借入期間1年以上10年以内\n年3.750%\nお借入期間11年以上15年以内\n年4.200%\nお借入期間16年以上20年以内\n年4.750%\nお借入期間21年以上35年以内\n年4.950%"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu/detail2.html",
+                         "file":  "raw/ashikaga/nextdetail2.txt",
+                         "quote":  "事務取扱手数料 ： 55,000円（消費税込）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu_premium.html",
+                         "file":  "raw/ashikaga/premium.txt",
+                         "quote":  "融資手数料 ： ご融資金額×2.2％（消費税込）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu_premium.html",
+                         "file":  "raw/ashikaga/premium.txt",
+                         "quote":  "融資手数料 ： ご融資金額×2.2％（消費税込）をお支払いいただきます。"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "1.住宅ローン\n保留地やセカンドハウスも含みます。\n|\n55,000円\n全国保証（株）またはSBI信用保証（株）利用時は、別途保証会社あて手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "1.住宅ローン\n保留地やセカンドハウスも含みます。\n|\n55,000円\n全国保証（株）またはSBI信用保証（株）利用時は、別途保証会社あて手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "1.住宅ローン\n保留地やセカンドハウスも含みます。\n|\n55,000円\n全国保証（株）またはSBI信用保証（株）利用時は、別途保証会社あて手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[8].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "1.住宅ローン\n保留地やセカンドハウスも含みます。\n|\n55,000円\n全国保証（株）またはSBI信用保証（株）利用時は、別途保証会社あて手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[9].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.ashikagabank.co.jp/tesuryo/loan_tesuryo.html",
+                         "file":  "raw/ashikaga/tesuryo.txt",
+                         "quote":  "1.住宅ローン\n保留地やセカンドハウスも含みます。\n|\n55,000円\n全国保証（株）またはSBI信用保証（株）利用時は、別途保証会社あて手数料がかかります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.ashikagabank.co.jp/loan/house/kurashijyozu/detail.html",
+                         "file":  "raw/ashikaga/nextdetail.txt",
+                         "quote":  "団体信用生命保険 |\n当行が指定する団体信用生命保険にご加入いただきます。保険料は当行が負担いたします。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 暮らし上手プレミアムNEXTの変動金利・当初10年固定の2026年12月適用金利は商品ページに明記がなく、金利一覧の店頭表示金利（範囲）のみのためrate_pctはnullとした。なお当初3年固定は2026年12月30日までに新たにお借入れいただく場合の適用金利としてカーディフ一般団信1.050%・8つの疾病保障ベーシック1.100%と明記されているが、本タスク指定の金利タイプ外のため未収録",
+                 "-- TODO: 要一次資料確認: 住宅ローン「暮らし上手」（保証料一括前払方式）および「暮らし上手Ⅱ」（保証料金利内包方式）の2026年12月適用金利はローン金利一覧〈店頭表示金利〉の範囲のみで、WEB受付金利等の明記が取得資料になかったためrate_pctはnullとした。店頭表示金利の下限を適用金利としては採用していない",
+                 "-- TODO: 要一次資料確認: 保証料一括前払方式の保証料額（返済期間35年・借入100万円あたり）の料金表ページは取得時点で404となり取得できなかったためguarantee_upfront_yen_per_million_35yはnullとした",
+                 "-- TODO: 要一次資料確認: 保証料金利内包方式（暮らし上手Ⅱ）の金利上乗せ幅（年%）の明記が取得資料になかったためguarantee_rate_addon_pctはnullとした。金利一覧の店頭表示金利の範囲差からの換算は推測のため採用していない",
+                 "-- TODO: 要一次資料確認: 住宅ローン「暮らし上手」（全期間固定金利型）はローン金利一覧で保証料方式のsuffixがなく、保証料一括前払方式への分類と適用金利は商品概要説明書等で未確認のためrate_pctと保証料額はnullとした",
+                 "-- TODO: 要一次資料確認: 団信特約（8つの疾病保障ベーシック・保障プラス50・保障プラス100・連生がん保障付団信）の金利上乗せ幅は取得資料に明記がなかったためaddon_pctはnullとした。プレミアムNEXT当初3年固定では一般団信1.050%とベーシック1.100%で差0.05%相当だが、上乗せ幅としての明記がないため採用していない",
+                 "-- TODO: 要一次資料確認: 暮らし上手・暮らし上手Ⅱに別途の保証会社手数料（商品により1件55,000円の一般説明あり）が必要かは商品概要で確認できず、upfront_fee_yenはローン関係手数料一覧の住宅ローン事務手数料55,000円のみとした",
+                 "-- TODO: 要一次資料確認: 当初3年・5年・20年固定、フラット35およびすまい・るパッケージ等は本タスク指定の金利タイプ外のため未収録。暮らし上手プレミアムNEXTに全期間固定金利型の掲載はローン金利一覧になかった"
+             ]
+}

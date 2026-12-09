@@ -1,0 +1,248 @@
+{
+    "bank_id":  "shiga",
+    "bank_name":  "滋賀銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  {
+                       "value":  "2026-12",
+                       "file":  "raw/shiga/kinriLoan.txt",
+                       "quote":  "2026年12月01日現在新規借入利率(年利率)"
+                   },
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（事務取扱手数料定額型・保証料一括前払型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  {
+                                       "value":  1.425,
+                                       "file":  "raw/shiga/kinriLoan.txt",
+                                       "quote":  "スーパー住宅ローン 事務取扱手数料定額タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.15% | 1.425% |"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  {
+                                                                    "value":  10311,
+                                                                    "file":  "raw/shiga/superPlan.txt",
+                                                                    "quote":  "【一括前払型】 融資金額100万円あたりの保証料を例示しています ローン実行時に一括してお支払いいただきます。 ＜元利均等返済＞ 期間 | 保証料（円） | 5年 | 2,291円～ | 10年 | 4,274円～ | 15年 | 5,992円～ | 20年 | 7,421円～ | 25年 | 8,632円～ | 30年 | 9,569円～ | 35年 | 10,311円～ |"
+                                                                },
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月01日現在新規借入利率のスーパー住宅ローン事務取扱手数料定額タイプ変動型の最大引下げ後金利。保証料一括前払型を選択した場合の金利で、保証料上乗せ・団信特約上乗せは含めない。保証料一括前払額は元利均等返済・35年・融資金額100万円あたりの下限10,311円～の最低額。事務取扱手数料定額型55,000円（税込）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "変動金利（事務取扱手数料定額型・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  {
+                                       "value":  1.425,
+                                       "file":  "raw/shiga/kinriLoan.txt",
+                                       "quote":  "スーパー住宅ローン 事務取扱手数料定額タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.15% | 1.425% |"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/superPlan.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が加わる金利内包型。保証料率は0.1%～0.4%で下限0.1%を収録。団信特約の上乗せは含めない。事務取扱手数料定額型55,000円（税込）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "変動金利（事務取扱手数料定率型・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  {
+                                              "value":  2.2,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                                          },
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/superPlan.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "事務取扱手数料定率型は保証料金利内包型のみの取扱いとなり、融資利率には保証料が含まれます。ローン金利ページの定率タイプ最大引下げ後金利は変動型年1.25%だが保証料を含むため、上乗せを除いたrate_pctの絶対値は一次資料に明記なし。保証料率は0.1%～0.4%で下限0.1%を収録。事務取扱手数料はお借入額の2.2%（税込）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利選択型（事務取扱手数料定額型・保証料一括前払型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  {
+                                       "value":  3.15,
+                                       "file":  "raw/shiga/kinriLoan.txt",
+                                       "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.15% | 3.15% |"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  {
+                                                                    "value":  10311,
+                                                                    "file":  "raw/shiga/superPlan.txt",
+                                                                    "quote":  "【一括前払型】 融資金額100万円あたりの保証料を例示しています ローン実行時に一括してお支払いいただきます。 ＜元利均等返済＞ 期間 | 保証料（円） | 5年 | 2,291円～ | 10年 | 4,274円～ | 15年 | 5,992円～ | 20年 | 7,421円～ | 25年 | 8,632円～ | 30年 | 9,569円～ | 35年 | 10,311円～ |"
+                                                                },
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026年12月01日現在新規借入利率のスーパー住宅ローン事務取扱手数料定額タイプ固定金利選択型10年の最大引下げ後金利。保証料一括前払型を選択した場合の金利で、保証料上乗せ・団信特約上乗せは含めない。保証料一括前払額は元利均等返済・35年・融資金額100万円あたりの下限10,311円～の最低額。事務取扱手数料定額型55,000円（税込）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利選択型（事務取扱手数料定額型・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  {
+                                       "value":  3.15,
+                                       "file":  "raw/shiga/kinriLoan.txt",
+                                       "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.15% | 3.15% |"
+                                   },
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  {
+                                              "value":  55000,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定額型 ： 55,000円（消費税込み）"
+                                          },
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/superPlan.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が加わる金利内包型。保証料率は0.1%～0.4%で下限0.1%を収録。団信特約の上乗せは含めない。事務取扱手数料定額型55,000円（税込）が別途必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定金利選択型（事務取扱手数料定率型・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  {
+                                              "value":  2.2,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                                          },
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/superPlan.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "事務取扱手数料定率型は保証料金利内包型のみの取扱いとなり、融資利率には保証料が含まれます。ローン金利ページの定率タイプ最大引下げ後金利は固定金利選択型10年年2.975%だが保証料を含むため、上乗せを除いたrate_pctの絶対値は一次資料に明記なし。保証料率は0.1%～0.4%で下限0.1%を収録。事務取扱手数料はお借入額の2.2%（税込）。"
+                  },
+                  {
+                      "plan_label":  "変動金利（事務手数料定率型・保証料金利内包型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  {
+                                       "value":  1.25,
+                                       "file":  "raw/shiga/kinri.txt",
+                                       "quote":  "スーパー住宅ローン 事務取扱手数料定率タイプ 金利区分 | 店頭金利 （年利） | 最大引下げ幅 | 最大引下げ後（年利） | 条件 等 | 変動型 （有担保） | 3.575% | 2.325% | 1.25% |"
+                                   },
+                      "upfront_fee_pct":  {
+                                              "value":  2.2,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                                          },
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/super.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "事務手数料定率型は保証料金利内包型のみの取扱い。適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（事務手数料定率型・保証料金利内包型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  {
+                                       "value":  2.975,
+                                       "file":  "raw/shiga/kinri.txt",
+                                       "quote":  "固定金利選択型10年 （有担保） | 5.3% | 2.325% | 2.975% |"
+                                   },
+                      "upfront_fee_pct":  {
+                                              "value":  2.2,
+                                              "file":  "raw/shiga/expenses.txt",
+                                              "quote":  "手数料定率型 ： お借入額の2.2％（消費税込み）"
+                                          },
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  {
+                                                       "value":  0.1,
+                                                       "file":  "raw/shiga/super.txt",
+                                                       "quote":  "滋賀保証サービス（株）保証料 保証料率 0.1%～0.4%"
+                                                   },
+                      "note":  "事務手数料定率型は保証料金利内包型のみの取扱い。適用金利は上記最大引下げ後金利（保証料上乗せを除く）に保証料率が上乗せされる。保証料率は審査により0.1%～0.4%で、最も低い0.1%を収録。団信特約の上乗せは含めない。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（地銀協団信）",
+                        "addon_pct":  {
+                                          "value":  0,
+                                          "file":  "raw/shiga/danshinTop.txt",
+                                          "quote":  "保険料は、滋賀銀行が負担します。"
+                                      }
+                    },
+                    {
+                        "name":  "がん保障特約付団信",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "地銀協3大疾病保障特約付団信",
+                        "addon_pct":  {
+                                          "value":  0.2,
+                                          "file":  "raw/shiga/danshinTop.txt",
+                                          "quote":  "「地銀協3大疾病保障特約付団信」：お借入金利に年0.2％上乗せした金利となります。"
+                                      }
+                    },
+                    {
+                        "name":  "がん団信プラス入院",
+                        "addon_pct":  {
+                                          "value":  0.1,
+                                          "file":  "raw/shiga/danshinTop.txt",
+                                          "quote":  "「がん団信プラス入院」：お借入金利に年0.1％上乗せした金利となります。"
+                                      }
+                    },
+                    {
+                        "name":  "地銀協8大疾病保障プラン（がん診断一時金付）",
+                        "addon_pct":  {
+                                          "value":  0.25,
+                                          "file":  "raw/shiga/danshinTop.txt",
+                                          "quote":  "「地銀協8大疾病保障プラン（がん診断一時金付）」：お借入金利に年0.25％上乗せした金利となります。"
+                                      }
+                    },
+                    {
+                        "name":  "地銀協全傷病保障プラン（がん診断一時金付）",
+                        "addon_pct":  {
+                                          "value":  0.3,
+                                          "file":  "raw/shiga/danshinTop.txt",
+                                          "quote":  "「地銀協全傷病保障プラン（がん診断一時金付）」：お借入金利に年0.3％上乗せした金利となります。"
+                                      }
+                    }
+                ],
+    "full_prepay_fee_yen":  {
+                                "value":  11000,
+                                "file":  "raw/shiga/expenses.txt",
+                                "quote":  "全額繰上返済手数料 窓口 | 変動金利型 | 借 入 利 用 期 間 | ～３年以内 | 11,000円 |"
+                            },
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 事務取扱手数料定率型は金利内包型のみで表示金利（変動年1.25%・固定10年年2.975%）に保証料が含まれるため、保証料上乗せを除いたrate_pctの絶対値は一次資料に明記されていない",
+                 "-- TODO: 要一次資料確認: がん保障特約付団信および入院保障付団信の金利上乗せ幅（0%かどうか）の明記が一次資料で確認できなかった。団信ページは3大疾病・がん団信プラス入院・8大疾病・全傷病の上乗せのみ明記し、保険料は滋賀銀行が負担するとある",
+                 "-- TODO: 要一次資料確認: 全傷病保障の上乗せは団信ページでは年0.3%だがスーパー住宅ローンページでは「地銀協全傷病保障プラン」年0.25%・「＜3大疾病+5つの重度慢性疾患＞保障特約付団信」年0.3%と記載され対応が異なるため、団信ページの年0.3%を収録した",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料（変動金利型・窓口）は借入利用期間により段階的（～3年以内11,000円／3年超10年以内5,500円／10年超無料）のため、借入直後の11,000円を収録した。テレホンバンキングでの全額繰上の記載は確認できなかった",
+                 "-- TODO: 要一次資料確認: 保証料一括前払額は元利均等返済35年の下限10,311円（保証料率0.1%相当とみられる）を収録。諸費用ページの保証料0.2%の場合の35年20,622円とはランクが異なり、元金均等返済額は未収録",
+                 "-- TODO: 要一次資料確認: スーパー住宅ローンには全期間固定35年プランは確認できなかった（固定金利選択型は3年・5年・7年・10年）。フラット35（証券化住宅ローン・機構買取型）は金利体系の異なる別商品のためfixed_fullとしては未収録",
+                 "-- TODO: 要一次資料確認: WEB申込プラン・未来よし等の条件付き金利引下げプランは標準プランに含めず、ローン金利ページのスーパー住宅ローン新規借入利率を採用した。WEB専用借換プランは借換え専用のため対象外"
+             ]
+}

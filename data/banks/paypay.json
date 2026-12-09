@@ -1,0 +1,88 @@
+{
+  "bank_id": "paypay",
+  "bank_name": "PayPay銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/paypay/kinriR.txt", "quote": "金利 （2026年12月10日現在）"},
+  "plans": [
+    {
+      "plan_label": "変動金利（事務手数料定率型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.7, "file": "raw/paypay/kinriR.txt", "quote": "変動金利（新規お借り入れ・お借り換え） | 1.700％ | 3.530％ | -1.830％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/paypay/gaiyo.txt", "quote": "【定率型】 お借入時、お借入金額に対して2.20％（消費税含む）の事務手数料がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・金利一覧の定率型（plan01）全期間引下型変動金利（借入金利）。基準金利ではなく適用金利。保証料は不要（商品概要説明書に「必要ありません」）。団信特約上乗せ・借入期間35年超の年0.30％上乗せ・条件付きスマホ優遇割は含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（事務手数料定率型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.57, "file": "raw/paypay/kinriR.txt", "quote": "固定金利 | 2年 | 2.550％ | 4.500％ | -1.950％ | 固定金利→変動金利 -1.400％ 固定金利→固定金利 -1.100％ | 3年 | 2.780％ | 4.730％ | 5年 | 3.090％ | 5.040％ | 10年 | 3.570％ | 5.520％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/paypay/gaiyo.txt", "quote": "【定率型】 お借入時、お借入金額に対して2.20％（消費税含む）の事務手数料がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・定率型（plan01）当初引下型固定金利10年の借入金利。保証料は不要。団信特約上乗せは含めない。固定期間終了後の金利は異なる。"
+    },
+    {
+      "plan_label": "全期間固定35年相当（事務手数料定率型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.27, "file": "raw/paypay/kinriR.txt", "quote": "30年 | 4.160％ | 6.110％ | 35年 | 4.270％ | 6.220％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/paypay/gaiyo.txt", "quote": "【定率型】 お借入時、お借入金額に対して2.20％（消費税含む）の事務手数料がかかります。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・定率型（plan01）当初引下型固定金利35年の借入金利を全期間固定35年相当（fixed_full）として収録。保証料は不要。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "変動金利（事務手数料0円型）",
+      "rate_type": "variable",
+      "cost_type": "no_fee",
+      "rate_pct": {"value": 2.0, "file": "raw/paypay/kinriR.txt", "quote": "変動金利（新規お借り入れ・お借り換え） | 2.000％ | 3.530％ | -1.530％ |"},
+      "upfront_fee_pct": {"value": 0, "file": "raw/paypay/tesuryo.txt", "quote": "【0円型】 事務手数料はかかりません。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・金利一覧の0円型（plan02）全期間引下型変動金利（借入金利）。事務手数料0円で定率型より年0.30％高い金利（商品概要説明書に「適用金利は手数料定率型の適用金利に年0.3％上乗せ」）。保証料は不要。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初10年固定（事務手数料0円型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "no_fee",
+      "rate_pct": {"value": 3.87, "file": "raw/paypay/kinriR.txt", "quote": "固定金利 | 2年 | 2.850％ | 4.500％ | -1.650％ | 固定金利→変動金利 -1.100％ 固定金利→固定金利 -0.800％ | 3年 | 3.080％ | 4.730％ | 5年 | 3.390％ | 5.040％ | 10年 | 3.870％ | 5.520％ |"},
+      "upfront_fee_pct": {"value": 0, "file": "raw/paypay/tesuryo.txt", "quote": "【0円型】 事務手数料はかかりません。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・0円型（plan02）当初引下型固定金利10年の借入金利。事務手数料0円・保証料不要。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "全期間固定35年相当（事務手数料0円型）",
+      "rate_type": "fixed_full",
+      "cost_type": "no_fee",
+      "rate_pct": {"value": 4.57, "file": "raw/paypay/kinriR.txt", "quote": "30年 | 4.460％ | 6.110％ | 35年 | 4.570％ | 6.220％ |"},
+      "upfront_fee_pct": {"value": 0, "file": "raw/paypay/tesuryo.txt", "quote": "【0円型】 事務手数料はかかりません。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "新規お借り入れ・0円型（plan02）当初引下型固定金利35年の借入金利を全期間固定35年相当（fixed_full）として収録。事務手数料0円・保証料不要。団信特約上乗せは含めない。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/paypay/danshin2R.txt", "quote": "がん50％保障団信 | がん100％保障団信 | 一般団信※1 | 上乗せ金利 | ＋0.10％ | ＋0.15％ | なし |"}},
+    {"name": "がん50％保障団信", "addon_pct": {"value": 0.1, "file": "raw/paypay/danshin2R.txt", "quote": "がん50％保障団信 | がん100％保障団信 | 一般団信※1 | 上乗せ金利 | ＋0.10％ | ＋0.15％ | なし |"}},
+    {"name": "がん100％保障団信", "addon_pct": {"value": 0.15, "file": "raw/paypay/danshin2R.txt", "quote": "がん50％保障団信 | がん100％保障団信 | 一般団信※1 | 上乗せ金利 | ＋0.10％ | ＋0.15％ | なし |"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/paypay/danshin2R.txt", "quote": "※1一般団信にご加入いただけない場合、保険会社が自動的にワイド団信の査定を行う場合があります。（保障内容は一般団信と同一。0.30％の上乗せ金利がかかります。）"}}
+  ],
+  "full_prepay_fee_yen": {"value": 33000, "file": "raw/paypay/gaiyo.txt", "quote": "○全額繰上返済 PayPay銀行住宅ローンセンターにお電話でお申し込みください。 手数料：33,000円（消費税含む）"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 住宅ローン金利優遇の条件付き引下げ（スマホ優遇割 年0.07％引き下げ、スマホ／ネット／でんき優遇割 年0.13％引き下げ）は標準適用金利に含めていない（例: 定率型変動1.700％→優遇適用時は年1.570％と金利ページ上部に表示）",
+    "-- TODO: 要一次資料確認: 借入期間が35年を超える場合の年0.30％金利上乗せ、審査結果によって表示金利に年0.30％上乗せとなる場合等の条件付き上乗せは標準金利に含めていない",
+    "-- TODO: 要一次資料確認: ペアローン連生団信の上乗せ金利（一般団信＋0.20％・がん50％保障団信＋0.30％・がん100％保障団信＋0.40％）は単独・収入合算向けの標準団信一覧には含めていない",
+    "-- TODO: 要一次資料確認: 当初固定2年・3年・5年・15年・20年・30年も提供されるが、本タスク指定の変動金利・当初10年固定・全期間固定35年相当以外の金利タイプは未収録",
+    "-- TODO: 要一次資料確認: 全額繰上返済の手続きチャネル表記は資料間で異なる（手数料ページはチャットでのお手続き33,000円／1回、商品概要説明書・商品要項は電話申込で手数料33,000円（消費税含む））が金額は一致するため33,000円を採用"
+  ]
+}

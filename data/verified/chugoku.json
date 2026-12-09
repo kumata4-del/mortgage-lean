@@ -1,0 +1,375 @@
+{
+    "bank_id":  "chugoku",
+    "bank_name":  "中国銀行",
+    "fetched_at":  "2026-12-10",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（6か月固定・融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.35,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン変動金利型（期間金利変動6か月固定・手数料定率タイプ）の最下限。住宅ローンTOPでは年1.35%～と表示され、金利表の通常金利年1.60%から金利引下げ項目最大年0.25％を引いた値。上記金利は保証料を含みますとあるため保証料の別途前払い・上乗せはなし。定率手数料は融資額×2.20%+33,000円（最低143,000円）で、+33,000円の固定分はupfront_fee_pctに含めていない。"
+                  },
+                  {
+                      "plan_label":  "当初3年固定（融資手数料型）",
+                      "rate_type":  "fixed_3y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.25,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン変動金利型の期間金利3年固定（手数料定率タイプ）の当初期間適用金利（通常金利）。金利引下げ項目を満たせば最大年0.25％引下げされ下限は2.00％と算定できるが資料に直接記載がないため通常金利を収録（下限はtodo参照）。保証料は金利に含まれ別途なし。手数料は融資額×2.20%+33,000円（最低143,000円）。"
+                  },
+                  {
+                      "plan_label":  "当初5年固定（融資手数料型）",
+                      "rate_type":  "fixed_5y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.4,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン変動金利型の期間金利5年固定（手数料定率タイプ）の当初期間適用金利（通常金利）。金利引下げ項目最大年0.25％適用時の下限2.15％は資料に直接記載がないため通常金利を収録。保証料は金利に含まれ別途なし。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.7,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン変動金利型の期間金利10年固定（手数料定率タイプ）の当初期間適用金利（通常金利）。金利引下げ項目最大年0.25％適用時の下限2.45％は資料に直接記載がないため通常金利を収録。保証料は金利に含まれ別途なし。"
+                  },
+                  {
+                      "plan_label":  "全期間固定（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.2,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン長期固定金利型（全期間固定・手数料定率タイプ）の最下限。住宅ローンTOPでは年3.20%～と表示され、金利表の年3.45%から金利引下げ項目最大年0.25％を引いた値。上記金利は保証料を含みますとあるため保証料の別途前払い・上乗せはなし。"
+                  },
+                  {
+                      "plan_label":  "変動金利（6か月固定・手数料定額型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  1.85,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "商品概要説明書の取扱手数料1件55,000円（消費税等を含みます）に対する手数料定額型とみられる金利表第2行の当初期間適用金利年1.85%。ただし金利表テキスト上でこの行のタイプ名ラベルが確認できないため要一次資料確認（todo）。保証料は金利に含まれ別途なし。"
+                  },
+                  {
+                      "plan_label":  "全期間固定（手数料定額型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  3.7,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "長期固定金利型全期間固定の金利表で手数料定率タイプ年3.45%の隣に示される年3.70%を、手数料定額型（1件55,000円）の金利とみて収録。ただしテキスト上で第2の数値のタイプ名ラベルが確認できないため要一次資料確認（todo）。保証料は金利に含まれ別途なし。"
+                  },
+                  {
+                      "plan_label":  "変動金利（手数料定率タイプ）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.6,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "クイック住宅ローン変動金利型の期間金利変動（6か月固定）手数料定率タイプ。rate_pctは2026年12月金利一覧の当初期間適用金利（通常金利）。保証料は不要と表示され金利は保証料込みのため保証料欄はnull。取扱手数料は融資額×2.20%+33,000円（最低143,000円）。金利引下げ項目を満たすと最大年0.25％引下げがあり、トップ頁では手数料定率タイプ年1.35%～と表示されるが本JSONでは一覧の通常適用金利を収録した。"
+                  },
+                  {
+                      "plan_label":  "全期間固定（手数料定率タイプ）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.45,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "長期固定金利型の全期間固定金利で手数料定率タイプの年3.45%。保証料は不要・金利は保証料込み。取扱手数料は融資額×2.20%+33,000円（最低143,000円）。金利引下げ項目最大年0.25％がありトップ頁では手数料定率タイプ年3.20%～と表示されるが本JSONでは一覧の3.45%を収録した。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信（リビング・ニーズ特約付）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約付リビング・ニーズ特約付団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "3大疾病保障特約付リビング・ニーズ特約付団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "11疾病団信（生活習慣病団信）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "就業不能保障特約付団信",
+                        "addon_pct":  0.05
+                    },
+                    {
+                        "name":  "ワイド団信（引受条件緩和型）",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "夫婦連生団信（一般）",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "夫婦連生団信（がん保証付）",
+                        "addon_pct":  0.35
+                    },
+                    {
+                        "name":  "一般団信（リビング・ニーズ特約付団信）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "11疾病団体信用生命保険",
+                        "addon_pct":  0.2
+                    }
+                ],
+    "full_prepay_fee_yen":  55000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "下記の金利は、2026年12月にお借入れいただく場合の金利です。（金利は毎月見直します。）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/hensai/fee/",
+                         "file":  "raw/chugoku/hensai_fee.txt",
+                         "quote":  "繰上返済金額 300万円以上 | 55,000円(※1) |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.35,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/",
+                         "file":  "raw/chugoku/housing.txt",
+                         "quote":  "期間金利変動（6か月固定） |\n手数料定率タイプ年1.35%～"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  2.25,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "期間金利3年固定 | 年3.90% | 年2.25% | 年1.65% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  2.4,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "期間金利5年固定 | 年4.05% | 年2.40% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  2.7,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "期間金利10年固定 | 年4.35% | 年2.70% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/",
+                         "file":  "raw/chugoku/housing.txt",
+                         "quote":  "全期間固定金利 |\n手数料定率タイプ年3.20%～"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  1.85,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "期間金利変動（6か月固定） | 年1.85% | 年1.775% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.chugin.co.jp/up_load_files/personal/product-overview/quick_jutaku.pdf",
+                         "file":  "raw/chugoku/gaiyo_teigaku.txt",
+                         "quote":  "取扱手数料 1件  55,000円。（消費税等を含みます。）"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  3.7,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/kotei/",
+                         "file":  "raw/chugoku/kotei.txt",
+                         "quote":  "年3.45% | 年3.70% |"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.chugin.co.jp/up_load_files/personal/product-overview/quick_jutaku.pdf",
+                         "file":  "raw/chugoku/gaiyo_teigaku.txt",
+                         "quote":  "取扱手数料 1件  55,000円。（消費税等を含みます。）"
+                     },
+                     {
+                         "path":  "plans[7].rate_pct",
+                         "value":  1.6,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "期間金利変動（6か月固定）\n手数料定率タイプ | 年3.625% | 年1.60% | 年2.025% |"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "手数料定率タイプを選択いただくと\n取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "plans[8].rate_pct",
+                         "value":  3.45,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "全期間固定金利 |\n手数料定率タイプ\n年3.45% | 年3.70% |"
+                     },
+                     {
+                         "path":  "plans[8].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/rate/",
+                         "file":  "raw/chugoku/kinri.txt",
+                         "quote":  "手数料定率タイプを選択いただくと\n取扱手数料：ご融資額×2.20%+33,000円(最低143,000円)"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "団体信用生命保険の保険料\n保険料は、当行が負担します。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「通常の住宅ローン金利+年0.1％」となります。"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「通常の住宅ローン金利+年0.3%」となります。"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「通常の住宅ローン金利+年0.2%」となります。"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.05,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「通常の住宅ローン金利＋年0.05％」となります。"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「通常の住宅ローン金利+年0.3%」となります。"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「一般：通常の住宅ローン金利＋年0.2％」、「がん保証付：通常の住宅ローン金利＋年0.35％」となります。"
+                     },
+                     {
+                         "path":  "danshin[7].addon_pct",
+                         "value":  0.35,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "※ ただし、ご融資利率については、「一般：通常の住宅ローン金利＋年0.2％」、「がん保証付：通常の住宅ローン金利＋年0.35％」となります。"
+                     },
+                     {
+                         "path":  "danshin[8].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "団体信用生命保険の保険料\n保険料は、当行が負担します。\n※ 団体信用生命保険の種類によっては、ご融資利率に金利の上乗せがあります。"
+                     },
+                     {
+                         "path":  "danshin[9].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.chugin.co.jp/personal/service/housingloan/lineup/danshin/",
+                         "file":  "raw/chugoku/danshin.txt",
+                         "quote":  "11疾病団体信用生命保険（リビング・ニーズ特約付・生活習慣病団信）\n一般の団体信用生命保険（死亡・高度障害の保障）に加え、「がん」と診断確定された場合、10種類の生活習慣病で入院が継続して180日以上となった場合、住宅ローン残高が0円になります。\nさらに「医師の手配・紹介サービス」＋「健康医療相談サービス」で健康な暮らしをサポート。\n※ ただし、ご融資利率については、「通常の住宅ローン金利+年0.2%」となります。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 当初3年・5年・10年固定（手数料定率タイプ）の金利引下げ項目（最大年0.25％適用時）の下限2.00％・2.15％・2.45％は資料に直接記載がなく算定値のため、rate_pctには金利表の当初期間適用金利（通常金利）2.25％・2.40％・2.70％を収録した",
+                 "-- TODO: 要一次資料確認: 手数料定額タイプの適用金利は変動（6か月固定）年1.85％・全期間固定年3.70％の数値が確認できるが、金利表テキスト上でタイプ名ラベルが確認できないため、その対応の確実性は要確認。当初3年・5年・10年固定の手数料定額タイプの金利は金利表に記載がない",
+                 "-- TODO: 要一次資料確認: 手数料定率タイプの取扱手数料は融資額×2.20%+33,000円（最低143,000円）であり、+33,000円の固定額はupfront_fee_pctに含めていない",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は繰上返済金額300万円以上で55,000円（消費税等を含みます）を収録したが、300万円未満の階層は11,000円で、別途中銀保証（株）分の事務手数料3,300円（300万円未満）があり返戻保証料より控除される旨がある。全額繰上時の金額階層は残高により変わる",
+                 "-- TODO: 要一次資料確認: 機構買取型住宅ローン（フラット35）は金利ページで手数料定率タイプ21年以上35年以内・融資割合9割以内年3.85％、手数料定額タイプ年4.07％等が確認できるが、本JSONではクイック住宅ローンを対象としフラット35のプランは未収録"
+             ]
+}

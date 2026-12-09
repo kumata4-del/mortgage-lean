@@ -1,0 +1,230 @@
+{
+    "bank_id":  "sony",
+    "bank_name":  "ソニー銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型・変動セレクト住宅ローン）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.847,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "金利一覧（2026年12月・新規購入）の左列＝変動セレクト住宅ローンの変動金利。団信特約上乗せは含めない。保証料はかからない（保証会社を利用せず、保証料0円）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型・固定セレクト住宅ローン）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.544,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "金利一覧の固定金利10年のうち中央列＝固定セレクト住宅ローン（新規お借入時）の適用金利。列の順序は金利一覧見出し（変動セレクト／固定セレクト（新規お借入時）／住宅ローン）による。団信特約上乗せは含めない。保証料なし。"
+                  },
+                  {
+                      "plan_label":  "変動金利（定額手数料型・住宅ローン）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.207,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "金利一覧の右列＝住宅ローン（通常プラン）の変動金利。取扱手数料は一律44,000円（税込）。団信特約上乗せは含めない。保証料なし。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（定額手数料型・住宅ローン）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  3.844,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "金利一覧の固定金利10年のうち右列＝住宅ローン（通常プラン）の適用金利。列の順序は金利一覧見出しによる。団信特約上乗せは含めない。保証料なし。"
+                  },
+                  {
+                      "plan_label":  "当初35年固定（定額手数料型・住宅ローン）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  4.899,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  44000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "金利一覧の固定金利20年超～35年のうち右列＝住宅ローン（通常プラン）の適用金利を全期間固定35年相当としてfixed_fullに分類。固定セレクト住宅ローンには全期間固定（20年超～35年）の設定なし（金利一覧で「-」）。団信特約上乗せは含めない。保証料なし。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信50",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信100",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "3大疾病団信",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "生活習慣病団信",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.2
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "住宅ローンを新規で借入するお客さまの適用金利です。 環境配慮型住宅ローンをご利用のかたへ 2026年12月9日適用中 2026年12月"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://sonybank.jp/guide/fee/05.html",
+                         "file":  "raw/sony/charge.txt",
+                         "quote":  "繰上返済（*1） 一部繰上返済 毎月繰上返済 全額繰上返済 | 0円"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.847,
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "金利タイプ・固定期間 | 変動セレクト住宅ローン | 固定セレクト住宅ローン （新規お借入時） | 住宅ローン | 変動金利 | 1.847% | - | 2.207% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://sonybank.jp/products/hl/04.html",
+                         "file":  "raw/sony/detail.txt",
+                         "quote":  "変動セレクト住宅ローン・固定セレクト住宅ローン お借入時に、融資金額に対して2.2％（税込）の取扱手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.544,
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "変動金利 | 1.847% | - | 2.207% | 固定金利2年 | 3.053% | - | 2.953% | 固定金利3年 | 3.183% | - | 3.083% | 固定金利5年 | 3.426% | - | 3.326% | 固定金利7年 | 3.662% | - | 3.562% | 固定金利10年 | 3.944% | 3.544% | 3.844% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://sonybank.jp/products/hl/04.html",
+                         "file":  "raw/sony/detail.txt",
+                         "quote":  "変動セレクト住宅ローン・固定セレクト住宅ローン お借入時に、融資金額に対して2.2％（税込）の取扱手数料がかかります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  2.207,
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "金利タイプ・固定期間 | 変動セレクト住宅ローン | 固定セレクト住宅ローン （新規お借入時） | 住宅ローン | 変動金利 | 1.847% | - | 2.207% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://sonybank.jp/products/hl/04.html",
+                         "file":  "raw/sony/detail.txt",
+                         "quote":  "住宅ローン お借入時に、44,000円（税込）がかかります。"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.844,
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "変動金利 | 1.847% | - | 2.207% | 固定金利2年 | 3.053% | - | 2.953% | 固定金利3年 | 3.183% | - | 3.083% | 固定金利5年 | 3.426% | - | 3.326% | 固定金利7年 | 3.662% | - | 3.562% | 固定金利10年 | 3.944% | 3.544% | 3.844% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://sonybank.jp/products/hl/04.html",
+                         "file":  "raw/sony/detail.txt",
+                         "quote":  "住宅ローン お借入時に、44,000円（税込）がかかります。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  4.899,
+                         "url":  "https://sonybank.jp/rate/hl01.html",
+                         "file":  "raw/sony/kinri.txt",
+                         "quote":  "固定金利20年超～35年 | 4.999% | - | 4.899% |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  44000,
+                         "url":  "https://sonybank.jp/products/hl/04.html",
+                         "file":  "raw/sony/detail.txt",
+                         "quote":  "住宅ローン お借入時に、44,000円（税込）がかかります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［5］一般団信/ワイド団信（引受基準緩和型団信） 一般団信 上乗せ金利：なし / ワイド団信 上乗せ金利：0.2％（年利）"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［2］がん団信50 がん50％保障特約付き団信、上乗せ金利なし"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［1］がん団信100 がん100%保障特約付き団信、上乗せ金利：0.1％（年利）"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［3］3大疾病団信 3大疾病保障特約付き団信、上乗せ金利：0.2％（年利）"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［4］生活習慣病団信 生活習慣病入院保障特約付き団信、上乗せ金利：0.2％（年利）"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://sonybank.jp/products/hl/05.html",
+                         "file":  "raw/sony/danshin.txt",
+                         "quote":  "［5］一般団信/ワイド団信（引受基準緩和型団信） 一般団信 上乗せ金利：なし / ワイド団信 上乗せ金利：0.2％（年利）"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 商品概要説明書のPDF版は公式サイトにリンクがなく、住宅ローン早わかりガイドPDF（products/pdf/hl/guide01.pdf）を取得した。商品詳細説明書はHTML版（products/hl/04.html）で取扱手数料・保証料・繰上返済手数料を確認した",
+                 "-- TODO: 要一次資料確認: 新規購入時の条件付き金利上乗せ（物件の購入価格を超える借入で完済時年齢75歳以上は年0.2％・75歳未満は年0.1％、購入価格の90％超100％以内の借入で完済時75歳以上は年0.1％）は標準適用金利に含めていない",
+                 "-- TODO: 要一次資料確認: 環境配慮型住宅ローンは金利一覧に別枠の言及があるが、対象住宅限定の別商品として標準プランには含めていない",
+                 "-- TODO: 要一次資料確認: 固定金利2年・3年・5年・7年・15年・20年の金利も提供されるが、本タスク指定の変動金利・当初10年固定・全期間固定35年相当以外の金利タイプは未収録"
+             ]
+}

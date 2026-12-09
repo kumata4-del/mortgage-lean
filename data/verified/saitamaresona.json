@@ -1,0 +1,235 @@
+{
+    "bank_id":  "saitamaresona",
+    "bank_name":  "埼玉りそな銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "りそな住宅ローン（新規）の金利プラン。2026年12月1日現在、店頭表示3.375%から条件クリアで最大引下げ後の融資手数料型適用金利。保証料は金利に含まれ別途不要。保証会社事務取扱手数料55,000円（消費税等込）は別途必要（手数料ページ記載）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.815,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "固定金利選択型・特約期間10年の融資手数料型適用金利（最大引下げ時）。保証料は金利に含まれ別途不要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  4.22,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "りそな住宅ローン＜超長期（全期間）固定金利型＞の30年超35年以内区分の融資手数料型適用金利（最大引下げ時）。保証料は金利に含まれ別途不要。"
+                  },
+                  {
+                      "plan_label":  "変動金利（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "2025年2月1日以降の正式審査申込向けの（融資手数料）金利上乗せ型。rate_pctは融資手数料型の適用金利（上乗せ前）、guarantee_rate_addon_pct欄には融資手数料相当の金利上乗せ幅0.3％を収録（保証料自体は金利に含まれる）。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.815,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "固定金利選択型・特約期間10年の（融資手数料）金利上乗せ型。rate_pctは融資手数料型の適用金利（上乗せ前）、上乗せ幅0.3％をguarantee_rate_addon_pct欄に収録。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  4.22,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "超長期（全期間）固定金利型30年超35年以内の（融資手数料）金利上乗せ型。rate_pctは融資手数料型の適用金利（上乗せ前）、上乗せ幅0.3％をguarantee_rate_addon_pct欄に収録。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "3大疾病保障特約",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "団信革命（特定状態保障特約付団信）",
+                        "addon_pct":  0.25
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "2026年12月01日現在 金利（年利：％）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "＜全額繰上返済手数料＞（消費税等込） インターネット お取扱いできません。 店頭受付・テレビ電話※1 金利 タイプ | 変動金利型（全期間 固定金利型含む） | 11,000円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "変動金利 | 3.375% | 1.250% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.815,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "期間10年 | 5.940% | 3.815% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  4.22,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "30年超 35年以内 | 5.520% | 4.220% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "変動金利 | 3.375% | 1.250% |"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "（融資手数料）金利上乗せ型 融資手数料は月々の返済金利に+0.3％上乗せとなるため、初期費用を抑えたい方におすすめ"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  3.815,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "期間10年 | 5.940% | 3.815% |"
+                     },
+                     {
+                         "path":  "plans[4].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/fee/",
+                         "file":  "raw/saitamaresona/feer.txt",
+                         "quote":  "（融資手数料）金利上乗せ型 融資手数料は月々の返済金利に+0.3％上乗せとなるため、初期費用を抑えたい方におすすめ"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  4.22,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "30年超 35年以内 | 5.520% | 4.220% |"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/loan_kinri.html",
+                         "file":  "raw/saitamaresona/kinrir.txt",
+                         "quote":  "※「（融資手数料）金利上乗せ型」の場合は、「融資手数料型」の金利に年0.3％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/danshin/",
+                         "file":  "raw/saitamaresona/danshinr.txt",
+                         "quote":  "死亡や高度障害を保障する一般団信は金利上乗せなしで全員加入となっており、自分が備えたい範囲を広げる追加のオプションの特約をつけることができます。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/danshin/",
+                         "file":  "raw/saitamaresona/danshinr.txt",
+                         "quote":  "がん保障特約がん保障特約 | 3大疾病 保障特約3大疾病 保障特約 | 団信革命団信革命 | 月々いくら上乗せになるのか調べよう 年齢 40歳未満 40歳以上 借りたい金額 万円 ※変動金利1.25％、返済期間35年で計算 ※特約付団信は50歳以上の方は申込みできません。 | | | | 上乗せ金利 | 年0.10％ | 年0.20％ | 年0.25％ |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/danshin/",
+                         "file":  "raw/saitamaresona/danshinr.txt",
+                         "quote":  "がん保障特約がん保障特約 | 3大疾病 保障特約3大疾病 保障特約 | 団信革命団信革命 | 月々いくら上乗せになるのか調べよう 年齢 40歳未満 40歳以上 借りたい金額 万円 ※変動金利1.25％、返済期間35年で計算 ※特約付団信は50歳以上の方は申込みできません。 | | | | 上乗せ金利 | 年0.10％ | 年0.20％ | 年0.25％ |"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.saitamaresona.co.jp/kojin/jutaku/danshin/",
+                         "file":  "raw/saitamaresona/danshinr.txt",
+                         "quote":  "がん保障特約がん保障特約 | 3大疾病 保障特約3大疾病 保障特約 | 団信革命団信革命 | 月々いくら上乗せになるのか調べよう 年齢 40歳未満 40歳以上 借りたい金額 万円 ※変動金利1.25％、返済期間35年で計算 ※特約付団信は50歳以上の方は申込みできません。 | | | | 上乗せ金利 | 年0.10％ | 年0.20％ | 年0.25％ |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: SX金利プラン（ZEH住宅・太陽光設備設置住宅・長期優良住宅等が対象）は変動1.240%・固定10年3.805%と標準金利プランより0.01%低いが対象住宅限定のため標準プランの金利を採用している",
+                 "-- TODO: 要一次資料確認: 団信の特約上乗せ金利は年齢区分（40歳未満／40歳以上）により異なり、今回は団信ページ表示値（がん0.10%・3大疾病0.20%・団信革命0.25%）を収録した。40歳以上側の数値とワイド団信の上乗せ金利は取得したページに数値記載がなかったため未収録",
+                 "-- TODO: 要一次資料確認: ペアローン団信（ペア一般団信・ペアがん団信、年齢区分あり）は単独団信として未収録",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（/pdf/housing.pdf）は403等によりヘルパーで取得できなかったため未収録。手数料・繰上返済手数料は公式の住宅ローン手数料・諸費用ページで確認した",
+                 "-- TODO: 要一次資料確認: 2025年1月31日以前の正式審査申込向けの保証料一括前払い型（35年・100万円あたり20,614円）および保証料金利上乗せ型（+0.2%）は現行の新規申込向け方式ではないため未収録",
+                 "-- TODO: 要一次資料確認: 保証会社事務取扱手数料55,000円（消費税等込）は融資手数料型・金利上乗せ型共通で別途必要だが、方式別フィールドがないため各プランのupfront_fee_yenには含めていない"
+             ]
+}

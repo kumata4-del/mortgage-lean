@@ -1,0 +1,101 @@
+{
+  "bank_id": "hokuriku",
+  "bank_name": "北陸銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "※金利は毎月見直します（表示している金利は2026年12月1日現在のものです）。"},
+  "plans": [
+    {
+      "plan_label": "変動金利型（ほくぎん住宅ローン・保証料一括前払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.875, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "変動金利型\n変動\n年1.875％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "取扱手数料 33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "北陸三県・長野・高山向け。給与振込指定者が新規に借り入れる場合の金利。保証料一括前払いの35年・100万円あたり額は保証料率表PDFの文字抽出が乱れ検証可能な引用が取得できなかったためnull。"
+    },
+    {
+      "plan_label": "変動金利型（ほくぎん住宅ローン・保証料金利内包方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 1.875, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "変動金利型\n変動\n年1.875％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "取扱手数料 33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/hokuriku/gaiyou.txt", "quote": "保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となります。"},
+      "note": "北陸三県・長野・高山向け。金利内包方式は借入金利に年0.2%上乗せ（北海道地区限定は上乗せなし）。rate_pctは上乗せを含まない表示金利。"
+    },
+    {
+      "plan_label": "固定金利特約型10年（ほくぎん住宅ローン・保証料一括前払い方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 2.35, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "固定金利特約型\n2年\n年1.20％\n3年\n年1.30％\n5年\n年1.85％\n10年\n年2.35％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "取扱手数料 33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "北陸三県・長野・高山向け当初10年固定。保証料一括前払いの35年・100万円あたり額は未取得のためnull。"
+    },
+    {
+      "plan_label": "固定金利特約型10年（ほくぎん住宅ローン・保証料金利内包方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 2.35, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "固定金利特約型\n2年\n年1.20％\n3年\n年1.30％\n5年\n年1.85％\n10年\n年2.35％"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/hokuriku/jyutaku_hokuriku.txt", "quote": "取扱手数料 33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.2, "file": "raw/hokuriku/gaiyou.txt", "quote": "保証料はお借入金利に含まれます。この場合、お借入金利に年 0.2％上乗せ（※）となります。"},
+      "note": "北陸三県・長野・高山向け当初10年固定。金利内包方式は借入金利に年0.2%上乗せ。rate_pctは上乗せを含まない表示金利。"
+    },
+    {
+      "plan_label": "固定金利特約型2年（ほくぎん手数料定率型住宅ローン）",
+      "rate_type": "fixed_2y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 0.85, "file": "raw/hokuriku/teiritu_hokuriku.txt", "quote": "固定金利特約型\n2年\n年0.85％"},
+      "upfront_fee_pct": {"value": 1.1, "file": "raw/hokuriku/gaiyou_teiritu.txt", "quote": "2 年固定金利特約型、3 年固定金利特約型の場合      ご融資金額×1.10％"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料はお借入金利に含まれます（別途上乗せ率の表示なし）。初回借入時は固定特約2・3・5年から選択。"
+    },
+    {
+      "plan_label": "固定金利特約型3年（ほくぎん手数料定率型住宅ローン）",
+      "rate_type": "fixed_3y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 0.9, "file": "raw/hokuriku/teiritu_hokuriku.txt", "quote": "固定金利特約型\n2年\n年0.85％\n3年\n年0.90％"},
+      "upfront_fee_pct": {"value": 1.1, "file": "raw/hokuriku/gaiyou_teiritu.txt", "quote": "2 年固定金利特約型、3 年固定金利特約型の場合      ご融資金額×1.10％"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料はお借入金利に含まれます（別途上乗せ率の表示なし）。初回借入時は固定特約2・3・5年から選択。"
+    },
+    {
+      "plan_label": "固定金利特約型5年（ほくぎん手数料定率型住宅ローン）",
+      "rate_type": "fixed_5y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.41, "file": "raw/hokuriku/teiritu_hokuriku.txt", "quote": "固定金利特約型\n2年\n年0.85％\n3年\n年0.90％\n5年\n年1.41％"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/hokuriku/gaiyou_teiritu.txt", "quote": "5 年固定金利特約型の場合        ご融資金額×2.20％"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料はお借入金利に含まれます（別途上乗せ率の表示なし）。初回借入時は固定特約2・3・5年から選択。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/hokuriku/teiritu_hokuriku.txt", "quote": "カーディフ一般団信 |\nなし"}},
+    {"name": "8大疾病保障団信（満18歳以上50歳以下）", "addon_pct": {"value": 0.2, "file": "raw/hokuriku/cost.txt", "quote": "8大疾病保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.2％加算"}},
+    {"name": "全疾病保障団信（満18歳以上50歳以下）", "addon_pct": {"value": 0.3, "file": "raw/hokuriku/cost.txt", "quote": "全疾病団信保障 |\n満18歳以上満50歳以下 |\nお借入金利に年0.3％加算"}},
+    {"name": "ライフサポート団信制度", "addon_pct": {"value": 0.25, "file": "raw/hokuriku/cost.txt", "quote": "ライフサポート団信制度 |\nお借入金利に年0.25％加算"}},
+    {"name": "夫婦連生保障（8大疾病保障付に加算・下限）", "addon_pct": {"value": 0.3, "file": "raw/hokuriku/cost.txt", "quote": "夫婦連生保障 |\n8大疾病保障付のお借入金利に\n年0.3％～0.35％加算"}}
+  ],
+  "full_prepay_fee_yen": {"value": 5500, "file": "raw/hokuriku/gaiyou.txt", "quote": "全額繰上返済    5,500 円                取り扱いなし"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 保証料一括前払い方式の返済期間35年・借入100万円あたり保証料額。保証料率表PDFは取得したが文字抽出が乱れmanifestに登録されず検証可能な引用が得られなかった。諸費用ページの例は返済期間20年で16,773円/100万円のみ確認できた。",
+    "-- TODO: 要一次資料確認: 全期間固定35年の自社商品の有無。ほくぎん住宅ローンは変動・固定特約2/3/5/10年のみで全期間固定の表示はなく、フラット35（機構買取型、融資率9割以下・返済期間21年以上3.900%）は確認したが本JSONのプランには含めていない。",
+    "-- TODO: 要一次資料確認: 団信上乗せは商品により異なる旨の注記あり。8大疾病・全疾病・ライフサポートは諸費用ページの満18歳以上50歳以下の値を採用。手数料定率型ページでは8大疾病（18-50歳）なし、全疾病保障団信年0.1%、地銀協ライフサポート団信年0.05%と異なる表示がある。",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利型の窓口5,500円。インターネットは一部繰上のみの取扱いで全額は取り扱いなしのため、0円は全額繰上には適用されない。",
+    "-- TODO: 要一次資料確認: ほくぎん住宅ローン（標準）の当初固定2年1.20%・3年1.30%・5年1.85%は金利一覧で確認したが、本JSONでは変動と10年をプラン化した。",
+    "-- TODO: 要一次資料確認: 対象地域は北陸三県・長野・高山向け商品で固定。北海道・その他地域向け同名商品の金利は未取得。"
+  ]
+}

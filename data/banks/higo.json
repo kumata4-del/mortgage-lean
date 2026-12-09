@@ -1,0 +1,107 @@
+{
+  "bank_id": "higo",
+  "bank_name": "肥後銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/higo/loanrate.txt", "quote": "2026年12月01日 ～ 2026年12月31日"},
+  "plans": [
+    {
+      "plan_label": "変動金利（金利プラン・手数料定率型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.525, "file": "raw/higo/lineup.txt", "quote": "変動金利 手数料定率型 （借入金額×2.2％） | 手数料定額型 （55,000円） | 年1.525％ （変動金利選択中は基準金利からずっと年▲2.100％）"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/higo/gaiyou.txt", "quote": "「定率型」借入金額×2.2％（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利プラン（lineup）の2026年12月1日現在の変動金利・手数料定率型。ZEH基準等の所定条件を満たす場合の金利で、条件を満たさない場合は+0.075%上乗せ（lineup記載）。上記金利には保証会社の保証料（後払）が含まれると明記されているため、保証料の上乗せ幅は分離できずnullとしtodoに記載。"
+    },
+    {
+      "plan_label": "変動金利（金利プラン・手数料定額型）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 1.725, "file": "raw/higo/lineup.txt", "quote": "手数料定額型 （55,000円） | 年1.525％ （変動金利選択中は基準金利からずっと年▲2.100％） | 年1.725％ （変動金利選択中は基準金利からずっと年▲1.900％） |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/higo/gaiyou.txt", "quote": "「定額型」55,000 円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利プラン（lineup）の2026年12月1日現在の変動金利・手数料定額型。条件を満たさない場合は+0.075%上乗せ。上記金利には保証会社の保証料（後払）が含まれると明記されているため、保証料上乗せ幅は分離できずnull。"
+    },
+    {
+      "plan_label": "当初3年固定（金利プラン・手数料定額型）",
+      "rate_type": "fixed_3y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.175, "file": "raw/higo/lineup.txt", "quote": "手数料定額型 （55,000円） | 当初 3年固定 | 3.175% |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/higo/gaiyou.txt", "quote": "「定額型」55,000 円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利期間指定型は定額型のみ取扱い（商品概要）。金利プランの当初3年固定（条件を満たさない場合は+0.075%上乗せ）。上記金利には保証会社の保証料が含まれると明記されているため保証料上乗せ幅はnull。"
+    },
+    {
+      "plan_label": "当初5年固定（金利プラン・手数料定額型）",
+      "rate_type": "fixed_5y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.350, "file": "raw/higo/lineup.txt", "quote": "当初 5年固定 | 3.350% |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/higo/gaiyou.txt", "quote": "「定額型」55,000 円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利期間指定型は定額型のみ取扱い。金利プランの当初5年固定（条件を満たさない場合は+0.075%上乗せ）。保証料込み金利のため保証料上乗せ幅はnull。"
+    },
+    {
+      "plan_label": "当初10年固定（金利プラン・手数料定額型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 3.825, "file": "raw/higo/lineup.txt", "quote": "当初 10年固定 | 3.825% |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/higo/gaiyou.txt", "quote": "「定額型」55,000 円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利期間指定型は定額型のみ取扱い。金利プランの当初10年固定（条件を満たさない場合は+0.075%上乗せ）。ローン金利一覧（2026年12月）の手数料定額型・固定金利選択型10年金利3.825％～と一致。保証料込み金利のため保証料上乗せ幅はnull。"
+    },
+    {
+      "plan_label": "変動金利（プレミアムプラン・定率型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.375, "file": "raw/higo/premium.txt", "quote": "定率型 事務取扱手数料： お借入金額×2.2％ （消費税込） | 住宅ローン団体信用生命保険付保 （死亡・高度障害） | 変動金利 | 年1.375％ 基準金利より 年▲2.250％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/higo/gaiyou_premium.txt", "quote": "【定率型】借入金額×2.2％（消費税込）"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "プレミアムプラン変動金利・定率型（一般団信付保時）。ローン金利一覧2026年12月分にもプレミアムプラン1.375%～と同値が掲載。適用条件は年収700万円以上（連帯債務収入合算時は900万円以上）または正規公務員等で変動金利のみ。ローン金利一覧の注記上、プレミアムプラン以外の金利に保証料が含まれるとあるため、本金利は保証料を含まない可能性が高いが、保証料の扱いは商品概要にも明記がなくnull。"
+    },
+    {
+      "plan_label": "変動金利（プレミアムプラン・定額型）",
+      "rate_type": "variable",
+      "cost_type": "fee_fixed_yen",
+      "rate_pct": {"value": 1.650, "file": "raw/higo/premium.txt", "quote": "定額型 事務取扱手数料： 55,000円 （消費税込） | 死亡・高度障害/がん保障 プラン付 | 全疾病保障 プラン付 | 変動金利 | 年1.650％ 基準金利より 年▲1.975％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 55000, "file": "raw/higo/gaiyou_premium.txt", "quote": "【定額型】55,000 円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "プレミアムプラン変動金利・定額型。資金使途・条件は定率型プレミアムプランと同じ。ローン金利一覧2026年12月分にもプレミアムプラン1.650%～と同値が掲載。保証料の扱いは要確認のためnull。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/higo/danshin.txt", "quote": "保険料 （金利に上乗せ） | なし |"}},
+    {"name": "がん保障特約付団体信用生命保険", "addon_pct": {"value": 0.15, "file": "raw/higo/gaiyou.txt", "quote": "｢がん保障特約付団体信用生命保険｣をセットすることができます。セットする場合の適用金利は、本ローン金利＋０.１５％となります。"}},
+    {"name": "がん保障プラン", "addon_pct": {"value": 0, "file": "raw/higo/danshin.txt", "quote": "がん保障プラン がんと診断されたら 皮膚の悪性黒色腫以外の皮膚がん、上皮内がん（上皮内新生物）、大腸の粘膜内がん、膀胱や尿路、乳管等の非侵潤がんはお支払いの対象となりません。 保険料は肥後銀行が負担！ 住宅ローンの残高が0円になります。 がん保障プラン"}},
+    {"name": "全疾病保障プラン", "addon_pct": {"value": 0.2, "file": "raw/higo/gaiyou.txt", "quote": "「全疾病保障プラン」をセットすることができます。 セットする場合の適用金利は、本ローン金利＋０.２％となります。"}},
+    {"name": "3大疾病保障特約付団体信用生命保険", "addon_pct": {"value": 0.3, "file": "raw/higo/gaiyou.txt", "quote": "｢３大疾病保障特約付団体信用生 命保険｣をセットすることができます。セットする場合の適用金 利は、本ローン金 利＋０.３％となります。"}},
+    {"name": "引受緩和特約付団体信用生命保険（ワイド団信）", "addon_pct": {"value": 0.3, "file": "raw/higo/gaiyou.txt", "quote": "引受緩和特約付 健康上の理由から一般団信にご加入いただけない場合に、引受基準を緩和して、 団体信用生命保険 審査を行う場合にご利用いただけます。保障の内容は、死亡または所定の高度障 害状態となられた場合、住宅ローン残高の１００％が保険金として支払われるま 団体信用生命保険・ す。セットする場合の適用金利は、本ローン金利＋０.３０％となります。"}},
+    {"name": "連生団信（一般）", "addon_pct": {"value": 0.15, "file": "raw/higo/gaiyou.txt", "quote": "セットする場合の適用金利は、本ローン金利＋０.１５～０.２％となります。"}},
+    {"name": "連生がん保障プラン", "addon_pct": {"value": 0.3, "file": "raw/higo/gaiyou.txt", "quote": "セットする場合の適 用金利は、本ローン金利＋０.３％となります。"}},
+    {"name": "債務返済支援保険", "addon_pct": {"value": 0.2, "file": "raw/higo/gaiyou.txt", "quote": "「債務返済支援保険」は病気・ケガによる入院等で就業できなくなった場合に返 済金を保険金でカバー（月額返済補償）する保険です。本ローンにセットする場合 ８大疾病補償付 の適用金利は、本ローン金利＋０.２％となります。"}},
+    {"name": "8大疾病補償付債務返済支援保険", "addon_pct": {"value": 0.1, "file": "raw/higo/gaiyou.txt", "quote": "する保険です。本ローンにセットする場合の適 用金利は、本ローン金利＋０.１％となります。"}}
+  ],
+  "full_prepay_fee_yen": {"value": 5500, "file": "raw/higo/gaiyou.txt", "quote": "〇「変動金利型」の場合…5,500 円（消費税込）（※）"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 保証料の金額・上乗せ率。金利プランの適用金利には保証会社の保証料（後払）が含まれると公式頁に明記されているが、その幅（年%）も一括前払い額も商品概要説明書PDF（loan_housing.pdf／loan_housing_premium.pdf）を含め開示がなく分離できないため、guarantee_rate_addon_pctとguarantee_upfront_yen_per_million_35yは全プランnullとした。rate_pctは公表金利のまま収録した",
+    "-- TODO: 要一次資料確認: 金利プランの金利はZEH基準該当等の所定条件を満たす場合の値で、条件を満たさない場合は+0.075%上乗せ。+0.075%版は別プランとして収録していない",
+    "-- TODO: 要一次資料確認: プレミアムプランは年収700万円以上（連帯債務収入合算900万円以上）または正規公務員等の条件付きで変動金利のみ。プレミアムプラン頁自体に2026年12月の明記はないが、ローン金利一覧2026年12月分に同値（定率型1.375%～・定額型1.650%～）が掲載されていることを根拠に収録した。保証料が金利に含まれるかも要確認",
+    "-- TODO: 要一次資料確認: がん保障プランの金利上乗せ。団信頁では保険料は肥後銀行負担（上乗せなし）と読めるが、プレミアムプラン頁の定率型では一般団信1.375%に対しがん保障プラン付1.475%（+0.1%相当）と表示される。標準プランでは0として収録し、プレミアムプランでの扱いは要確認",
+    "-- TODO: 要一次資料確認: 連生団信（一般）の上乗せは商品概要で年+0.15～0.2%と幅があり下限0.15を収録した。団信頁の表では連生団信+0.15%または+0.25%、連生がん保障+0.3%と記載され商品概要と一部相違する",
+    "-- TODO: 要一次資料確認: 全期間固定35年。肥後銀行住宅ローン自体に全期間固定はなく、当初固定（3年・5年・10年）選択型のみ。証券化住宅ローン「ひごフラット35」があるが、適用金利は借入期間・借入金額割合・団信加入等で区分されるため本JSONには収録していない",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利型5,500円（税込）を収録した。ホームページ申込の一部繰上返済（期間短縮のみ）の無料特例は全額繰上には適用されないと商品概要に記載されているが、インターネットバンキングでの全額繰上の扱いは要確認"
+  ]
+}

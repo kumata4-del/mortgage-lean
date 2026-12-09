@@ -1,0 +1,289 @@
+{
+    "bank_id":  "resona",
+    "bank_name":  "りそな銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規お借入れ・金利プラン（標準）の最大金利引下げ（条件1・2達成）時の引下げ後金利（融資手数料型）。保証料は不要でお借入金利に含まれる。団信特約上乗せは含めない。保証会社事務取扱手数料55,000円が別途必要。"
+                  },
+                  {
+                      "plan_label":  "変動金利（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "（融資手数料）金利上乗せ型。cost_typeの列挙に融資手数料金利上乗せ専用区分がないためguarantee_rate_addonに分類し、上乗せ幅0.3%をguarantee_rate_addon_pctに収録（保証料の上乗せではなく融資手数料の上乗せ）。rate_pctは融資手数料型の金利とし上乗せは含めない。融資手数料は不要だが保証会社事務取扱手数料55,000円が必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.815,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規お借入れ・金利プランの固定金利特約期間10年の最大金利引下げ時の引下げ後金利（融資手数料型）。保証料は不要。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.815,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "（融資手数料）金利上乗せ型。guarantee_rate_addon_pctに融資手数料の上乗せ幅0.3%を収録し、rate_pctは融資手数料型の金利（上乗せを含めない）。融資手数料は不要だが保証会社事務取扱手数料55,000円が必要。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年相当（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  4.22,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規お借入れ・長期固定金利型住宅ローン（りそな住宅ローン＜超長期（全期間）固定金利型＞）の借入期間30年超35年以内帯の引下げ後金利（融資手数料型）を全期間固定35年相当として収録。保証料は不要。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年相当（（融資手数料）金利上乗せ型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  4.22,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.3,
+                      "note":  "（融資手数料）金利上乗せ型。guarantee_rate_addon_pctに融資手数料の上乗せ幅0.3%を収録し、rate_pctは融資手数料型の金利（上乗せを含めない）。融資手数料は不要だが保証会社事務取扱手数料55,000円が必要。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん保障特約付団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "3大疾病保障特約付団信",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "団信革命（特定状態保障特約付団信）",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "2026年12月01日現在 金利（年利：％）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "＜全額繰上返済手数料＞（消費税等込） インターネット お取扱いできません。 店頭受付・テレビ電話※1 金利 タイプ | 変動金利型（全期間 固定金利型含む） | 11,000円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "変動金利 金利タイプ | 店頭表示 金利 | 引下げ後金利 （融資手数料型） | 変動金利 | 3.375% | 1.250% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "変動金利 金利タイプ | 店頭表示 金利 | 引下げ後金利 （融資手数料型） | 変動金利 | 3.375% | 1.250% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "※「（融資手数料）金利上乗せ型」の場合は、「融資手数料型」の金利に年0.3％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  3.815,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "固定金利特約 期間10年 | 5.940% | 3.815% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  3.815,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "固定金利特約 期間10年 | 5.940% | 3.815% |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "※「（融資手数料）金利上乗せ型」の場合は、「融資手数料型」の金利に年0.3％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  4.22,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "30年超 35年以内 | 5.520% | 4.220% |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "融資手数料 | お借入金額×2.2％（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  4.22,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "30年超 35年以内 | 5.520% | 4.220% |"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/fee/?bank=rb_unite",
+                         "file":  "raw/resona/feeRender.txt",
+                         "quote":  "保証会社事務取扱手数料 | 55,000円（消費税等込） |"
+                     },
+                     {
+                         "path":  "plans[5].guarantee_rate_addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/kinri/",
+                         "file":  "raw/resona/kinriRender.txt",
+                         "quote":  "※「（融資手数料）金利上乗せ型」の場合は、「融資手数料型」の金利に年0.3％を加えた金利となります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/danshin/gan.html?bank=rb_unite",
+                         "file":  "raw/resona/danshinGanRender.txt",
+                         "quote":  "死亡や高度障害を保障する一般団信は上乗せ金利なしで加入でき、死亡や所定の高度障害に該当した場合は、保険会社から銀行に保険金が支払われ、住宅ローン残高が0円になります。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/danshin/gan.html?bank=rb_unite",
+                         "file":  "raw/resona/danshinGanRender.txt",
+                         "quote":  "上記対象商品の店頭金利 ＋年0.20％ （加入時年齢40歳以上） ＋年0.10％ （加入時年齢40歳未満）"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/danshin/sandai.html?bank=rb_unite",
+                         "file":  "raw/resona/danshinSandaiRender.txt",
+                         "quote":  "上記対象商品の店頭金利 ＋年0.25％ （加入時年齢40歳以上） ＋年0.20％ （加入時年齢40歳未満）"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/danshin/kakumei.html?bank=rb_unite",
+                         "file":  "raw/resona/danshinKakumeiRender.txt",
+                         "quote":  "上記対象商品の店頭金利 ＋年0.30％ （加入時年齢40歳以上） ＋年0.25％ （加入時年齢40歳未満）"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.resonabank.co.jp/kojin/jutaku/danshin/wide_danshin/?bank=rb_unite",
+                         "file":  "raw/resona/danshinWideRender.txt",
+                         "quote":  "お借入金利 | 上記対象商品の店頭表示金利＋年0.3％ ※各種金利プラン等をご利用の場合も年0.3％を上乗せさせていただきます。"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 団信特約の上乗せ幅は加入時年齢40歳未満の最下限を収録した。40歳以上の場合はがん保障特約付+0.20%・3大疾病保障特約付+0.25%・団信革命+0.30%となるため、年齢区分のモデル化要確認",
+                 "-- TODO: 要一次資料確認: ペアローン団信（ペア一般団信・ペアがん団信）は比較表に年0.15%・年0.35%の上乗せ表示があるが、個別商品概要で年齢区分と金利の対応を確認できていないため未収録",
+                 "-- TODO: 要一次資料確認: 保証料一括前払い型（35年・100万円あたり20,614円）および保証料金利上乗せ型（+0.2%）は2025年1月31日以前に正式審査申込のお客さま向けの方式であり、2026年12月の新規申込では融資手数料型・（融資手数料）金利上乗せ型のみ確認できたため保証料型プランとしては未収録",
+                 "-- TODO: 要一次資料確認: SX金利プラン（環境等配慮型住宅向け、変動1.240%・固定10年3.805%等）およびエコ関連ローンは別商品・条件付き金利のため標準の金利プランには含めていない",
+                 "-- TODO: 要一次資料確認: 採用した適用金利は条件1（WEB完結）・条件2（商品・サービス利用）の最大金利引下げ時の金利であり、条件を満たさない場合の金利（変動1.330%～等）や審査結果による引下げ幅の違いは含めていない",
+                 "-- TODO: 要一次資料確認: 商品概要説明書PDF（housing.pdf）はヘルパー取得時に403となり取得できなかったため未収録。保証料不要（お借入金利に含まれる）の根拠は手数料・諸費用ページによった",
+                 "-- TODO: 要一次資料確認: 固定金利特約期間2年・3年・5年・7年・15年・20年等の金利も提供されるが、本タスク指定の変動・当初10年・全期間固定35年相当以外の金利タイプは未収録"
+             ]
+}

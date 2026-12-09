@@ -1,0 +1,56 @@
+{
+  "bank_id": "aujibun",
+  "bank_name": "auじぶん銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/aujibun/kinri.txt", "quote": "2026年12月にお借り入れの場合の金利"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.734, "file": "raw/aujibun/kinri.txt", "quote": "変動金利 全期間引下げプラン 借入金額割合80％以下 金利と当初期間 引下幅 当初期間終了後の 金利引下幅 借入金額割合 | 金利 | 当初期間引下幅 | 基準金利 | 80％以下 | 1.734%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/aujibun/charge.txt", "quote": "事務手数料 住宅ローンをご契約の際にお支払いただく手数料です。 事務手数料 | 借入金額×2.20％（税込） |"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利一覧の通常金利（がん50％保障団信付き、上乗せなし）。借入金額割合80％以下の場合。条件付きの一般団信限定割引・金利優遇割は含めない。保証料は金利に含まれる旨が商品詳細説明書にあり別途なし。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 3.31, "file": "raw/aujibun/kinri.txt", "quote": "固定10年 | 3.310%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/aujibun/charge.txt", "quote": "事務手数料 住宅ローンをご契約の際にお支払いただく手数料です。 事務手数料 | 借入金額×2.20％（税込） |"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利一覧（新規お借り入れ・借入金額割合80％以下・当初期間引下げプラン）の固定10年金利。団信特約上乗せは含めない。"
+    },
+    {
+      "plan_label": "当初35年固定（融資手数料型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.625, "file": "raw/aujibun/kinri.txt", "quote": "固定35年 | 4.625%"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/aujibun/charge.txt", "quote": "事務手数料 住宅ローンをご契約の際にお支払いただく手数料です。 事務手数料 | 借入金額×2.20％（税込） |"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "金利一覧（新規お借り入れ・借入金額割合80％以下・当初期間引下げプラン）の固定35年金利。全期間固定35年相当としてfixed_fullに分類。団信特約上乗せは含めない。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/aujibun/danshincol.txt", "quote": "≪一般団信≫ いわゆる通常の団信です。主債務者が死亡・所定の高度障害状態となった場合、また「余命6ヶ月以内」と診断された場合に保険金が支払われます。保険金は住宅ローンの残高相当額が支払われ、残債と相殺されることをもって住宅ローンを完済します。この保障を受けるための保険料相当額は金融機関が負担してくれますので、債務者側に負担はありません。"}},
+    {"name": "がん50％保障団信", "addon_pct": {"value": 0, "file": "raw/aujibun/top.txt", "quote": "がん50 上乗せ金利なし*6"}},
+    {"name": "がん100％保障団信", "addon_pct": {"value": 0.05, "file": "raw/aujibun/danshincol.txt", "quote": "「がん保障団信」に加入できるのは満50歳までの方です。コスト負担については「がん50％保障団信」では特にありませんが、「がん100％保障団信」の場合は金利に年0.05％、「がん100％保障団信プレミアム」の場合は金利に年0.15％の上乗せが必要となります。"}},
+    {"name": "がん100％保障団信プレミアム", "addon_pct": {"value": 0.15, "file": "raw/aujibun/danshincol.txt", "quote": "「がん保障団信」に加入できるのは満50歳までの方です。コスト負担については「がん50％保障団信」では特にありませんが、「がん100％保障団信」の場合は金利に年0.05％、「がん100％保障団信プレミアム」の場合は金利に年0.15％の上乗せが必要となります。"}},
+    {"name": "ワイド団信", "addon_pct": {"value": 0.3, "file": "raw/aujibun/danshincol.txt", "quote": "ワイド団信に加入する際は、金利に0.3％（数字は金融機関により異なる）の上乗せが必要です。"}}
+  ],
+  "full_prepay_fee_yen": {"value": 0, "file": "raw/aujibun/charge.txt", "quote": "全額繰上返済（期日前完済） 変動金利適用中 | 無料 |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 一般団信限定金利（50歳以下で一般団信・特約なし選択時）は通常金利より低い適用金利が提示される（変動1.680％・固定10年3.256％等）が、標準プラン金利と団信上乗せ0%との対応関係のモデル化要確認",
+    "-- TODO: 要一次資料確認: 住宅ローン金利優遇割による最大年0.15％引下げ等の条件付き金利優遇は標準適用金利に含めていない",
+    "-- TODO: 要一次資料確認: 保証付金利プラン（審査結果により保証会社を利用する場合）は保証料相当額を上乗せした個別金利となり標準の上乗せ幅がないため、guarantee_rate_addon型プランとしては未収録",
+    "-- TODO: 要一次資料確認: 物件価格の80％超で借り入れる場合の年0.045％上乗せ、および借入期間35年1ヶ月以上の年0.1％上乗せ等の条件付き上乗せは標準金利に含めていない",
+    "-- TODO: 要一次資料確認: 4疾病保障・全疾病長期入院保障はがん50％保障団信に上乗せ金利なしで付帯する旨の記載があるが、単独の団信プランとしては未収録"
+  ]
+}

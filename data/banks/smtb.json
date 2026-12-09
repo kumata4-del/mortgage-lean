@@ -1,0 +1,91 @@
+{
+  "bank_id": "smtb",
+  "bank_name": "三井住友信託銀行",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/smtb/variousRender.txt", "quote": "「融資手数料型」か「保証料型」かを選べます！ 2026年12月1日現在"},
+  "plans": [
+    {
+      "plan_label": "変動金利（融資手数料型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 1.7, "file": "raw/smtb/variousRender.txt", "quote": "変動金利コース | 年1.70％ | 年3.375％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/smtb/tesuryo.txt", "quote": "融資手数料 お借入金額の2.2％(税込み)を住宅ローンお借入時に一括してお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月適用・新規借入・全期間一定金利引下げ後の当初適用金利（店頭表示金利年3.375％から年1.675％引下げ）。融資手数料型は保証料・保証取扱手数料とも客負担なし。団信特約の上乗せは含めない。引下げ条件として動画視聴完了とダイレクト利用＋アプリ登録または給与振込口座指定等が必要。"
+    },
+    {
+      "plan_label": "当初10年固定（融資手数料型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": {"value": 4.305, "file": "raw/smtb/variousRender.txt", "quote": "固定金利コース | 2年 | 年3.205％ | 年5.28％ | 3年 | 年3.405％ | 年5.58％ | 5年 | 年3.665％ | 年5.79％ | 10年 | 年4.305％ |"},
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/smtb/tesuryo.txt", "quote": "融資手数料 お借入金額の2.2％(税込み)を住宅ローンお借入時に一括してお支払いいただきます。"},
+      "upfront_fee_yen": null,
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月適用・新規借入・固定金利コース10年の当初適用金利（店頭表示金利年6.33％から当初期間中年2.025％引下げ）。特約期間終了後の残期間の引下げ幅は当初10年以上選択時で年1.125％と記載。団信特約の上乗せは含めない。"
+    },
+    {
+      "plan_label": "変動金利（保証料一括前払い型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.7, "file": "raw/smtb/variousRender.txt", "quote": "変動金利コース | 年1.70％ | 年3.375％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/smtb/tesuryo.txt", "quote": "保証取扱手数料（保証会社宛て） 1件につき33,000円（税込み）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料一括前払い方式。当初適用金利は融資手数料型各金利コース適用金利＋年0.05％と記載されるが、rate_pctは指示に従い保証料の金利上乗せを含めない融資手数料型の金利（年1.70％）を収録した。保証料の例は借入期間35年・借入金額1,000万円・元利均等返済で206,110円と明記され、100万円あたりへの換算値20,611円の直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料一括前払い型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 4.305, "file": "raw/smtb/variousRender.txt", "quote": "固定金利コース | 2年 | 年3.205％ | 年5.28％ | 3年 | 年3.405％ | 年5.58％ | 5年 | 年3.665％ | 年5.79％ | 10年 | 年4.305％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/smtb/tesuryo.txt", "quote": "保証取扱手数料（保証会社宛て） 1件につき33,000円（税込み）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "保証料一括前払い方式・固定金利コース10年。当初適用金利は融資手数料型＋年0.05％と記載されるが、rate_pctは上乗せを含めない融資手数料型の金利（年4.305％）を収録した。保証料例（35年・1,000万円・元利均等206,110円）は変動プランと共通。"
+    },
+    {
+      "plan_label": "変動金利（保証料金利上乗せ型）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 1.7, "file": "raw/smtb/variousRender.txt", "quote": "変動金利コース | 年1.70％ | 年3.375％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/smtb/tesuryo.txt", "quote": "保証取扱手数料（保証会社宛て） 1件につき33,000円（税込み）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.25, "file": "raw/smtb/variousRender.txt", "quote": "金利上乗せ方式 | 融資手数料型各金利コース適用金利 ＋年0.25％"},
+      "note": "保証料の金利上乗せ方式。当初適用金利は融資手数料型各金利コース適用金利＋年0.25％と記載（一括前払い方式より年0.2％高いとも手数料ページに記載）。rate_pctは上乗せを含めない融資手数料型の金利とし、上乗せ幅0.25％を別途収録した。"
+    },
+    {
+      "plan_label": "当初10年固定（保証料金利上乗せ型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 4.305, "file": "raw/smtb/variousRender.txt", "quote": "固定金利コース | 2年 | 年3.205％ | 年5.28％ | 3年 | 年3.405％ | 年5.58％ | 5年 | 年3.665％ | 年5.79％ | 10年 | 年4.305％ |"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 33000, "file": "raw/smtb/tesuryo.txt", "quote": "保証取扱手数料（保証会社宛て） 1件につき33,000円（税込み）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.25, "file": "raw/smtb/variousRender.txt", "quote": "金利上乗せ方式 | 融資手数料型各金利コース適用金利 ＋年0.25％"},
+      "note": "保証料の金利上乗せ方式・固定金利コース10年。当初適用金利は融資手数料型＋年0.25％と記載。rate_pctは上乗せを含めない融資手数料型の金利（年4.305％）とし、上乗せ幅を別途収録した。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信", "addon_pct": {"value": 0, "file": "raw/smtb/gaiyo.txt", "quote": "団体信用生命保険にご加入いただきます。 ・保険料は当社が負担いたします。"}},
+    {"name": "ガン保障（疾病保障特約）", "addon_pct": {"value": 0.1, "file": "raw/smtb/shippei41.html", "quote": "住宅ローンお借入利率に+年0.1％ ガン:診断されたら（＊1）住宅ローン残高0円に"}},
+    {"name": "八大疾病保障（疾病保障特約）", "addon_pct": {"value": 0.2, "file": "raw/smtb/shippei41.html", "quote": "住宅ローンお借入利率に+年0.2％ ガン:診断されたら（＊1）住宅ローン残高0円に 急性心筋梗塞脳卒中・高血圧症・糖尿病・慢性腎不全・肝硬変・慢性膵炎:就業不能状態（＊2）が継続し、ローン返済日をむかえたら毎月のローン返済相当額を最長12カ月分保障（＊3）（通算36カ月）就業不能状態（＊2）が12カ月を超えて継続したら住宅ローン残高0円に"}},
+    {"name": "八大疾病保障ワイド（全入院保障付）（疾病保障特約）", "addon_pct": {"value": 0.3, "file": "raw/smtb/shippei41.html", "quote": "住宅ローンお借入利率に+年0.3％ ガン:診断されたら（＊1） 住宅ローン残高0円に 急性心筋梗塞:所定の状態（＊4）が60日以上継続したら住宅ローン残高0円に 高血圧症・糖尿病・慢性腎不全・肝硬変・慢性膵炎・脳卒中:就業不能状態（＊2）が2カ月を超えて継続し、ローン返済日をむかえたら毎月のローン返済相当額を最長10カ月分保障（＊3）（通算36カ月）就業不能状態（＊2）が12カ月を超えて継続したら住宅ローン残高0円に 病気やケガ（＊5）で入院したら入院一時金10万円（通算12回） 入院中にローン返済日をむかえたら毎月のローン返済相当額を1入院につき最長2カ月分保障（＊6）（通算36カ月）入院が2カ月継続したら入院一時金30万円"}},
+    {"name": "自然災害保障特約", "addon_pct": {"value": 0.1, "file": "raw/smtb/disaster.txt", "quote": "ご契約の住宅ローンお借入利率に年0.1％上乗せ"}}
+  ],
+  "full_prepay_fee_yen": {"value": 22000, "file": "raw/smtb/tesuryo.txt", "quote": "全額繰上返済 （繰上完済）※1 | 22,000円"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 全期間固定35年コースは公式資料に確認できなかった（固定金利コースの特約期間は2年・3年・5年・10年・15年・20年・30年のみで、特約終了後は金利コースの再選択・引下げ後金利となる）。30年固定を全期間固定35年相当として収録していない",
+    "-- TODO: 要一次資料確認: 保証料一括前払い額は借入期間35年・借入金額1,000万円・元利均等返済で206,110円と明記されるが、借入100万円あたりの金額（換算20,611円）の直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした",
+    "-- TODO: 要一次資料確認: 保証料一括前払い方式の当初適用金利は融資手数料型適用金利＋年0.05％と記載されるが、rate_pctは保証料の金利上乗せを含めない指示のため融資手数料型金利を収録し、この+0.05％はguarantee_rate_addon_pctにも格納していない（格納方法の確認が必要）",
+    "-- TODO: 要一次資料確認: 疾病保障特約の上乗せ幅（ガン保障+年0.1％・八大疾病保障+年0.2％・八大疾病保障ワイド+年0.3％）はお借入時41歳未満向けページの画像alt表記から収録した。41歳以上46歳未満および46歳以上56歳未満向けの上乗せ幅は今回取得しておらず、年齢区分による差異の確認が必要",
+    "-- TODO: 要一次資料確認: 健康上の理由で一般団信に加入できない方向けのワイド団信の上乗せ幅は取得資料に確認できず未収録（八大疾病保障ワイド（全入院保障付）は疾病保障特約でありワイド団信とは別の商品）",
+    "-- TODO: 要一次資料確認: 住宅ローンプレミアム金利引下プラン（ファンドラップ500万円以上または新型金銭信託1,000万円以上でさらに年0.1％引下げ）および住宅ローン特別金利（年収・金融資産条件）は標準の当初適用金利（変動年1.70％・当初10年固定年4.305％）には含めていない。引下げ後の絶対金利の明記は取得資料になく要確認",
+    "-- TODO: 要一次資料確認: 固定金利コース2年・3年・5年・15年・20年・30年の当初適用金利および店頭表示金利は本タスク指定の変動・当初10年固定以外の金利タイプとして未収録"
+  ]
+}

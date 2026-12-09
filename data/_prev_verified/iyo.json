@@ -1,0 +1,258 @@
+{
+    "bank_id":  "iyo",
+    "bank_name":  "伊予銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（新変動金利型・融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.25,
+                      "upfront_fee_pct":  1.1,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "まるごと住宅ローンワイド新変動金利型の2026.12.1～2026.12.31適用金利1.25%～の下限。保証料は含まない（分割払い方式で年0.1%上乗せ）。手数料55,000円に加えて新変動金利利用料（借入額×1.1%税込）が必要。審査結果により0.1～0.3%上乗せの場合あり。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（段階金利型Bプラン・融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.34,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "段階金利型は当初10年間と11年目以降で金利が異なる（11年目以降はBプラン4.59%～）。2026.11.15～2026.12.14適用のBプラン当初10年3.34%～が段階金利型で最も低い。Aプランは3.42%～・利用料1.1%、特別プランは3.50%～・利用料無料。保証料は含まない（年0.1%上乗せ）。手数料55,000円に加えて段階金利利用料（Bプランは借入額×2.2%税込）が必要。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（変動固定選択型10年固定・特別金利）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.9,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "変動固定選択型の2026.12.1～2026.12.31特別金利キャンペーン適用の10年固定2.90%～（3年2.15%～、5年2.45%～）。新変動・段階のような別途利用料の対象ではなく、手数料55,000円（税込）。保証料は含まない（分割払い方式で年0.1%上乗せ）。当初固定期間終了後は変動/固定の再選択となり金利は変動しうる。審査結果により0.1～0.3%上乗せの場合あり。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（全期間固定金利型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  4.7,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.1,
+                      "note":  "全期間固定金利型新規お借り入れ35年固定の2026.12.1～2026.12.31適用金利4.70%～。手数料55,000円（税込）。保証料は含まない（分割払い方式で年0.1%上乗せ）。審査結果により0.1～0.3%上乗せの場合あり。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信プラス（がん保障100%）",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "生活習慣病団信α",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病団信α",
+                        "addon_pct":  0.2
+                    },
+                    {
+                        "name":  "連生がん団信",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "連生団信",
+                        "addon_pct":  0.2
+                    }
+                ],
+    "full_prepay_fee_yen":  5500,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "個人ローン金利一覧\n2026年12月1日現在\n住宅ローン（新規ご融資利率）"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  5500,
+                         "url":  "https://www.iyobank.co.jp/tesuryo/kojinloan.html",
+                         "file":  "raw/iyo/tesuryo.txt",
+                         "quote":  "全額繰上返済 |\n変動金利期間中 |\n- |\n5,500円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.25,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "1.新変動金利型\n|\n2026.11.1～2026.11.30 |\n2026.12.1～2026.12.31 |\n新変動金利型 |\n1.25%～ |\n1.25%～ |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  1.1,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "新変動金利利用料（税込） |\nお借り入れ額×1.1％ |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "手数料 |\n55,000円（税込）およびその他の諸費用等が必要になります。\n※「HOME」アプリを事前審査からご利用の場合は33,000円（税込）となります。\n※「新変動金利型」「段階金利型」をご利用の場合、別途利用料が必要となります。"
+                     },
+                     {
+                         "path":  "plans[0].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "保証料 |\n「保証料分割払い方式」\n※ご融資利率に保証料率年0.1%を上乗せいたします。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.34,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "2.段階金利型\n金利プラン |\n2026.10.15～2026.11.14 |\n2026.11.15～2026.12.14 |\nAプラン |\nBプラン |\n特別プラン |\nAプラン |\nBプラン |\n特別プラン |\n当初10年間 |\n3.28%～ |\n3.20%～ |\n3.36%～ |\n3.42%～ |\n3.34%～ |\n3.50%～ |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "段階金利利用料（税込） |\nお借り入れ額×1.1％ |\nお借り入れ額×2.2％ |\n無料 |\nお借り入れ額×1.1％ |\nお借り入れ額×2.2％ |\n無料 |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "手数料 |\n55,000円（税込）およびその他の諸費用等が必要になります。\n※「HOME」アプリを事前審査からご利用の場合は33,000円（税込）となります。\n※「新変動金利型」「段階金利型」をご利用の場合、別途利用料が必要となります。"
+                     },
+                     {
+                         "path":  "plans[1].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "保証料 |\n「保証料分割払い方式」\n※ご融資利率に保証料率年0.1%を上乗せいたします。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  2.9,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "3.変動固定選択型（2026.12.31まで特別金利キャンペーン実施中）\n金利プラン |\n2026.11.1～2026.11.30 |\n2026.12.1～2026.12.31 |\n3年固定 |\n5年固定 |\n10年固定 |\n3年固定 |\n5年固定 |\n10年固定 |\n融資利率 |\n2.15%～ |\n2.45%～ |\n2.90%～ |\n2.15%～ |\n2.45%～ |\n2.90%～ |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "手数料 |\n55,000円（税込）およびその他の諸費用等が必要になります。\n※「HOME」アプリを事前審査からご利用の場合は33,000円（税込）となります。\n※「新変動金利型」「段階金利型」をご利用の場合、別途利用料が必要となります。"
+                     },
+                     {
+                         "path":  "plans[2].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "保証料 |\n「保証料分割払い方式」\n※ご融資利率に保証料率年0.1%を上乗せいたします。"
+                     },
+                     {
+                         "path":  "plans[3].rate_pct",
+                         "value":  4.7,
+                         "url":  "https://www.iyobank.co.jp/kinri-gaikokukawasesoba-market/monthly/kojinloankinri.html",
+                         "file":  "raw/iyo/kinri.txt",
+                         "quote":  "5.全期間固定金利型\nまるごと住宅ローンワイド |\n金利プラン |\n2026.11.1～2026.11.30 |\n2026.12.1～2026.12.31 |\n全期間固定金利型 |\n新規お借り入れ |\n15年固定 |\n4.10%～ |\n4.10%～ |\n20年固定 |\n4.40%～ |\n4.40%～ |\n25年固定 |\n4.60%～ |\n4.60%～ |\n30年固定 |\n4.70%～ |\n4.70%～ |\n35年固定 |\n4.70%～ |\n4.70%～ |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "手数料 |\n55,000円（税込）およびその他の諸費用等が必要になります。\n※「HOME」アプリを事前審査からご利用の場合は33,000円（税込）となります。\n※「新変動金利型」「段階金利型」をご利用の場合、別途利用料が必要となります。"
+                     },
+                     {
+                         "path":  "plans[3].guarantee_rate_addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-gaiyou.html",
+                         "file":  "raw/iyo/gaiyo.txt",
+                         "quote":  "保証料 |\n「保証料分割払い方式」\n※ご融資利率に保証料率年0.1%を上乗せいたします。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "一般団信\n70歳まで加入できる！上乗せ金利なしで基本の保障\n死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ヶ月以内と判断された場合に、住宅ローンの残額を保障します。\n加入可能年齢：満70歳以下\n上乗せ金利：なし"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "がん団信プラス\nがんのリスクに備えたい方に\n死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ヶ月以内と判断された時の保障に加えて、がん（所定の悪性新生物）と診断確定されたら、住宅ローンの残額を保障、100万円の給付金が受け取れます。\n加入可能年齢：満50歳以下\n上乗せ金利：なし"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "生活習慣病団信α\n生活習慣病のリスクに備えたい方に\n死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ヶ月以内と判断された時の保障に加えて、充実したがん保障と入院保障が受けられます。\n加入可能年齢：満50歳以下\n上乗せ金利：＋年0.10％"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "全傷病団信α\nすべての病気※やけがに備えたい方に\n死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ヶ月以内と判断された時の保障に加えて、すべての病気※やけがの保障が受けられます。\n※精神障がいを除きます。\n加入可能年齢：満50歳以下\n上乗せ金利：＋年0.20％"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "連生がん団信\n連帯債務で、ご夫婦どちらも保障を厚くしたいとお考えの方に\nご夫婦で住宅ローンを借りる場合（連帯債務）で、ご夫婦のどちらかが死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ヶ月以内と判断された場合、またはがん（所定の悪性新生物）と診断確定された場合に住宅ローンの残高全額を保障します。\n加入可能年齢：ご夫婦ともに満50歳以下\n上乗せ金利：＋年0.25％"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "ワイド団信\n健康に不安のある方・持病をお持ちの方に\n従来の団信よりも、引受条件が緩和された団信のことです。\n健康上の理由でこれまで団信のご加入できなかった方でも、ご加入いただける可能性があります。\n加入可能年齢：満69歳以下\n上乗せ金利：＋年0.30％"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.2,
+                         "url":  "https://www.iyobank.co.jp/kariru/marugoto/marugoto-danshin/",
+                         "file":  "raw/iyo/danshin.txt",
+                         "quote":  "連生団信\n70歳まで加入できる！ご夫婦等どちらにも基本の保障を\nご夫婦等で住宅ローンを借りる場合（連帯債務）で、ご夫婦等のどちらかが死亡・所定の高度障害状態、医師の診断書等で保険会社に余命6ケ月以内と判断された場合に、住宅ローンの残高全額を保障します。\n加入可能年齢：ご夫婦等ともに満70歳以下\n上乗せ金利：＋年0.20％"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 段階金利型にはAプラン（当初10年3.42%～・利用料1.1%）と特別プラン（3.50%～・利用料無料）もあり、今回は最も低いBプランを収録したが、各プランの適用条件の詳細は取得資料に明記されていない",
+                 "-- TODO: 要一次資料確認: 変動固定選択型で変動金利を選択した場合の2026年12月適用金利は金利一覧に数値がなく基準金利3.50%のみ確認できたため、変動金利は新変動金利型1.25%を収録した",
+                 "-- TODO: 要一次資料確認: 手数料はHOMEアプリを事前審査から利用する場合33,000円（税込）となる条件付き割引があるが、標準額55,000円を収録した",
+                 "-- TODO: 要一次資料確認: 商品パンフレットPDF（hendoukotei/shinhendou）は抽出テキストが文字化けしmanifest未登録のため引用根拠に使用できず、HTMLの商品概要で代替した"
+             ]
+}

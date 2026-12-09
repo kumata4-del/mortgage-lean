@@ -1,0 +1,132 @@
+{
+    "bank_id":  "suruga",
+    "bank_name":  "スルガ銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（優遇金利型・定額手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  1.575,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026/12/01現在のローン金利表の下限（新規借入で最も優遇された適用金利）。商品ページでは新規の範囲は1.575％～3.375％（借換の場合1.575％～4.475％）とされ下限は同じ1.575％。事務取扱手数料55,000円（税込）は定額型。"
+                  },
+                  {
+                      "plan_label":  "変動金利（取扱手数料定額型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  2.375,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  110000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026/12/01現在のローン金利表の下限。スルガ銀行住宅ローン（プレミアム含む）の取扱手数料定額型。商品概要説明書の手数料定額型110,000円（税込）。 homeloanページでは保証料なしとされるタイプ。"
+                  },
+                  {
+                      "plan_label":  "変動金利（取扱手数料定率型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  2.225,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "2026/12/01現在のローン金利表の下限。スルガ銀行住宅ローンの取扱手数料定率型。商品概要説明書の融資金額×2.20％（税込）。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信（がん保障特約付）",
+                        "addon_pct":  null
+                    },
+                    {
+                        "name":  "ライフサポート団信",
+                        "addon_pct":  null
+                    }
+                ],
+    "full_prepay_fee_yen":  33000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204\u0026startUp=suruga_lkinri",
+                         "file":  "raw/suruga/kinri.txt",
+                         "quote":  "＜2026/12/01 現在＞"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  33000,
+                         "url":  "https://www.surugabank.co.jp/surugabank/prod/pdf/suruga_homeloan_gaiyou.pdf",
+                         "file":  "raw/suruga/gaiyou.txt",
+                         "quote":  "全額繰上返済の場合 ： ３３，０００円（税込）"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.575,
+                         "url":  "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204\u0026startUp=suruga_lkinri",
+                         "file":  "raw/suruga/kinri.txt",
+                         "quote":  "スルガ銀行住宅ローン＜優遇金利型＞\n変動金利型 |\n1.575 ％ ～ 4.575 ％ |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.surugabank.co.jp/surugabank/kojin/service/homeloan_rate",
+                         "file":  "raw/suruga/homeloan_rate.txt",
+                         "quote":  "事務取扱手数料\n55,000円（税込）"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  2.375,
+                         "url":  "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204\u0026startUp=suruga_lkinri",
+                         "file":  "raw/suruga/kinri.txt",
+                         "quote":  "スルガ銀行住宅ローン\n取扱手数料定額型 |\n2.375 ％ ～ 5.275 ％ |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_yen",
+                         "value":  110000,
+                         "url":  "https://www.surugabank.co.jp/surugabank/prod/pdf/suruga_homeloan_gaiyou.pdf",
+                         "file":  "raw/suruga/gaiyou.txt",
+                         "quote":  "手数料定額型ご利用の場合：１１０，０００円 (税込）"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  2.225,
+                         "url":  "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204\u0026startUp=suruga_lkinri",
+                         "file":  "raw/suruga/kinri.txt",
+                         "quote":  "取扱手数料定率型 |\n2.225 ％ ～ 5.125 ％ |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.surugabank.co.jp/surugabank/prod/pdf/suruga_homeloan_gaiyou.pdf",
+                         "file":  "raw/suruga/gaiyou.txt",
+                         "quote":  "手数料定率型ご利用の場合：融資金額×２．２０％（税込）"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.surugabank.co.jp/surugabank/prod/pdf/suruga_homeloan_gaiyou.pdf",
+                         "file":  "raw/suruga/gaiyou.txt",
+                         "quote":  "当社所定の団体信用生命保険にご加入いただきます。 （保険料は当社が負担します。）"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: がん団信・ライフサポート団信・3大疾病保障等の特約付団信の金利上乗せ幅は団信ページに「所定の金利を上乗せいたします」とあるのみで数値の記載がないためaddon_pctはnullとした",
+                 "-- TODO: 要一次資料確認: 固定金利選択型（3年5.050％・5年5.400％）はローン金利表に掲載があるが、住宅ローン商品ページでは新規受付停止とされているため新規借入プランとして未収録とした",
+                 "-- TODO: 要一次資料確認: 当初10年固定・全期間固定35年相当の新規商品は2026/12/01現在のローン金利表に掲載がなかったため未収録とした"
+             ]
+}

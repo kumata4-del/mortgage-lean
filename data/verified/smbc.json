@@ -1,0 +1,148 @@
+{
+    "bank_id":  "smbc",
+    "bank_name":  "三井住友銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "変動金利（融資手数料型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.775,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "WEB申込専用住宅ローン新規・最後までずーっと引き下げプランの変動金利型ご融資利率の範囲（年1.775%～年3.625%）の下限。店頭金利（年3.625%）ではなく適用金利の下限。Oliveアカウント開設と給与振込口座指定を前提。保証料はお借入金利の中に含まれる（内枠方式）ため別途の保証料はない。金利引下げ幅は審査結果等で決定される。"
+                  },
+                  {
+                      "plan_label":  "当初10年固定（融資手数料型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.6,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "WEB申込専用住宅ローン新規・最初にぐぐっと引き下げプランの固定10年ご融資利率の範囲（年3.60%～年6.20%）の下限。当初期間終了後は店頭金利より▲年1.6%となる旨が同ページにある。最後までずーっと引き下げプランの固定10年下限は年4.35%で、最も優遇された当初固定金利としてこちらを採用。保証料は内枠方式。"
+                  },
+                  {
+                      "plan_label":  "全期間固定35年（融資手数料型）",
+                      "rate_type":  "fixed_full",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  4.41,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "WEB申込専用住宅ローン新規・超長期固定金利型プラン（全期間固定）の20年超～35年以内ご融資利率の範囲（年4.41%～年5.21%）の下限。お借入金額の50%以上を超長期固定金利型で借り入れる場合に店頭金利より最大▲年0.8%引き下げられ、全額超長期で借りる場合はこの条件を満たす。保証料は内枠方式。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "8大疾病保障",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "クロスサポート（連生団信）",
+                        "addon_pct":  0.18
+                    }
+                ],
+    "full_prepay_fee_yen":  0,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "表示金利は2026年12月にお借り入れいただく場合の適用金利であり"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  0,
+                         "url":  "https://www.smbc.co.jp/setsumeisho/pdf/jutakuloan010.pdf",
+                         "file":  "raw/smbc/setsumei.txt",
+                         "quote":  "手続方法 一部繰上返済 全額繰上返済 SMBCダイレクト（*） 無料 無料"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.775,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "変動金利型 | 年 3.625% | 年 1.775% ～年 3.625% |"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "お借り入れの際、ご融資金額に対して2.2%（消費税込）の銀行手数料が必要です。"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.6,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "固定10年 | 年 6.20% | 年 3.60% ～年 6.20% |"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "お借り入れの際、ご融資金額に対して2.2%（消費税込）の銀行手数料が必要です。"
+                     },
+                     {
+                         "path":  "plans[2].rate_pct",
+                         "value":  4.41,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "20年超～35年以内 | 年 5.21% | 年 4.41% ～年 5.21% |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "お借り入れの際、ご融資金額に対して2.2%（消費税込）の銀行手数料が必要です。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "団体信用生命保険 | 当行指定の団体信用生命保険にご加入いただきます。 保険料は当行が負担いたします。"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "8大疾病保障 | ＋年 0.30% |"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.18,
+                         "url":  "https://www.smbc.co.jp/kojin/jutaku_loan/kinri/",
+                         "file":  "raw/smbc/kinrir.txt",
+                         "quote":  "クロスサポート （連生団信） | ＋年 0.18% |"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: バランスパック（ミックスプランで借入金額の50%以上を固定金利で借りる条件）の変動金利型は年1.575％～と表示されるが、純粋な変動金利のみの借入では利用できないため標準の変動金利プラン（年1.775％下限）には含めていない",
+                 "-- TODO: 要一次資料確認: 各金利プランの引下げ幅はお申込内容や審査結果等によって決定される範囲金利であり、採用した下限は最大引下げ適用時の金利",
+                 "-- TODO: 要一次資料確認: がん50%保障・がん100%保障等の団信特約の金利上乗せは金利一覧ページのオプション表に確認できず、8大疾病保障（年0.30％上乗せ）との関係は要一次資料確認",
+                 "-- TODO: 要一次資料確認: 借入期間が35年超となる場合の年0.15％上乗せ（超長期固定金利型は除く）等の条件付き上乗せは標準金利に含めていない",
+                 "-- TODO: 要一次資料確認: 自然災害時返済一部免除オプション（年0.10％上乗せ）は団信ではなく別オプションのため団信一覧には含めていない"
+             ]
+}

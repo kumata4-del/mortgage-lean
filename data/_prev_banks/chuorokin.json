@@ -1,0 +1,125 @@
+{
+  "bank_id": "chuorokin",
+  "bank_name": "中央労働金庫",
+  "fetched_at": "2026-12-09",
+  "rate_month": {"value": "2026-12", "file": "raw/chuorokin/securedRender.txt", "quote": "2026年12月の金利"},
+  "plans": [
+    {
+      "plan_label": "変動金利（手数料定率型）",
+      "rate_type": "variable",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/chuorokin/securedRender.txt", "quote": "手数料定率型には、別途、融資金額に対して2.2%（消費税込）の手数料が必要となります。"},
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "2026年12月時点の団体会員向け手数料定率型。公表適用金利は年1.275%～年1.365%で保証料率年0.10%～0.19%を含むため、保証料上乗せを除く基礎金利（算定値1.175%）は公式資料に明記がなくrate_pctはnull。融資手数料は融資金額×2.2%（消費税込）。不動産担保取扱手数料11,000円（消費税込）が別途必要。保証料率は審査により幅があり下限0.10%を収録。"
+    },
+    {
+      "plan_label": "変動金利（手数料定額型・保証料一括前払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": {"value": 1.425, "file": "raw/chuorokin/securedRender.txt", "quote": "変動金利型\n手数料定率型 |\n標準金利\n年3.375%\n適用金利\n年1.275%〜年1.365%\n|\n手数料定額型\n（保証料一括前払い方式） |\n標準金利\n年3.375%\n適用金利\n年1.425%\n|"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "2026年12月の金利・団体会員の変動金利型（手数料定額型・保証料一括前払い方式）の適用金利年1.425%。保証料は融資時に一括払いのためrate_pctに保証料上乗せは含まない。不動産担保取扱手数料11,000円（消費税込）。保証料一括前払い額（100万円あたり）は商品概要説明書の例示表に10年・20年・30年・40年区分のみで35年区分がないためnull。"
+    },
+    {
+      "plan_label": "変動金利（手数料定額型・保証料月次後払い方式）",
+      "rate_type": "variable",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": {"value": 1.425, "file": "raw/chuorokin/securedRender.txt", "quote": "手数料定額型\n（保証料一括前払い方式） |\n標準金利\n年3.375%\n適用金利\n年1.425%\n|\n手数料定額型\n（保証料月次後払い方式） |\n標準金利\n年3.375%\n適用金利\n年1.525%〜年1.615%\n|"},
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "2026年12月・団体会員の手数料定額型（保証料月次後払い方式）。公表適用金利は年1.525%～1.615%で保証料率年0.10%～0.19%を含む。rate_pctは保証料上乗せを含まない基礎金利として一括前払い方式の適用金利年1.425%を収録し、保証料率は下限0.10%を収録。不動産担保取扱手数料11,000円（消費税込）。"
+    },
+    {
+      "plan_label": "当初10年固定（手数料定率型）",
+      "rate_type": "fixed_10y",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/chuorokin/securedRender.txt", "quote": "手数料定率型には、別途、融資金額に対して2.2%（消費税込）の手数料が必要となります。"},
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "固定金利特約型10年・団体会員・手数料定率型。金利一覧（2026年12月1日作成）の公表適用金利は年3.100%～3.190%で保証料を含むため、保証料上乗せを除く基礎金利（算定値3.000%）の明記がなくrate_pctはnull。融資手数料は融資金額×2.2%（消費税込）、不動産担保取扱手数料11,000円（消費税込）、保証料率は下限0.10%を収録。"
+    },
+    {
+      "plan_label": "当初10年固定（手数料定額型・保証料一括前払い方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "固定金利特約型10年・手数料定額型（保証料一括前払い方式）。一括前払い方式の適用金利は取得資料に公表がなくnull（保証料月次後払いの公表値年3.350%～3.440%からの算定値は3.250%）。不動産担保取扱手数料11,000円（消費税込）。保証料一括前払い額（100万円あたり）は例示表に35年区分がないためnull。"
+    },
+    {
+      "plan_label": "当初10年固定（手数料定額型・保証料月次後払い方式）",
+      "rate_type": "fixed_10y",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "固定金利特約型10年・手数料定額型（保証料月次後払い方式）。金利一覧の公表適用金利は年3.350%～3.440%で保証料を含むため、保証料上乗せを除く基礎金利（算定値3.250%）の明記がなくrate_pctはnull。保証料率は下限0.10%を収録し、不動産担保取扱手数料11,000円（消費税込）。"
+    },
+    {
+      "plan_label": "全期間固定金利型（手数料定率型）",
+      "rate_type": "fixed_full",
+      "cost_type": "fee_pct",
+      "rate_pct": null,
+      "upfront_fee_pct": {"value": 2.2, "file": "raw/chuorokin/securedRender.txt", "quote": "手数料定率型には、別途、融資金額に対して2.2%（消費税込）の手数料が必要となります。"},
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "全期間固定金利型・団体会員・手数料定率型。公表適用金利は年4.000%～4.090%で保証料率年0.10%～0.19%を含むため、保証料上乗せを除く基礎金利（算定値3.900%）は公式資料に明記がなくrate_pctはnull。融資手数料は融資金額×2.2%（消費税込）、不動産担保取扱手数料11,000円（消費税込）、保証料率は下限0.10%を収録。"
+    },
+    {
+      "plan_label": "全期間固定金利型（手数料定額型・保証料一括前払い方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_upfront",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": null,
+      "note": "全期間固定金利型・手数料定額型（保証料一括前払い方式）。一括前払い方式の適用金利は取得資料に公表がなくnull（保証料月次後払いの公表値年4.250%～4.340%からの算定値は4.150%）。不動産担保取扱手数料11,000円（消費税込）。保証料一括前払い額（100万円あたり）は例示表に35年区分がないためnull。"
+    },
+    {
+      "plan_label": "全期間固定金利型（手数料定額型・保証料月次後払い方式）",
+      "rate_type": "fixed_full",
+      "cost_type": "guarantee_rate_addon",
+      "rate_pct": null,
+      "upfront_fee_pct": null,
+      "upfront_fee_yen": {"value": 11000, "file": "raw/chuorokin/secured.txt", "quote": "不動産担保取扱手数料\n団体会員の構成員の方※1、生協会員の組合員および同一生計家族の方※2：11,000円（消費税込）\n上記以外の一般勤労者の方※3：33,000円（消費税込）"},
+      "guarantee_upfront_yen_per_million_35y": null,
+      "guarantee_rate_addon_pct": {"value": 0.1, "file": "raw/chuorokin/housing.txt", "quote": "変動金利\n「団体会員」\n年\n1.275\n%\n～年\n1.365\n%\n※ 保証料率年0.10%～年0.19%を含みます。"},
+      "note": "全期間固定金利型・手数料定額型（保証料月次後払い方式）。金利一覧の公表適用金利は年4.250%～4.340%で保証料を含むため、保証料上乗せを除く基礎金利（算定値4.150%）の明記がなくrate_pctはnull。保証料率は下限0.10%を収録し、不動産担保取扱手数料11,000円（消費税込）。"
+    }
+  ],
+  "danshin": [
+    {"name": "一般団信（ろうきん団信）", "addon_pct": {"value": 0, "file": "raw/chuorokin/danshin.txt", "quote": "ローン金利に保険料相当利率の上乗せはありません。"}},
+    {"name": "がん団信", "addon_pct": {"value": 0.1, "file": "raw/chuorokin/danshin.txt", "quote": "ローン金利+年0.1%で更に保障が充実\nがん団信（がん保障特約付リビング・ニーズ特約付団体信用生命保険）"}},
+    {"name": "就業不能保障団信", "addon_pct": {"value": 0.1, "file": "raw/chuorokin/danshin.txt", "quote": "ローン金利+年0.1%で更に保障が充実\n就業不能保障団信"}},
+    {"name": "ろうきんオールマイティ保障型団信（3大疾病）", "addon_pct": {"value": 0.3, "file": "raw/chuorokin/danshin.txt", "quote": "ローン金利+年0.3%で更に保障が充実\nろうきんオールマイティ保障型団信"}},
+    {"name": "夫婦連生団信", "addon_pct": {"value": 0.1, "file": "raw/chuorokin/danshin.txt", "quote": "夫婦連生団信をお選びの場合、保険料相当利率（=年0.1%）をローン金利に上乗せさせていただきます。"}},
+    {"name": "引受緩和団信", "addon_pct": {"value": 0.3, "file": "raw/chuorokin/danshin.txt", "quote": "健康上の理由により、ろうきん団信にご加入できない場合（ローン金利+年0.3%～年0.5%）\n引受緩和団信"}}
+  ],
+  "full_prepay_fee_yen": {"value": 3300, "file": "raw/chuorokin/advance.txt", "quote": "変動金利型・全期間固定金利型の繰上げ返済の手数料\n一部繰上げ返済 |\n3年以内の全額繰上げ返済 |\n5年以内の全額繰上げ返済 |\n無料 |\n3,300円（消費税込） |\n2,200円（消費税込） |"},
+  "todo": [
+    "-- TODO: 要一次資料確認: 保証料上乗せを除く基礎金利が公式資料に明記されていないプラン（変動・手数料定率型、当初10年固定・全期間固定金利型の各方式）はrate_pctをnullとした。公表適用金利は保証料率年0.10%～0.19%（団体会員）を含み、変動1.275%～1.365%・10年3.100%～3.190%（定率型）／3.350%～3.440%（定額型月次）・全期間4.000%～4.090%（定率型）／4.250%～4.340%（定額型月次）。算定値は変動1.175%・10年3.000%（定率型）／3.250%（定額型）・全期間3.900%（定率型）／4.150%（定額型）だが明記がないため未収録",
+    "-- TODO: 要一次資料確認: 保証料一括前払い額（返済期間35年・借入100万円あたり）は商品概要説明書【手数料定額型】の例示表に10年・20年・30年・40年区分のみ（団体会員：30年10,363円～20,725円、40年13,274円～26,548円）で35年区分がないためnullとした",
+    "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利型・全期間固定金利型で借入後3年以内3,300円（消費税込）を収録。借入後3年超5年以内は2,200円（消費税込）、5年超は無料。固定金利特約型・上限金利特約型は33,000円（消費税込）。ネット／窓口の区別は公式ページに明記なし",
+    "-- TODO: 要一次資料確認: upfront_fee_yenの11,000円（消費税込）は団体会員・生協会員向けの不動産担保取扱手数料。一般勤労者の場合は33,000円（消費税込）",
+    "-- TODO: 要一次資料確認: 保証料率は審査により年0.10%～0.19%（団体会員）の幅があり下限0.10%を収録。生協会員は年0.18%～0.22%と公表されている",
+    "-- TODO: 要一次資料確認: 適用金利は最も優遇条件の団体会員（給与振込指定＋カードローン（マイプラン）契約等の金利引下げ条件を満たし、設立25周年キャンペーン引下げを含む）のものを収録。生協会員・団体会員以外は審査結果により決定される",
+    "-- TODO: 要一次資料確認: お客様ご説明資料PDF（yutanpo_loan_material.pdf）は取得時のタイムアウトによりmanifest未登録となったため証拠として未使用。保証料・手数料・団信の根拠は商品概要説明書PDF2件と公式ページで代替した"
+  ]
+}

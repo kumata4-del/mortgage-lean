@@ -1,0 +1,341 @@
+{
+    "bank_id":  "hyakugo",
+    "bank_name":  "百五銀行",
+    "fetched_at":  "2026-12-09",
+    "rate_month":  "2026-12",
+    "plans":  [
+                  {
+                      "plan_label":  "百五ホームローン住まいのちから 変動金利（手数料定率型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  1.7,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借入・手数料定率型・百五銀行グループ発行クレジットカード会員・一般団信の場合の適用金利（2026年12月1日現在、2026年11月11日～12月10日融資実行分）。保証料不要。団信特約上乗せは含めない。クレジットカード会員以外は年0.10％上乗せ。"
+                  },
+                  {
+                      "plan_label":  "百五ホームローン住まいのちから 当初10年固定（手数料定率型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_pct",
+                      "rate_pct":  3.59,
+                      "upfront_fee_pct":  2.2,
+                      "upfront_fee_yen":  null,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借入・手数料定率型・クレジットカード会員・一般団信の場合の適用金利（2026年11月11日～12月10日正式申込分）。保証料不要。団信特約上乗せは含めない。クレジットカード会員以外は年0.10％上乗せ。"
+                  },
+                  {
+                      "plan_label":  "百五ホームローン住まいのちから 変動金利（手数料定額型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定額型。適用金利は定率型より年0.2％高くなる旨のみで絶対値（変動1.90％相当）の記載がないためrate_pctはnull。保証料不要。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "百五ホームローン住まいのちから 当初10年固定（手数料定額型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "fee_fixed_yen",
+                      "rate_pct":  null,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "手数料定額型。適用金利は定率型より年0.2％高くなる旨のみで絶対値（固定10年3.79％相当）の記載がないためrate_pctはnull。保証料不要。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全国保証保証付ホームローン 変動金利（保証料一括前払い型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  1.7,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借入・保証料一括型・クレジットカード会員・一般団信の場合の適用金利（2026年12月1日現在）。保証料は融資時一括払いだが商品概要説明書の例は借入金額1,000万円あたり35年213,780円で100万円あたりの直接記載がないためnull。upfront_fee_yenは銀行事務手数料55,000円（保証会社事務手数料55,000円が別途必要）。団信特約上乗せは含めない。お借入れ内容や審査結果により適用金利を上回る場合あり。"
+                  },
+                  {
+                      "plan_label":  "全国保証保証付ホームローン 当初10年固定（保証料一括前払い型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_upfront",
+                      "rate_pct":  3.59,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  null,
+                      "note":  "新規借入・保証料一括型・クレジットカード会員・一般団信の場合の適用金利。保証料は融資時一括払いだが100万円あたり・35年の直接記載がないためnull（概要説明書例：1,000万円あたり35年213,780円）。upfront_fee_yenは銀行事務手数料55,000円（保証会社事務手数料55,000円が別途必要）。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全国保証保証付ホームローン 変動金利（保証料金利上乗せ型）",
+                      "rate_type":  "variable",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  1.7,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.08,
+                      "note":  "保証料内包型（分割支払い）。rate_pctは保証料上乗せ・団信上乗せを含まない適用金利。上乗せ幅は年0.08％～0.40％の幅があり下限0.08％を収録（保証会社審査結果により決定）。保証会社事務手数料は無料、upfront_fee_yenは銀行事務手数料55,000円。団信特約上乗せは含めない。"
+                  },
+                  {
+                      "plan_label":  "全国保証保証付ホームローン 当初10年固定（保証料金利上乗せ型）",
+                      "rate_type":  "fixed_10y",
+                      "cost_type":  "guarantee_rate_addon",
+                      "rate_pct":  3.59,
+                      "upfront_fee_pct":  null,
+                      "upfront_fee_yen":  55000,
+                      "guarantee_upfront_yen_per_million_35y":  null,
+                      "guarantee_rate_addon_pct":  0.08,
+                      "note":  "保証料内包型（分割支払い）。rate_pctは保証料上乗せ・団信上乗せを含まない適用金利。上乗せ幅は年0.08％～0.40％の幅があり下限0.08％を収録。保証会社事務手数料は無料、upfront_fee_yenは銀行事務手数料55,000円。団信特約上乗せは含めない。"
+                  }
+              ],
+    "danshin":  [
+                    {
+                        "name":  "一般団信",
+                        "addon_pct":  0
+                    },
+                    {
+                        "name":  "がん団信",
+                        "addon_pct":  0.1
+                    },
+                    {
+                        "name":  "全傷病団信",
+                        "addon_pct":  0.15
+                    },
+                    {
+                        "name":  "三大付全傷病団信",
+                        "addon_pct":  0.135
+                    },
+                    {
+                        "name":  "3大疾病団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "ライフサポート団信",
+                        "addon_pct":  0.35
+                    },
+                    {
+                        "name":  "ワイド団信",
+                        "addon_pct":  0.3
+                    },
+                    {
+                        "name":  "夫婦連生団信",
+                        "addon_pct":  0.25
+                    },
+                    {
+                        "name":  "連生がん団信",
+                        "addon_pct":  0.35
+                    }
+                ],
+    "full_prepay_fee_yen":  11000,
+    "evidence":  [
+                     {
+                         "path":  "rate_month",
+                         "value":  "2026-12",
+                         "url":  "https://www.hyakugo.co.jp/kinri/loan/",
+                         "file":  "raw/hyakugo/kinri_loan.txt",
+                         "quote":  "2026年12月1日現在"
+                     },
+                     {
+                         "path":  "full_prepay_fee_yen",
+                         "value":  11000,
+                         "url":  "https://www.hyakugo.co.jp/tesuuryou/loan/",
+                         "file":  "raw/hyakugo/tesuryo_loan.txt",
+                         "quote":  "固定金利特約期間中以外 全額繰上返済 | お借入れから の経過期間 | お借入日 ～3年未満 | 11,000円 |"
+                     },
+                     {
+                         "path":  "plans[0].rate_pct",
+                         "value":  1.7,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "変動金利 | 年1.70％"
+                     },
+                     {
+                         "path":  "plans[0].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "手数料 定率型 | ご融資金額 × 2.20％（税込） |"
+                     },
+                     {
+                         "path":  "plans[1].rate_pct",
+                         "value":  3.59,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "固定金利10年 | 年3.59％"
+                     },
+                     {
+                         "path":  "plans[1].upfront_fee_pct",
+                         "value":  2.2,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "手数料 定率型 | ご融資金額 × 2.20％（税込） |"
+                     },
+                     {
+                         "path":  "plans[2].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "手数料 定額型 | 55,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[3].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "手数料 定額型 | 55,000円（税込） |"
+                     },
+                     {
+                         "path":  "plans[4].rate_pct",
+                         "value":  1.7,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/homeloan105plus/",
+                         "file":  "raw/hyakugo/zenho.txt",
+                         "quote":  "変動金利 | 年1.70％"
+                     },
+                     {
+                         "path":  "plans[4].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "14.銀行事務手数料 ●55,000 円（税込）"
+                     },
+                     {
+                         "path":  "plans[5].rate_pct",
+                         "value":  3.59,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/homeloan105plus/",
+                         "file":  "raw/hyakugo/zenho.txt",
+                         "quote":  "固定金利10年 | 年3.59％"
+                     },
+                     {
+                         "path":  "plans[5].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "14.銀行事務手数料 ●55,000 円（税込）"
+                     },
+                     {
+                         "path":  "plans[6].rate_pct",
+                         "value":  1.7,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/homeloan105plus/",
+                         "file":  "raw/hyakugo/zenho.txt",
+                         "quote":  "変動金利 | 年1.70％"
+                     },
+                     {
+                         "path":  "plans[6].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "14.銀行事務手数料 ●55,000 円（税込）"
+                     },
+                     {
+                         "path":  "plans[6].guarantee_rate_addon_pct",
+                         "value":  0.08,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "保証会社の審査結果により、全期間年 0.08％～年 0.40％の保証料が適用金利に上乗せとなります。"
+                     },
+                     {
+                         "path":  "plans[7].rate_pct",
+                         "value":  3.59,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/homeloan105plus/",
+                         "file":  "raw/hyakugo/zenho.txt",
+                         "quote":  "固定金利10年 | 年3.59％"
+                     },
+                     {
+                         "path":  "plans[7].upfront_fee_yen",
+                         "value":  55000,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "14.銀行事務手数料 ●55,000 円（税込）"
+                     },
+                     {
+                         "path":  "plans[7].guarantee_rate_addon_pct",
+                         "value":  0.08,
+                         "url":  "https://www.hyakugo.co.jp/service/img/zh_hl_105_plus.pdf",
+                         "file":  "raw/hyakugo/zenho_gaiyo.txt",
+                         "quote":  "保証会社の審査結果により、全期間年 0.08％～年 0.40％の保証料が適用金利に上乗せとなります。"
+                     },
+                     {
+                         "path":  "danshin[0].addon_pct",
+                         "value":  0,
+                         "url":  "https://www.hyakugo.co.jp/kariru/housing/sumainochikara/",
+                         "file":  "raw/hyakugo/sumai.txt",
+                         "quote":  "一般団信 | 65歳以下 | 金利上乗せなし |"
+                     },
+                     {
+                         "path":  "danshin[1].addon_pct",
+                         "value":  0.1,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "クレディ・アグリコル生命保険㈱（がん団信） ＋0.10％"
+                     },
+                     {
+                         "path":  "danshin[2].addon_pct",
+                         "value":  0.15,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "クレディ・アグリコル生命保険㈱（全傷病団信） ＋0.15％"
+                     },
+                     {
+                         "path":  "danshin[3].addon_pct",
+                         "value":  0.135,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "クレディ・アグリコル生命保険㈱（三大付全傷病団信） ＋0.135％"
+                     },
+                     {
+                         "path":  "danshin[4].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "全国地方銀行協会（３大疾病団信） ＋0.30％"
+                     },
+                     {
+                         "path":  "danshin[5].addon_pct",
+                         "value":  0.35,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "全国地方銀行協会（ライフサポート団信） ＋0.35％"
+                     },
+                     {
+                         "path":  "danshin[6].addon_pct",
+                         "value":  0.3,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "クレディ・アグリコル生命保険㈱（ワイド団信） ＋0.30％"
+                     },
+                     {
+                         "path":  "danshin[7].addon_pct",
+                         "value":  0.25,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "全国地方銀行協会（夫婦連生団信） ＋0.25％"
+                     },
+                     {
+                         "path":  "danshin[8].addon_pct",
+                         "value":  0.35,
+                         "url":  "https://www.hyakugo.co.jp/service/img/hl_sumainochikara.pdf",
+                         "file":  "raw/hyakugo/sumai_gaiyo.txt",
+                         "quote":  "クレディ・アグリコル生命保険㈱（連生がん団信） ＋0.35％"
+                     }
+                 ],
+    "rejected":  [
+
+                 ],
+    "structural_errors":  [
+
+                          ],
+    "todo":  [
+                 "-- TODO: 要一次資料確認: 手数料定額型の適用金利は定率型より年0.2％高くなる旨のみで絶対値の記載がないため、手数料定額型プランのrate_pctはnullとした（変動1.70％+0.20％・固定10年3.59％+0.20％相当）",
+                 "-- TODO: 要一次資料確認: 保証料一括型の保証料は商品概要説明書に借入金額1,000万円あたりの例（35年213,780円）のみで100万円あたり・35年の直接記載がないためguarantee_upfront_yen_per_million_35yはnullとした",
+                 "-- TODO: 要一次資料確認: 全期間固定35年の自社商品はなく（変動金利・固定金利特約3年・5年・10年のみ）、フラット35（融資率9割以下・借入期間21年以上35年以下3.85％）は金利体系の異なる別商品のためfixed_fullとしては未収録。当初固定3年2.91％・5年3.12％も本タスク対象外のため未収録",
+                 "-- TODO: 要一次資料確認: 全額繰上返済手数料は変動金利期間中でも借入後経過期間により段階的（3年未満11,000円／3年以上5年未満7,700円／5年以上7年未満5,500円／7年以上10年未満3,300円／10年以上無料）のため、借入直後の11,000円を収録。スマホバンキング・インターネットバンキングでは全額繰上返済の申込不可",
+                 "-- TODO: 要一次資料確認: 全国保証保証付ホームローンの団信は全国保証株式会社取扱（一般団信・がん団信のみ、がん団信は全期間年0.15％上乗せ）で住まいのちから団信と異なるため、danshinには住まいのちから分を収録し全国保証分は未収録",
+                 "-- TODO: 要一次資料確認: 保証料一括型・内包型ともupfront_fee_yenには銀行事務手数料55,000円（税込）のみ収録。一括型は保証会社事務手数料55,000円（税込）が別途必要で事務手数料総額は110,000円、内包型は保証会社事務手数料無料",
+                 "-- TODO: 要一次資料確認: 収録金利は百五銀行グループ発行クレジットカード会員（同時加入可）の最優遇適用金利。会員以外の方は変動・各固定期間とも年0.10％上乗せとなる"
+             ]
+}
