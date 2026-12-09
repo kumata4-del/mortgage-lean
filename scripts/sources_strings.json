@@ -1,0 +1,33 @@
+{
+  "title": "# sources.md — 住宅ローン一次資料の取得記録",
+  "intro": [
+    "このファイルは `scripts/build_sources_md.ps1` が `raw/<bank_id>/manifest.jsonl`（取得ログ）と `data/verified/<bank_id>.json`（検証済みデータ）から自動生成します。手で編集しないでください。",
+    "",
+    "- 取得方法: Muse Ember 1.1（`opencode run -m opencode-go/muse-ember-1.1-free`）が `scripts/fetch_source.ps1` 経由で各金融機関の公式サイト・公式PDFを取得。",
+    "- 採用条件（`scripts/verify_bank_data.ps1`）: ①取得ログに載っているファイルであること ②取得後に改変されていないこと（SHA-256 一致） ③引用がファイル本文に一字一句存在すること ④数値が引用の中に現れること。満たさない値は不採用（null）。",
+    "- 推測で埋めた数値はありません。取得できなかった銀行・項目は各行の「未取得・要確認」に `-- TODO: 要一次資料確認` として列挙しています。",
+    "- 引用の一致は機械検証ですが、「その数値がどの商品・条件のものか」の解釈は抽出担当（Muse）の読解に依存します。重要な意思決定の前に必ず原資料を確認してください。"
+  ],
+  "generated_at": "生成日時",
+  "summary_heading": "## サマリー",
+  "summary_cols": "| bank_id | 金融機関 | 2026年12月適用の確認 | 検証済み金利プラン数 | 採用値 | 不採用値 | 取得ファイル数 | 状態 |",
+  "status_ok": "採用",
+  "status_partial": "金利なし（諸費用等のみ）",
+  "status_no_month": "採用（適用月の明記は未確認）",
+  "status_none": "取得できず",
+  "status_not_run": "未実行",
+  "month_ok": "確認済み",
+  "month_ng": "未確認",
+  "totals": "合計: 候補 {0} 行 / 検証済み金利を1つ以上取得できたのは {1} 行 / うち2026年12月適用を資料上で確認できたのは {2} 行",
+  "detail_heading": "## 金融機関別の記録",
+  "files_heading": "**取得した一次資料**",
+  "files_cols": "| 取得日時 | HTTP | 種別 | URL | 保存先 |",
+  "values_heading": "**検証済みの値（引用つき）**",
+  "values_cols": "| 項目 | 値 | 出典ファイル | 引用（抜粋） |",
+  "todo_heading": "**未取得・要確認**",
+  "todo_marker": "-- TODO: 要一次資料確認",
+  "todo_no_data": "-- TODO: 要一次資料確認: 公式サイトから検証可能な金利データを取得できなかった（スキップ）",
+  "todo_rejected": "-- TODO: 要一次資料確認: {0} = {1} は検証で不採用（{2}）",
+  "todo_month": "-- TODO: 要一次資料確認: 2026年12月適用であることを資料上の表記で確認できていない",
+  "none": "（なし）"
+}

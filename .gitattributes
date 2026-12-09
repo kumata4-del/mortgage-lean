@@ -1,0 +1,4 @@
+# Evidence snapshots are hashed (sha256 in raw/<bank>/manifest.jsonl) and re-checked by
+# scripts/verify_bank_data.ps1, so git must store them byte-for-byte (no CRLF conversion).
+raw/** -text
+pdfs/** binary
